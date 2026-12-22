@@ -1,0 +1,534 @@
+[
+  {
+    "id": "q1015_1",
+    "factSheetId": 1015,
+    "question": "Pourquoi l’accident de Fukushima Daiichi ne permet-il pas de conclure que tous les réacteurs nucléaires dans le monde manquent de sûreté ?",
+    "choices": [
+      "L’accident provenait d’une vulnérabilité propre à la technologie à eau bouillante, inutilisée hors du Japon",
+      "Le Japon ne disposait d’aucune réglementation nucléaire nationale avant 2011 ni d’aucun organisme public chargé du contrôle",
+      "La catastrophe résultait surtout d’une autorité japonaise peu indépendante qui n’a pas imposé des protections déjà courantes ailleurs",
+      "La vague de mars 2011 dépassait les prévisions géologiques et peu de pays avaient équipé leurs centrales contre l’hydrogène"
+    ],
+    "correctIndex": 2,
+    "explanation": "Avant 2011, l’agence japonaise de sûreté dépendait du ministère de l’Économie et manquait d’indépendance vis-à-vis de l’exploitant Tepco, ce qui l’a empêchée d’imposer des mesures simples contre les tsunamis ou l’hydrogène. À la même époque, la majorité des réacteurs occidentaux et chinois disposaient déjà de dispositifs limitant les rejets radioactifs, et les réacteurs français étaient équipés de recombineurs d’hydrogène depuis 2007. Cette défaillance réglementaire japonaise, corrigée ensuite par la création de la Nuclear Regulation Authority, ne peut donc pas être généralisée à l’ensemble des pays exploitants.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1015_2",
+    "factSheetId": 1015,
+    "question": "Dans le cas de la centrale de Fukushima Daiichi en mars 2011, comment la protection contre les tsunamis était-elle dimensionnée ?",
+    "choices": [
+      "Le mur anti-tsunami mesurait 5,7 m alors que la vague a atteint 14 m, malgré cinq avertissements reçus depuis 2000",
+      "Le mur anti-tsunami mesurait 14 m mais a cédé sous une vague de 25 m qui n’avait fait l’objet d’aucun avertissement",
+      "Le site ne comportait aucune digue protectrice en bord de mer, car l’agence de sûreté avait jugé le risque sismique nul",
+      "La digue atteignait 10 m de hauteur, ce qui suffisait face aux vagues historiques mais pas face à un séisme sous-marin"
+    ],
+    "correctIndex": 0,
+    "explanation": "La digue anti-tsunami de Fukushima Daiichi ne mesurait que 5,7 m, alors que le tsunami de mars 2011 a atteint 14 m de hauteur. L’agence de sûreté de l’époque n’avait pas prescrit à l’exploitant Tepco une hauteur cohérente avec les séismes et tsunamis historiques de la région. Des rapports officiels et des études académiques ont montré que Tepco et ses autorités de contrôle avaient ignoré cinq avertissements sur le risque de tsunami entre 2000 et l’accident.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1023_1",
+    "factSheetId": 1023,
+    "question": "Quelle évolution majeure la filière nucléaire mondiale a-t-elle engagée à la suite du retour d’expérience de Fukushima ?",
+    "choices": [
+      "L’arrêt progressif de tous les réacteurs côtiers dans le monde et l’interdiction définitive de construire de nouvelles tranches",
+      "Le remplacement systématique de l’ensemble des réacteurs existants de génération 2 par des modèles EPR avant 2020",
+      "Le transfert du contrôle technique des centrales japonaises vers les exploitants occidentaux afin d’unifier les normes",
+      "Le déploiement de dispositifs contre les rejets et l’hydrogène ainsi que des études sur les agressions externes majeures"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dès les mois suivant l’accident, exploitants, autorités de sûreté, centres de R&D et fournisseurs se sont mobilisés pour installer les protections manquantes à Fukushima Daiichi contre les rejets radioactifs et les explosions d’hydrogène. Des études complémentaires de sûreté ont également été lancées face aux agressions externes majeures. Au Japon, l’agence de sûreté a été dissoute puis refondée et de nouveaux standards applicables aux séismes, aux tsunamis et aux accidents graves ont été présentés en juillet 2013.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1023_2",
+    "factSheetId": 1023,
+    "question": "Quel dispositif EDF a-t-il créé en France après Fukushima pour renforcer la réponse aux agressions externes majeures ?",
+    "choices": [
+      "Une réserve internationale de réacteurs mobiles, capables d’alimenter le réseau national en moins de 48 h en cas de séisme majeur",
+      "La Force d’Action Rapide du Nucléaire, capable d’intervenir sur tout site en moins de 24 h, et des moyens d’ultime secours",
+      "Le démantèlement anticipé des réacteurs côtiers de 900 MW dès leur quarantième année, achevé sur l’ensemble du parc en 2024",
+      "La mise sous tutelle directe d’EDF par l’AIEA pour toutes les opérations de sûreté face aux inondations jusqu’à l’horizon 2034"
+    ],
+    "correctIndex": 1,
+    "explanation": "À la suite de Fukushima, l’Autorité de Sûreté Nucléaire française et EDF ont renforcé les exigences existantes par un programme dédié aux accidents de type « agression externe ». Celui-ci consiste à équiper toutes les centrales de moyens d’ultime secours et a créé la Force d’Action Rapide du Nucléaire, capable d’intervenir sur n’importe quel site en moins de 24 h. Intégré aux travaux d’amélioration pour l’exploitation après 40 ans, ce programme doit s’achever en 2034.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1024_1",
+    "factSheetId": 1024,
+    "question": "Comment la centrale nucléaire d’Onagawa, pourtant située à 60 km de l’épicentre du séisme du 11 mars 2011, a-t-elle résisté à la catastrophe ?",
+    "choices": [
+      "Ses réacteurs ont été déconnectés une semaine avant le séisme et protégés par des enceintes souterraines creusées dans la roche",
+      "Le tsunami a épargné le site d’Onagawa avec une vague inférieure à 5 m, contrairement aux 14 m observés à Fukushima Daiichi",
+      "Ses trois réacteurs ont tous subi une fusion partielle du cœur, mais les rejets sont restés confinés à l’intérieur des bâtiments",
+      "Ses protections anti-tsunami surélevées ont contenu une vague de 14 m et son gymnase a abrité les villageois pendant trois mois"
+    ],
+    "correctIndex": 3,
+    "explanation": "Située à 60 km de l’épicentre — deux fois plus près que Fukushima Daiichi —, la centrale d’Onagawa possédait des réacteurs de même technologie mais exploités par un autre opérateur. Celui-ci avait dimensionné les défenses selon les données historiques régionales, combinant une surélévation du site à 14,7 m au-dessus de la mer et un mur anti-tsunami de 14 m (contre 5,7 m à Fukushima Daiichi). Épargnée par les dommages majeurs face à la vague de 14 m, la centrale a accueilli les villageois voisins dans son gymnase durant trois mois.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1024_2",
+    "factSheetId": 1024,
+    "question": "Quel est le devenir des trois réacteurs de la centrale d’Onagawa après les vérifications et travaux engagés depuis 2011 ?",
+    "choices": [
+      "Les trois réacteurs ont redémarré dès l’automne 2011 après de simples inspections visuelles sans aucune mise aux normes requise",
+      "Le réacteur 1 ne redémarrera pas pour raisons économiques, le 2 a redémarré en octobre 2024 et le 3 est en vérification sismique",
+      "Les trois unités ont été définitivement arrêtées et mises sous sarcophage en raison de l’inondation complète des salles des machines",
+      "Le réacteur 1 a redémarré en octobre 2024 comme tête de série, tandis que les réacteurs 2 et 3 sont en cours de démantèlement"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les trois réacteurs d’Onagawa ont subi certains dommages lors du séisme, sans accident majeur. L’exploitant a renoncé à redémarrer le premier réacteur, jugeant le coût de remise aux nouvelles normes trop élevé au regard de sa puissance et de sa durée de vie restante. En revanche, le deuxième réacteur a redémarré en octobre 2024 après réparations et mise aux normes, et le troisième fait l’objet d’une campagne de vérification sismique préalable à une éventuelle demande d’autorisation.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1109_1",
+    "factSheetId": 1109,
+    "question": "Comment l’arrêt ou le ralentissement des programmes nucléaires après Tchernobyl a-t-il indirectement accru la pollution ?",
+    "choices": [
+      "Le recours aux énergies fossiles en substitution a pu accroître les émissions de CO₂ de 97 à 240 millions de tonnes par an",
+      "La baisse de la production électrique totale a forcé les industries à recourir massivement aux générateurs diesel individuels",
+      "Les chantiers abandonnés ont libéré d’importantes quantités de graphite et de métaux lourds dans les nappes phréatiques d’Europe",
+      "La baisse des investissements de sûreté a augmenté les rejets thermiques et chimiques des centrales restées en activité en Europe"
+    ],
+    "correctIndex": 0,
+    "explanation": "Après l’accident de Tchernobyl en 1986, plusieurs pays (comme les Pays-Bas, le Brésil, les Philippines ou la Yougoslavie) ont stoppé ou ralenti leurs projets électronucléaires sous la pression d’une opinion publique ayant perdu confiance. En substituant environ 240 TWh/an d’électricité nucléaire non réalisée entre 1986 et 1996 par du charbon ou du gaz, ce report vers les énergies fossiles a pu augmenter les émissions annuelles de CO₂ d’environ 97 à 240 millions de tonnes entre 1996 et 2006.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1109_2",
+    "factSheetId": 1109,
+    "question": "Quel bilan antérieur à Tchernobyl le directeur général de l’AIEA, Hans Blix, rappelait-il en septembre 1986 pour souligner le tournant de l’accident ?",
+    "choices": [
+      "L’absence totale d’incident dans les centrales commerciales avant 1986, y compris lors de l’événement de Three Mile Island",
+      "La fermeture immédiate de la moitié des centrales européennes en quelques mois malgré un bilan sanitaire nul pour la population",
+      "L’accumulation de 3 800 années-réacteur commerciales sans aucun accident mortel par rayonnement ni rejet massif dans l’atmosphère",
+      "Le doublement du parc nucléaire mondial entre 1979 et 1986 malgré un rejet radioactif majeur enregistré à Three Mile Island en 1979"
+    ],
+    "correctIndex": 2,
+    "explanation": "En septembre 1986, Hans Blix rappelait qu’avant Tchernobyl, l’industrie électronucléaire commerciale avait accumulé 3 800 années-réacteur sans aucun accident mortel dû aux rayonnements ni rejet radioactif à grande échelle dans l’atmosphère. Alors que la confiance du public revenait progressivement après Three Mile Island (1979) — dont l’impact sanitaire fut nul —, Tchernobyl a montré qu’un accident civil pouvait avoir des conséquences très sévères, inversant la dynamique en Europe.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1110_1",
+    "factSheetId": 1110,
+    "question": "Pourquoi Tchernobyl n’est-il pas considéré comme la pire catastrophe industrielle du XXe siècle sur le plan du bilan humain ?",
+    "choices": [
+      "La catastrophe de Tchernobyl n’a provoqué aucun décès immédiat ni aucune pathologie attribuable aux rayonnements ionisants",
+      "L’explosion de l’usine de pesticides de Bhopal en 1984 n’a fait que quelques centaines de victimes, bien loin des bilans de Tchernobyl",
+      "Seuls les personnels militaires présents sur place ont été exposés à Tchernobyl, excluant toute conséquence sanitaire civile",
+      "L’accident chimique de Bhopal en Inde en 1984 présente un bilan bien supérieur, estimé entre 5 000 et 25 000 morts"
+    ],
+    "correctIndex": 3,
+    "explanation": "Si Tchernobyl (1986) reste le plus grave accident du nucléaire civil, la pire catastrophe industrielle du XXe siècle demeure l’accident chimique de Bhopal en Inde (1984). L’explosion d’une usine de pesticides y a provoqué au moins 3 800 morts immédiates selon l’OMS et exposé plus de 500 000 personnes au gaz toxique selon l’OIT, avec une fourchette cumulée de 5 000 à 25 000 morts et de 200 000 à 800 000 blessés recensée par la base ARIA.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1110_2",
+    "factSheetId": 1110,
+    "question": "Selon les bilans de l’UNSCEAR et de l’OMS pour l’accident de Tchernobyl, quels ordres de grandeur distinguent les effets avérés et les projections ?",
+    "choices": [
+      "134 morts immédiates sur le site, 4 000 décès confirmés dès 1986 et plus de 200 000 cancers mortels recensés en Europe",
+      "2 morts immédiates, 28 décès en 1986 parmi 134 irradiations aiguës, et jusqu’à 4 000 décès projetés chez les plus exposés",
+      "28 morts immédiates parmi les civils, 6 000 décès de la thyroïde avant 2005 et 25 000 victimes cumulées selon l’UNSCEAR",
+      "50 morts immédiates lors de l’explosion, 500 000 syndromes d’irradiation aiguë et aucune projection de mortalité à long terme"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les évaluations distinguent les décès directs des projections à long terme : l’UNSCEAR recense 2 morts immédiates et 134 cas de syndrome d’irradiation aiguë (avec 28 décès en 1986), ainsi que plus de 6 000 cancers de la thyroïde chez des personnes exposées dans l’enfance ou l’adolescence, dont 15 mortels à la date du bilan. En 2005, l’OMS indiquait moins de 50 décès directement attribués aux radiations tout en retenant jusqu’à 4 000 décès supplémentaires possibles parmi les groupes les plus exposés.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1128_1",
+    "factSheetId": 1128,
+    "question": "Quelle série de décisions politiques et industrielles illustre l’impact négatif rapide de Tchernobyl en Europe de l’Ouest ?",
+    "choices": [
+      "L’Allemagne a arrêté ses réacteurs dès 1986, la Suède a fermé ses 12 unités avant 1990 et l’Italie a maintenu ses 8 000 MW",
+      "Tous les pays affectés par les retombées, dont les États-Unis, ont adopté dès 1986 une interdiction définitive de construire",
+      "L’Italie a annulé 8 000 MW de projets, la Finlande a retiré une demande de 5e réacteur et la Suisse a voté un moratoire en 1990",
+      "La Suisse a relancé le chantier de Kaiseraugst en 1988 tandis que l’Italie a remplacé son parc par des surgénérateurs rapides"
+    ],
+    "correctIndex": 2,
+    "explanation": "En Europe occidentale, Tchernobyl a rapidement freiné le nucléaire : l’électricien italien ENEL a annulé 8 000 MW de nouvelles capacités et son projet trinational de réacteur à neutrons rapides, le finlandais TVO a retiré sa demande pour un 5e réacteur, et la Suisse a abandonné Kaiseraugst en 1988 avant d’approuver un moratoire en 1990. Par ailleurs, le SPD allemand (dans un pays à 30 % nucléaire en 1986) a prôné une sortie en 10 ans, et la Suède a avancé la fermeture de ses deux premières tranches.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1128_2",
+    "factSheetId": 1128,
+    "question": "Comment les programmes nucléaires de Pologne et d’URSS ont-ils évolué après l’accident de Tchernobyl ?",
+    "choices": [
+      "La Pologne a annulé un objectif de 5 000 MW en 1990 et les projets soviétiques ont stagné, loin des 200 GW prévus pour 2000",
+      "La Pologne a doublé la capacité prévue à Zarnowiec tandis que l’URSS a atteint ses prévisions de 200 GW dès l’an 2000",
+      "L’URSS a immédiatement arrêté tous ses réacteurs en construction dès 1986, imitant le moratoire voté par le parlement polonais",
+      "Aucune opposition ne s’est manifestée dans le bloc soviétique, où les 32 réacteurs en construction en 1986 ont tous été achevés"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les réactions dans le bloc soviétique ont été plus mitigées qu’à l’Ouest, mais l’élan nucléaire s’y est néanmoins essoufflé. La Pologne a reporté en 1986 puis annulé en 1990 un objectif de 5 000 MW pour l’an 2000, notamment sous l’effet d’une forte opposition locale à Zarnowiec. De son côté, l’URSS a continué à promouvoir le nucléaire tout en voyant ses chantiers stagner : Russie et Ukraine totalisent aujourd’hui 42 GW (53 réacteurs), bien en deçà des 200 GW prévus avant l’accident.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1164_1",
+    "factSheetId": 1164,
+    "question": "Quelles transformations majeures la filière nucléaire a-t-elle mises en œuvre après la catastrophe de Tchernobyl ?",
+    "choices": [
+      "L’arrêt immédiat de tous les réacteurs RBMK dans le monde dès 1986 et l’interdiction de toute conception antérieure à l’EPR",
+      "Le renforcement des réacteurs RBMK, la promotion d’une culture de sûreté et la création de WANO pour partager l’expérience",
+      "La fermeture obligatoire de toutes les centrales de génération 2 avant leur troisième visite décennale à travers l’Europe",
+      "Le maintien du cloisonnement entre pays sans partage des incidents, chaque autorité refusant toute recommandation de l’AIEA"
+    ],
+    "correctIndex": 1,
+    "explanation": "Après Tchernobyl, l’AIEA a mandaté le groupe INSAG, dont les 28 rapports (à commencer par INSAG-1 et INSAG-7) ont posé une doctrine internationale fondée sur la « culture de sûreté », la transparence et la formation des opérateurs. Les réacteurs RBMK ont été modifiés (réduction du coefficient de vide positif, barres de contrôle modifiées et plus rapides, règles d’exploitation strictes) et l’association WANO a été créée en 1989 pour partager les retours d’expérience.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1164_2",
+    "factSheetId": 1164,
+    "question": "Comment la prise en compte des accidents graves a-t-elle évolué dans la conception de l’EPR puis sur le parc français existant ?",
+    "choices": [
+      "Seuls les réacteurs EPR comportent des dispositifs contre l’hydrogène, les tranches de génération 2 en étant techniquement privées",
+      "La stabilisation du corium a été abandonnée sur les réacteurs de 900 MW car jugée incompatible avec leur enceinte existante",
+      "Les réacteurs de génération 3 suppriment tout risque d’accident grave uniquement en réduisant le temps d’insertion des barres",
+      "L’EPR intègre dès l’origine des systèmes pour contenir le corium, tandis que la 4e visite décennale en adapte aux 900 et 1300 MW"
+    ],
+    "correctIndex": 3,
+    "explanation": "Contrairement aux modèles antérieurs, les réacteurs de génération 3 tels que l’EPR intègrent dès la conception des dispositifs destinés aux accidents graves : rétention du corium pour éviter la percée de l’enceinte, maîtrise du risque hydrogène et évacuation de la chaleur même en perte totale d’alimentation électrique. En France, la quatrième visite décennale des réacteurs de 900 et 1300 MW (génération 2) intègre également des dispositifs pour stabiliser le corium, illustrant la convergence des exigences de sûreté.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1165_1",
+    "factSheetId": 1165,
+    "question": "Pourquoi un scénario comparable à l’accident de Tchernobyl est-il physiquement impossible sur les réacteurs nucléaires français ?",
+    "choices": [
+      "Les REP français utilisent l’eau comme modérateur et caloporteur, sans graphite ni coefficient de vide positif instable",
+      "Les réacteurs français fonctionnent sans modérateur ni barres de contrôle grâce à un circuit d’eau bouillante sans pression",
+      "L’absence totale de générateurs de vapeur sur les REP empêche toute montée en pression à l’intérieur du circuit primaire",
+      "Les réacteurs français utilisent des barres de contrôle à extrémité en graphite qui bloquent instantanément toute fission"
+    ],
+    "correctIndex": 0,
+    "explanation": "Contrairement au RBMK soviétique — qui associait un modérateur en graphite à de l’eau bouillante et présentait un fort coefficient de vide positif instable —, les réacteurs français sont des réacteurs à eau pressurisée (REP) utilisant l’eau comme modérateur et caloporteur. De plus, les REP bénéficient d’une enceinte de confinement et de barres de contrôle sans extrémité en graphite qui s’insèrent en deux secondes, contre plusieurs dizaines de secondes sur le RBMK de 1986.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1165_2",
+    "factSheetId": 1165,
+    "question": "Sur un réacteur français à eau pressurisée (REP), quel incident affectant les générateurs de vapeur est étudié par les autorités de sûreté, et avec quelles conséquences ?",
+    "choices": [
+      "Une fusion immédiate du cœur en deux secondes, impossible à gérer depuis la salle de commande faute d’études",
+      "Une dégradation avancée du combustible suivie d’une destruction directe de l’enceinte sans possibilité de refroidir",
+      "Une rupture de tubes, maîtrisable par procédures et entraînant des conséquences radiologiques très limitées",
+      "Un emballement nucléaire lié à l’absence d’eau modératrice, générant un rejet radioactif majeur à l’atmosphère"
+    ],
+    "correctIndex": 2,
+    "explanation": "Contrairement aux scénarios catastrophistes avancés dans « Tchernobyl sur Seine », EDF et les autorités de sûreté ont largement étudié depuis les années 1980 les défaillances et ruptures de tubes de générateurs de vapeur. Couvert par des procédures éprouvées en salle de commande et enrichi par le retour d’expérience du palier 900 MW (vers les paliers 1300 MW, N4 et EPR), cet incident raisonnablement envisageable n’entraîne ni dégradation avancée du cœur ni rejet massif, mais des conséquences radiologiques très limitées.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1167_1",
+    "factSheetId": 1167,
+    "question": "Pourquoi le risque d’un nouvel accident nucléaire majeur de type fusion du cœur est-il aujourd’hui écarté sur le site de Tchernobyl ?",
+    "choices": [
+      "Les réacteurs sont définitivement arrêtés depuis 2000 et le combustible usé a été retiré vers des entreposages dédiés",
+      "L’ensemble du réacteur 4 détruit et de ses matières radioactives a déjà été entièrement démantelé hors du site en 2017",
+      "Les trois autres réacteurs du site ont été remis en service sous surveillance après le transfert du combustible vers l’ISF-2",
+      "Le premier sarcophage de 1986 a été démoli avant 2008, supprimant toute matière contaminée sous l’arche de confinement"
+    ],
+    "correctIndex": 0,
+    "explanation": "Les réacteurs du site de Tchernobyl sont à l’arrêt définitif depuis 2000, rendant impossible toute fusion du cœur liée à une réaction nucléaire en chaîne. Le combustible usé a été retiré et fait l’objet d’un transfert progressif de la piscine ISF-1 vers une installation d’entreposage à sec (ISF-2) conçue pour 100 ans. Le réacteur n° 4 est confiné sous l’arche achevée en 2017 et les trois autres réacteurs relèvent d’un démantèlement différé visant l’horizon 2060.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1167_2",
+    "factSheetId": 1167,
+    "question": "Quel a été l’effet réel de l’impact d’un drone sur l’arche de confinement de Tchernobyl le 14 février 2025 ?",
+    "choices": [
+      "L’impact a provoqué un rejet massif d’éléments radioactifs dans l’atmosphère nécessitant l’évacuation des équipes du site",
+      "La déflagration a entraîné l’effondrement total de l’arche de 2017 ainsi que la remise en criticité du réacteur n° 4",
+      "Une perforation et un incendie ont altéré l’arche sans faire de victime ni provoquer de hausse mesurable de la radioactivité",
+      "Le choc n’a laissé aucune trace sur la structure de l’arche et ses fonctions de sûreté sont restées totalement intactes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le 14 février 2025, l’impact d’un drone a perforé la paroi de l’arche et déclenché un incendie sans faire de victime ni provoquer d’augmentation mesurable de la radioactivité dans l’environnement, confirmant l’efficacité globale du confinement. L’événement a néanmoins endommagé certains équipements et compromis partiellement la capacité de confinement de l’ouvrage, bien qu’une dispersion extérieure nécessiterait des conditions extrêmes de remise en suspension des matières situées sous le premier sarcophage.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1170_1",
+    "factSheetId": 1170,
+    "question": "Dans « La Supplication » de Svetlana Alexeïvitch, quel élément relève d’un fait avéré et non d’une rumeur infondée sur Tchernobyl ?",
+    "choices": [
+      "La découverte ultérieure de fosses communes abritant des milliers de cadavres humains autour du site",
+      "L’irradiation aiguë de pompiers exposés au feu et les mensonges officiels sur l’évacuation temporaire",
+      "La déportation de l’ensemble des habitants évacués vers des camps d’internement situés en Sibérie",
+      "La disparition définitive de toute faune sauvage dans les territoires contaminés au-delà de 1986"
+    ],
+    "correctIndex": 1,
+    "explanation": "Publié en 1997 à partir d’entretiens réalisés entre 1994 et 1996, « La Supplication » rapporte des faits réels, comme l’irradiation aiguë des pompiers ou les mensonges des autorités soviétiques annonçant un retour en quelques jours. En revanche, l’ouvrage mêle ces témoignages à des rumeurs contredites par les études scientifiques (fosses communes humaines, déportation en Sibérie, extinction de la faune hors forêt proche).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1170_2",
+    "factSheetId": 1170,
+    "question": "Que concluent les études scientifiques internationales évaluées par les pairs sur les malformations congénitales autour de Tchernobyl ?",
+    "choices": [
+      "Elles confirment un doublement durable des malformations dans toute l’Ukraine et la Biélorussie",
+      "Elles établissent une hausse marquée limitée aux enfants nés durant les cinq années suivant 1986",
+      "Elles relèvent un excès proportionnel aux rejets d’iode 131 sur l’ensemble du territoire européen",
+      "Elles n’ont mis en évidence aucune augmentation avérée des malformations congénitales"
+    ],
+    "correctIndex": 3,
+    "explanation": "Les études scientifiques conduites dans les territoires contaminés et soumises à l’évaluation par les pairs au niveau international n’ont révélé aucune hausse des malformations congénitales, contrairement aux rumeurs persistantes. Pour distinguer le vrai du faux sur les conséquences de Tchernobyl, les synthèses de l’UNSCEAR ainsi que des autorités de sûreté canadienne et française servent de référence.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1262_1",
+    "factSheetId": 1262,
+    "question": "Quelle a été la conséquence énergétique et climatique de l’abandon du projet de centrale nucléaire à Plogoff en Bretagne ?",
+    "choices": [
+      "Le maintien ou la construction de centrales fossiles au fioul, au charbon et au gaz pour sécuriser la tension du réseau breton",
+      "Le remplacement immédiat de toute la production régionale par des parcs éoliens marins dès les années 1980 sans apport fossile",
+      "La fermeture définitive des centrales thermiques de Cordemais, Brennilis et Dirinon grâce aux économies d’énergie locales",
+      "Le raccordement de la Bretagne aux centrales du nord et du sud grâce au seul filet de sécurité 225 kV sans aucune centrale fossile"
+    ],
+    "correctIndex": 0,
+    "explanation": "Faute de production nucléaire à l’extrémité ouest de la Bretagne pour soutenir la tension électrique locale, EDF a dû mettre en service dès 1981 les turbines au fioul de Brennilis et Dirinon (~100 kt de CO₂/an, maintenues au-delà de 45 ans) et ajouter deux tranches au charbon à Cordemais (250 kt de CO₂ en 2024). Plus tard, le Pacte électrique breton de 2010 a conduit à la construction de la centrale à gaz fossile de Landivisiau (275 kt de CO₂/an).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1262_2",
+    "factSheetId": 1262,
+    "question": "Quelle était la puissance prévue pour la centrale de Plogoff, et à quoi celle-ci correspondait-elle à l’échelle de la Bretagne ?",
+    "choices": [
+      "450 MW pour une seule tranche expérimentale, soit moins de 10 % des besoins électriques annuels de la pointe régionale bretonne",
+      "3 200 MWe au total sur deux réacteurs, soit exactement l’équivalent de la capacité ajoutée ensuite au charbon à Cordemais",
+      "5 320 MW répartis en quatre unités de 1 330 MW, soit environ le record de consommation électrique enregistré en Bretagne",
+      "1 330 MW sur quatre petites unités côtières, ce qui couvrait tout juste la demande du Finistère hors périodes hivernales"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le projet de centrale nucléaire de Plogoff devait atteindre une puissance de 5 320 MW (4 unités de 1 330 MW), ce qui correspond peu ou prou au record de consommation électrique enregistré en Bretagne selon Eco2Mix. En l’absence de ce projet et de celui de Corsept/Pellerin/Carnet, la sécurité d’approvisionnement a reposé sur des unités thermiques fossiles : Brennilis et Dirinon au fioul, Cordemais (portée à 3 200 MWe avec le charbon) et la centrale à gaz de Landivisiau (450 MW).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1265_1",
+    "factSheetId": 1265,
+    "question": "Quelle part l’électricité d’origine nucléaire représente-t-elle réellement dans la consommation électrique de la Bretagne ?",
+    "choices": [
+      "Moins de 5 % par an, la production locale renouvelable et gazière couvrant près de 95 % de la consommation bretonne",
+      "Environ 15 % tout au plus, l’éloignement des réacteurs voisins limitant fortement l’acheminement électrique",
+      "Plus de 90 % de la consommation annuelle, la Bretagne n’ayant développé aucune capacité de production locale depuis 2009",
+      "Entre 40 % et 50 % du total consommé grâce aux importations depuis les régions voisines, soit environ 48 % en 2024"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bien qu’elle n’abrite aucune centrale nucléaire en activité et que sa production locale soit passée de moins de 10 % en 2009 à plus de 30 % en 2024, la Bretagne importe encore environ 70 % de son électricité (pour une consommation stable de 21 à 22 TWh/an). Selon les données éCO2mix de RTE et de l’OEB, l’électricité nucléaire importée représente 10,5 TWh sur 21,7 TWh en 2024 (48 %) et atteignait encore 41 % en 2023 malgré une disponibilité réduite du parc.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1265_2",
+    "factSheetId": 1265,
+    "question": "Par quelles régions et depuis quels bassins de production l’électricité nucléaire consommée en Bretagne transite-t-elle principalement ?",
+    "choices": [
+      "Uniquement en provenance directe de la Normandie, les Pays de la Loire n’acheminant aucune production nucléaire",
+      "Depuis la Normandie (Flamanville) et via les Pays de la Loire en provenance des centrales du Centre-Val-de-Loire",
+      "En totalité depuis des centrales nucléaires situées dans les Pays de la Loire, principale région productrice de l’Ouest",
+      "Exclusivement depuis les Pays de la Loire, car la Normandie consomme l’ensemble de sa production sur son propre sol"
+    ],
+    "correctIndex": 1,
+    "explanation": "D’après les flux interrégionaux RTE éCO2mix de 2024, la Bretagne importe de Normandie (dont la production est à 90 % nucléaire, notamment grâce au CNPE de Flamanville) plus de 3 TWh d’électricité nucléaire sur un solde de 3,5 TWh. Parallèlement, sur un solde de 11,5 TWh en provenance des Pays de la Loire, environ 7,5 TWh sont d’origine nucléaire : cette dernière région n’hébergeant aucune centrale nucléaire, l’électricité y transite principalement depuis les CNPE du Centre-Val-de-Loire.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1272_1",
+    "factSheetId": 1272,
+    "question": "Quel obstacle physique majeur limite l’autosuffisance électrique de la Bretagne avec le seul couple éolien et biogaz ?",
+    "choices": [
+      "L’absence de relief pour le pompage-turbinage et de structures géologiques adaptées au stockage intersaisonnier du gaz",
+      "L’impossibilité technique d’installer des éoliennes en mer ou à terre en quantité suffisante pour produire 22 TWh par an",
+      "Un potentiel maximal de méthanisation nul dans la région, ne permettant pas d’alimenter la moindre centrale thermique",
+      "La décarbonation déjà achevée des transports routiers bretons, qui fonctionnent entièrement sans produits pétroliers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sur le plan annuel brut, l’éolien pourrait produire les 22 TWh d’électricité bretonne (avec par exemple 12 parcs comme Saint-Brieuc ou 2 000 turbines terrestres de 5 MW). Mais son intermittence exigerait soit un stockage de longue durée (> 1 semaine), impossible par pompage-turbinage faute de relief majeur, soit 3 à 4 GW de centrales thermiques d’appoint. Or le stockage intersaisonnier du gaz requiert de larges aquifères profonds ou des dômes de sel, absents en Bretagne.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1272_2",
+    "factSheetId": 1272,
+    "question": "En tenant compte de l’électrification des usages fossiles (13 TWh de gaz et 34 TWh de pétrole), comment évoluerait le besoin électrique breton ?",
+    "choices": [
+      "La demande resterait stable à 22 TWh/an grâce à la baisse de consommation, laissant 13 TWh de biogaz excédentaires",
+      "La demande passerait de 22 à 35 TWh/an, exigeant de multiplier par 7 la production bas-carbone et 10 TWh de gaz d’appoint",
+      "La demande atteindrait 69 TWh/an, dépassant de plus du triple la capacité maximale d’accueil du parc éolien en mer",
+      "La demande passerait à 35 TWh/an sans aucun besoin de centrales thermiques d’appoint grâce au potentiel de biogaz de 34 TWh"
+    ],
+    "correctIndex": 1,
+    "explanation": "Une autosuffisance énergétique complète impose d’intégrer les 13 TWh/an de gaz et les 34 TWh/an de produits pétroliers (majoritairement des carburants routiers). Leur électrification ferait passer la consommation électrique bretonne de 22 à 35 TWh/an, imposant de multiplier par 7 la production bas-carbone actuelle et d’utiliser 10 TWh de gaz pour les centrales d’appoint (dans la limite du potentiel de méthanisation de 13 TWh, sans résoudre le stockage saisonnier).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1273_1",
+    "factSheetId": 1273,
+    "question": "Quelle particularité géographique et technique explique la fragilité historique du réseau électrique breton ?",
+    "choices": [
+      "La densité très élevée de lignes 400 kV bouclées autour de Brest provoque des surtensions permanentes sur le littoral nord",
+      "L’absence d’interconnexion avec les Pays de la Loire isole totalement la Bretagne du réseau national pendant les pointes d’hiver",
+      "Formant une péninsule électrique divisée en deux branches peu reliées, la région subit des chutes de tension lors des forts imports",
+      "Les centrales nucléaires situées dans le Finistère saturent les lignes locales vers l’est lors des phases de forte production"
+    ],
+    "correctIndex": 2,
+    "explanation": "Avec peu de production locale, la Bretagne constitue une péninsule électrique en antenne, éloignée des grands sites de production (après Cordemais, les réacteurs les plus proches sont à Chinon, presque deux fois plus loin) et divisée en deux branches nord et sud mal interconnectées. Lors des forts transits d’importation, la chute de tension le long des lignes menace de franchir un seuil critique obligeant à couper l’électricité, à l’origine du quasi-blackout du 12 janvier 1987.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1273_2",
+    "factSheetId": 1273,
+    "question": "Pourquoi le « filet de sécurité » souterrain à 225 kV a-t-il été choisi en Bretagne, et quelle limite conserve-t-il à long terme ?",
+    "choices": [
+      "Plus performant qu’un bouclage 400 kV, il permet déjà de fermer Landivisiau, Brennilis et Dirinon sans perte de sécurité",
+      "Imposé par la fermeture de Chinon en 2026, il rend inutile toute nouvelle production locale malgré l’électrification future",
+      "Conçu pour exporter l’excédent breton vers la Normandie, il empêche désormais toute saturation du réseau par les renouvelables",
+      "Retenu pour son compromis coût-acceptation face au bouclage 400 kV, il reste dépendant de Landivisiau et d’une demande stable"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pour relier le nord et le sud de la Bretagne, la liaison souterraine à 225 kV a été préférée à un bouclage à 400 kV — pourtant plus performant pour la sécurité d’approvisionnement — en raison d’un meilleur équilibre entre coût et acceptation. Toutefois, ce renforcement n’est efficace qu’en complément de la centrale à gaz de Landivisiau et avec une consommation stable : l’électrification des usages fossiles et la fermeture future des centrales thermiques locales rouvriront la vulnérabilité du réseau.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1279_1",
+    "factSheetId": 1279,
+    "question": "Quel rôle stratégique la centrale à gaz de Landivisiau joue-t-elle pour le système électrique du Finistère, et à quel prix climatique ?",
+    "choices": [
+      "Elle maintient la tension à l’ouest pour permettre la fermeture de Cordemais, tout en émettant 275 kt de CO₂ par an",
+      "Elle produit plus de 10 TWh par an d’électricité décarbonée grâce à du biométhane breton stocké localement",
+      "Elle remplace intégralement les centrales au fioul de Brennilis et Dirinon, désormais toutes deux démantelées",
+      "Elle suffit à alimenter toute la région Bretagne de manière autonome, supprimant le recours aux importations électriques"
+    ],
+    "correctIndex": 0,
+    "explanation": "Planifiée par le Pacte électrique breton de 2010 et mise en service en 2022, la centrale de Landivisiau fournit une capacité de production à l’extrême ouest pour éviter l’écroulement de tension lors des pointes et permettre l’arrêt définitif de la centrale à charbon de Cordemais. Elle sécurise ainsi le Finistère, mais au prix de 275 kt de CO₂ par an (pour ~0,7 TWh produits, soit l’équivalent de 140 000 voitures), sans plan de fermeture pour les centrales au fioul de Brennilis et Dirinon (100 kt de CO₂/an).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1279_2",
+    "factSheetId": 1279,
+    "question": "Quelles conditions économiques et d’approvisionnement ont accompagné l’exploitation de la centrale de Landivisiau ?",
+    "choices": [
+      "Une rentabilité assurée sur le seul marché de l’électricité sans aide publique, grâce à du biogaz produit dans le Finistère",
+      "Une garantie de capacité publique de 42 M€/an, un renforcement du réseau gazier et du GNL de schiste importé via Montoir",
+      "Un raccordement sans renforcement sur le réseau gazier breton, jugé déjà largement capacitaire avant 2022 par GRTgaz",
+      "Une mise en service dès 2016 financée intégralement par les collectivités bretonnes sans soutien financier de l’État français"
+    ],
+    "correctIndex": 1,
+    "explanation": "Non rentable dans les conditions de marché, la centrale de Landivisiau bénéficie d’un fort soutien public avec une garantie de capacité de 42 M€/an accordée à son exploitant. Elle est alimentée par du gaz naturel liquéfié (GNL de schiste étasunien) importé via le terminal méthanier de Montoir-de-Bretagne, et son raccordement a contraint GRTgaz (aujourd’hui Natran) à renforcer le réseau gazier breton.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1280_1",
+    "factSheetId": 1280,
+    "question": "Pourquoi une centrale nucléaire implantée en Bretagne aurait-elle avant tout une vocation régionale plutôt que d’alimenter Paris ?",
+    "choices": [
+      "Le réseau électrique breton ne dispose d’aucune ligne à haute tension permettant d’exporter de l’électricité hors de la péninsule",
+      "La région Île-de-France est déjà entièrement autosuffisante grâce à des centrales construites à l’intérieur de la métropole",
+      "Une paire d’EPR2 produit moins de 5 TWh/an, ce qui ne couvrirait même pas un quart de la consommation actuelle du Finistère",
+      "L’électrification des usages portera les besoins bretons vers 35–40 TWh/an et le surplus alimenterait d’abord les Pays de la Loire"
+    ],
+    "correctIndex": 3,
+    "explanation": "Si une paire d’EPR2 (2 × 1 650 MWe, soit 20 à 25 TWh/an) dégagerait sur le papier un solde exportateur face aux 22 TWh actuels de la Bretagne, trois facteurs absorbent cette marge. D’une part, les Pays de la Loire voisins sont eux aussi fortement déficitaires en électricité, et un réseau moins fragile renforcerait l’attractivité industrielle (par exemple autour de Brest). D’autre part, la décarbonation par électrification des usages portera la demande bretonne vers 35 à 40 TWh/an après 2050.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1280_2",
+    "factSheetId": 1280,
+    "question": "Comment la situation géographique et énergétique de la Normandie éclaire-t-elle l’approvisionnement de l’Île-de-France par rapport à la Bretagne ?",
+    "choices": [
+      "Plus éloignée de Paris que la Bretagne, la Normandie importe l’essentiel de son électricité pour ses 9 réacteurs côtiers",
+      "La Normandie consomme 75 TWh/an et ne peut rien exporter, ce qui expliquerait le besoin de quatre EPR2 en Bretagne pour Paris",
+      "Située à 150 km de Paris contre 500 km pour Plogoff, la Normandie produit 75 TWh/an pour 25 TWh de consommation locale",
+      "Plogoff se trouve à 150 km de Paris, ce qui rendait son transport d’électricité trois fois plus court que depuis Paluel"
+    ],
+    "correctIndex": 2,
+    "explanation": "La Normandie dispose de 9 réacteurs (8 de 1 330 MWe et 1 EPR de 1 600 MWe) produisant 75 TWh/an pour une consommation régionale de 25 TWh, tout en n’étant située qu’à 150 km de l’Île-de-France contre 500 km pour Plogoff. À l’inverse, un programme nucléaire en Bretagne/Pays-de-la-Loire resterait strictement voué à l’alimentation régionale tant qu’il ne dépasserait pas quatre tranches équivalentes EPR (~45 TWh/an).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1288_1",
+    "factSheetId": 1288,
+    "question": "Pourquoi les énergies marines (hydrolien, marémoteur, houlomoteur) ne permettent-elles pas en pratique d’approvisionner toute la Bretagne ?",
+    "choices": [
+      "Le potentiel physique de la houle et des marées est nul le long des côtes atlantiques et de la Manche en Bretagne",
+      "Leurs coûts sont prohibitifs en milieu marin agressif et couvrir la demande exigerait de saturer tout le littoral breton",
+      "Aucune usine marémotrice ni aucun dispositif houlomoteur n’a encore jamais atteint le stade industriel dans le monde",
+      "Les usines marémotrices construites dans le golfe du Morbihan et la rade de Brest exploitent déjà 100 % des marées"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pour l’hydrolien, l’environnement marin agressif (sel, abrasion sédimentaire, encrassement biologique) rend les coûts de construction et de maintenance prohibitifs, sans déploiement industriel nulle part dans le monde. Le potentiel marémoteur additionnel impliquerait de sacrifier la rade de Brest, le golfe du Morbihan ou la baie du Mont-Saint-Michel. Enfin, pour le houlomoteur (250 à 500 €/MWh), couvrir la consommation bretonne nécessiterait plus de 16 000 machines Pelamis, soit 5 rangées ceinturant toute la côte.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1288_2",
+    "factSheetId": 1288,
+    "question": "Au Raz Blanchard, comment évolue la puissance hydrolienne moyenne entre petites et grandes marées lorsque la vitesse du courant double ?",
+    "choices": [
+      "La puissance productible varie d’un facteur 8 (soit 2 au cube) selon un cycle lunaire d’environ deux semaines",
+      "La puissance reste strictement constante grâce au déphasage automatique des courants entre marée haute et marée basse",
+      "La puissance double exactement comme la vitesse du courant, permettant une production de base totalement lissée",
+      "La puissance varie d’un facteur 4 seulement, la densité de l’eau salée amortissant les variations de vitesse"
+    ],
+    "correctIndex": 0,
+    "explanation": "Même en déployant des hydroliennes sur des sites aux horaires de marées déphasés, la production reste modulée par le coefficient de marée suivant un cycle d’environ deux semaines (lié à l’orbite lunaire d’un peu moins de 28 jours, comme on l’observe à l’usine de la Rance sur Eco2Mix). Au Raz Blanchard, lorsque la vitesse du courant varie d’un facteur 2 entre petites et grandes marées, la puissance moyenne journalière productible varie d’un facteur 8 (2 au cube).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1468_1",
+    "factSheetId": 1468,
+    "question": "Que changerait concrètement en Suisse la levée de l’interdiction de construire de nouvelles centrales nucléaires ?",
+    "choices": [
+      "Elle supprimerait les procédures d’autorisation fédérales afin d’accélérer la mise en service de réacteurs sans contrôle",
+      "Elle autoriserait automatiquement des centrales exemptées de critères probabilistes pour faciliter les modèles expérimentaux",
+      "Elle permettrait de déposer de nouveaux projets, qui resteraient soumis à la LENu, à l’OENu et au contrôle de l’IFSN",
+      "Elle transférerait la surveillance de la sûreté nucléaire de l’IFSN vers les exploitants privés des futurs réacteurs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lever l’interdiction de construire de nouvelles centrales en Suisse ne signifie ni autoriser n’importe quel réacteur ni supprimer les exigences légales de sûreté. Tout nouveau projet devrait respecter la loi sur l’énergie nucléaire (LENu) et son ordonnance d’application (OENu), et demeurerait placé sous la surveillance de l’Inspection fédérale de la sécurité nucléaire (IFSN), l’entité indépendante chargée de contrôler la sûreté nucléaire.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1468_2",
+    "factSheetId": 1468,
+    "question": "Quel critère quantitatif l’ordonnance suisse sur l’énergie nucléaire (OENu) impose-t-elle déjà pour la conception de nouvelles centrales ?",
+    "choices": [
+      "Une fréquence maximale d’endommagement du cœur de 10⁻² par an, vérifiée uniquement après la mise en service du réacteur",
+      "L’absence d’étude probabiliste de sûreté pour les réacteurs dotés de systèmes passifs utilisant la convection naturelle",
+      "Une probabilité d’incident limitée à un événement tous les 1 000 ans, sans exigence concernant l’endommagement du cœur",
+      "Une fréquence moyenne d’endommagement du cœur inférieure ou égale à 10⁻⁵ par an, soit environ une fois tous les 100 000 ans"
+    ],
+    "correctIndex": 3,
+    "explanation": "Pour évaluer les risques d’une centrale, les spécialistes réalisent des études probabilistes de sûreté (EPS). En Suisse, l’article 24, alinéa 1, lettre b de l’OENu impose déjà aux nouvelles installations que la fréquence moyenne d’endommagement du cœur ne dépasse pas 10⁻⁵ par an (soit un événement en moyenne tous les 100 000 ans). Les réacteurs récents peuvent en outre intégrer des systèmes passifs reposant sur la gravité ou la convection naturelle, dont la fiabilité doit être démontrée.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1494_1",
+    "factSheetId": 1494,
+    "question": "Quelle part de la consommation actuelle de gaz en Bretagne l’agrogaz pourrait-il couvrir selon les études publiques (DREAL) à l’horizon 2030 ?",
+    "choices": [
+      "Environ 27 % seulement (3,8 TWh), ce qui oblige à le réserver à des usages difficilement électrifiables comme les engrais",
+      "Près de 100 % dès 2030, permettant de remplacer intégralement le gaz fossile dans le chauffage et la production électrique",
+      "Environ 89 % en tenant compte de toutes les pertes de collecte et de purification, sans concurrence avec les usages agricoles",
+      "Moins de 5 % en raison de l’absence totale de surface agricole utile importante dans l’économie régionale de la Bretagne"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bien que le potentiel théorique maximal breton atteigne 14,1 TWh d’énergie primaire (89 % des besoins en gaz, au prix de 7 à 10 % de la SAU consacrés aux CIVE), il omet les pertes de collecte, de stockage, de digestion et d’épuration ainsi que les usages agricoles concurrents et les contraintes de rentabilité (~100 €/MWh, soutenus par 1 milliard d’euros de subventions annuelles). Les études de la DREAL évaluent le gisement mobilisable à l’horizon 2030 à 3,8 TWh (27 % de la consommation de gaz), devant cibler des usages comme les engrais.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1494_2",
+    "factSheetId": 1494,
+    "question": "Comment l’empreinte carbone de l’agrogaz (en chaleur utile) se compare-t-elle à celle de l’électricité d’origine nucléaire ?",
+    "choices": [
+      "Les deux énergies présentent une empreinte carbone quasiment identique autour de 4 g CO₂e/kWh sur l’ensemble du cycle de vie",
+      "L’agrogaz présente un bilan nul ou négatif grâce à la photosynthèse, alors que le nucléaire atteint 43 g CO₂e/kWh",
+      "L’agrogaz émet 43 g CO₂e/kWh contre 4 g CO₂e/kWh pour l’électricité nucléaire, soit plus de 10 fois plus pour l’agrogaz",
+      "L’électricité nucléaire émet deux fois plus de gaz à effet de serre que l’agrogaz lorsque les intrants sont d’origine locale"
+    ],
+    "correctIndex": 2,
+    "explanation": "L’électricité constitue le levier le plus efficace pour décarboner les usages qui peuvent l’être. D’après les références de l’ADEME et d’EDF citées sur la filière, l’empreinte carbone de l’agrogaz est de 43 g CO₂e/kWh (en chaleur utile, PCI), contre 4 g CO₂e/kWh pour l’électricité d’origine nucléaire, soit plus de 10 fois moins pour le nucléaire.",
+    "reviewStatus": "draft_ai"
+  }
+]

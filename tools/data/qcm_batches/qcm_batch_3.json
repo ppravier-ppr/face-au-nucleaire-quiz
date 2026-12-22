@@ -1,0 +1,590 @@
+[
+  {
+    "id": "q330_1",
+    "factSheetId": 330,
+    "question": "Quelle est la situation réelle du remplissage des piscines d’entreposage des combustibles usés à La Hague ?",
+    "choices": [
+      "Elles atteignent déjà 100 % de leur capacité et nécessitent des transferts urgents.",
+      "Elles accueillent environ 10 000 tonnes sur 14 000, sans saturation avant 2040.",
+      "Elles dépassent leur capacité maximale et obligent à stopper les réacteurs.",
+      "Elles restent presque vides car la France ne reçoit plus de combustible usé."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les piscines de l’usine Orano de La Hague disposent d’une capacité totale de 14 000 tonnes et entreposent de l’ordre de 10 000 tonnes de combustibles usés. Même sans densification, le seuil de saturation n’est attendu qu’à l’horizon 2040, notamment grâce à l’amélioration du retraitement et au maintien de réacteurs de 900 MW. Pour anticiper cette échéance, Orano a annoncé fin 2024 la construction de trois nouvelles piscines de 6 500 tonnes chacune.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q330_2",
+    "factSheetId": 330,
+    "question": "Pour quelle raison principale les quantités entrantes dans les piscines de La Hague dépassent-elles actuellement les quantités sortantes de 100 à 200 tonnes par an ?",
+    "choices": [
+      "À cause du non-recyclage actuel des combustibles usés à base de MOX.",
+      "À cause de l’arrêt complet des ateliers de retraitement sur le site.",
+      "À cause d’un gonflement thermique des gaines d’uranium dans les bassins.",
+      "À cause de l’interdiction internationale de construire de nouveaux bassins."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les piscines de La Hague se remplissent progressivement à un rythme de 100 à 200 tonnes par an principalement parce que les combustibles usés à base de MOX (mélange d’uranium et de plutonium) ne sont actuellement pas recyclés. Ces assemblages restent donc entreposés sous eau, laquelle assure à la fois une barrière radiologique et le refroidissement de leur chaleur résiduelle. Pour éviter la saturation, Orano porte un projet de densification (+3 600 tonnes) et prévoit trois nouveaux bassins de 6 500 tonnes chacun, dont le premier doit être opérationnel en 2040.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q332_1",
+    "factSheetId": 332,
+    "question": "Quelle est la nature juridique réelle des relations entre l’OMS et l’AIEA ?",
+    "choices": [
+      "L’OMS est placée sous la tutelle de l’AIEA pour toute étude sur les radiations.",
+      "Aucune coopération n’existe entre ces deux agences depuis leur création.",
+      "Elles sont liées par un accord de coopération de 1959 sur un strict plan d’égalité.",
+      "L’AIEA dépend administrativement de l’OMS pour la sûreté des réacteurs civils."
+    ],
+    "correctIndex": 2,
+    "explanation": "L’OMS et l’AIEA sont deux institutions distinctes des Nations unies, liées depuis 1959 par un accord de coopération qui ne subordonne aucune des deux organisations à l’autre. Si certaines clauses de confidentialité ont suscité des controverses, l’OMS a explicitement rappelé en février 2001 que cet accord n’affecte ni son indépendance ni son impartialité. Elle a ainsi publié en toute autonomie ses propres rapports sanitaires sur l’uranium appauvri en 2001 et sur Fukushima en 2013.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q332_2",
+    "factSheetId": 332,
+    "question": "Au sein de l’ONU, quel est le rôle spécifique de l’UNSCEAR vis-à-vis des questions nucléaires et radiologiques ?",
+    "choices": [
+      "Exploiter les centrales nucléaires civiles situées dans les pays en développement.",
+      "Arbitrer les différends commerciaux entre l’OMS et l’AIEA sur la confidentialité.",
+      "Délivrer les autorisations d’exportation d’uranium enrichi entre États membres.",
+      "Étudier scientifiquement les effets des rayonnements ionisants, comme à Fukushima."
+    ],
+    "correctIndex": 3,
+    "explanation": "L’UNSCEAR (Comité scientifique des Nations unies pour l’étude des effets des rayonnements ionisants) est une organisation onusienne distincte de l’OMS et de l’AIEA. Elle publie une très vaste littérature scientifique régulièrement mise à jour, notamment sur les conséquences des accidents de Tchernobyl et de Fukushima. De son côté, l’AIEA veille à l’utilisation sûre et pacifique de l’énergie nucléaire, tandis que l’OMS protège et promeut la santé publique mondiale.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q333_1",
+    "factSheetId": 333,
+    "question": "Pourquoi la filière nucléaire française ne constitue-t-elle pas un « État dans l’État » ?",
+    "choices": [
+      "Parce que les centrales sont gérées directement par des préfets élus localement.",
+      "Parce que le Parlement vote chaque année la production journalière des réacteurs.",
+      "Parce qu’elle est entièrement placée sous le contrôle direct de l’Union européenne.",
+      "Parce qu’elle est encadrée par la loi, le gouvernement et une autorité indépendante."
+    ],
+    "correctIndex": 3,
+    "explanation": "En France, la filière nucléaire est intégrée au cadre démocratique et juridique à plusieurs niveaux : le Code de l’environnement encadre la sûreté, la radioprotection et les déchets, tandis que le gouvernement fixe la politique énergétique via la programmation pluriannuelle de l’énergie (PPE). Le contrôle technique est assuré par l’Autorité de sûreté nucléaire et de radioprotection (ASNR), une autorité administrative indépendante. Enfin, EDF et l’autorité de sûreté publient régulièrement des rapports sur les incidents, les contrôles et les impacts environnementaux.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q333_2",
+    "factSheetId": 333,
+    "question": "En France, de quel pouvoir juridique dispose l’Autorité de sûreté nucléaire et de radioprotection (ASNR) face à une installation non conforme ?",
+    "choices": [
+      "Elle ne peut émettre que des avis consultatifs sans effet contraignant sur EDF.",
+      "Elle fixe les tarifs réglementés de vente de l’électricité aux particuliers.",
+      "Elle peut ordonner l’arrêt de toute installation qui manque à ses obligations.",
+      "Elle doit saisir le ministère de l’Écologie, seul habilité à fermer un site."
+    ],
+    "correctIndex": 2,
+    "explanation": "L’ASNR est une autorité administrative indépendante chargée de contrôler la sûreté nucléaire et la radioprotection en France. Elle établit les règles applicables aux installations, effectue des inspections régulières et intervient en cas d’incident ou d’accident. Sur le plan juridique, elle dispose de l’autorité contraignante pour arrêter toute installation qui ne remplit pas ses obligations de sûreté ou de radioprotection.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q334_1",
+    "factSheetId": 334,
+    "question": "Quel constat dressent les données environnementales sur les rejets de l’usine de retraitement de La Hague ?",
+    "choices": [
+      "Ses rejets radioactifs dépassent la radioactivité naturelle et menacent la santé.",
+      "Ses rejets radioactifs sont infimes, mais ses rejets de nitrates appellent la vigilance.",
+      "Elle ne réalise aucun rejet chimique ni radioactif grâce à un circuit fermé.",
+      "Elle provoque une pollution chimique rendant l’eau locale impropre à boire."
+    ],
+    "correctIndex": 1,
+    "explanation": "Ni les rejets radioactifs ni les rejets chimiques de l’usine de La Hague ne présentent de risque pour la santé humaine, et les normes de potabilité de l’eau sont respectées. Toutefois, si la surexposition radiologique est infime (2 % du seuil autorisé), l’Autorité environnementale souligne les 2 000 tonnes de nitrates rejetées par an (environ 1 % des rejets français) et met en garde contre un risque d’eutrophisation. Orano indique respecter les seuils réglementaires et s’appuie sur des analyses phytoplanctoniques de l’IFREMER n’ayant relevé aucune eutrophisation.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q334_2",
+    "factSheetId": 334,
+    "question": "Quelle dose de radioactivité supplémentaire reçoivent les populations les plus exposées aux rejets de l’usine de La Hague ?",
+    "choices": [
+      "Environ 0,02 mSv/an, soit 2 % du seuil réglementaire autorisé.",
+      "Environ 1,5 mSv/an, soit autant que la radioactivité naturelle minimale.",
+      "Environ 6 mSv/an, soit le haut de la fourchette de radioactivité naturelle.",
+      "Environ 0,5 mSv/an, soit la moitié du seuil réglementaire autorisé."
+    ],
+    "correctIndex": 0,
+    "explanation": "D’après le rapport annuel de surveillance de l’environnement d’Orano La Hague, les populations les plus exposées aux rejets de l’établissement subissent une surexposition de 0,02 mSv/an, ce qui correspond à 2 % du seuil autorisé. En comparaison, la radioactivité naturelle expose chaque Français à une dose comprise entre 1,5 et 6 mSv/an selon la géologie locale. Cette exposition supplémentaire autour de La Hague demeure donc extrêmement faible.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q337_1",
+    "factSheetId": 337,
+    "question": "Quel est l’impact global des centrales nucléaires françaises en fonctionnement normal sur la biodiversité ?",
+    "choices": [
+      "Leurs rejets thermiques détruisent systématiquement la faune des cours d’eau.",
+      "L’aspiration des prises d’eau entraîne l’extinction des poissons côtiers.",
+      "Elles ont une très faible emprise au sol et des rejets sans impact avéré.",
+      "Leurs effluents radioactifs stérilisent les espèces à proximité des sites."
+    ],
+    "correctIndex": 2,
+    "explanation": "En fonctionnement normal, les centrales nucléaires comptent parmi les moyens de production électrique à la plus faible empreinte spatiale grâce à la densité énergétique de l’uranium (30 000 fois supérieure au charbon) et à la lixiviation in situ (60 % de la production mondiale). Leurs rejets radioactifs, chimiques et thermiques sont encadrés par des seuils stricts et les études d’EDF ne montrent aucun impact significatif sur la biodiversité locale. Même si les prises d’eau aspirent plusieurs centaines de tonnes de poissons par an en France, aucun impact sur les populations locales n’a été mis en évidence.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q337_2",
+    "factSheetId": 337,
+    "question": "Pourquoi la production d’uranium mobilise-t-elle beaucoup moins d’espace minier que le charbon à énergie égale ?",
+    "choices": [
+      "Parce que l’uranium est extrait uniquement dans des gisements profonds sous les océans.",
+      "Parce que sa densité énergétique est 30 000 fois plus élevée, avec 60 % de lixiviation in situ.",
+      "Parce que les centrales françaises fonctionnent en circuit fermé sans apport minier neuf.",
+      "Parce que la fission libère moins d’énergie par tonne mais se recycle à 100 % sur site."
+    ],
+    "correctIndex": 1,
+    "explanation": "Grâce à une densité énergétique 30 000 fois supérieure à celle du charbon, l’uranium limite fortement la taille des mines et des installations pour une même production d’électricité. Le recours à la lixiviation in situ, qui représente 60 % de la production mondiale d’uranium, réduit encore l’empreinte au sol du secteur minier. L’énergie nucléaire figure ainsi parmi les filières électriques à plus faible impact spatial sur les écosystèmes.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q341_1",
+    "factSheetId": 341,
+    "question": "Pourquoi n’est-il pas pertinent de renoncer au nucléaire de fission actuel en attendant la fusion nucléaire ?",
+    "choices": [
+      "Parce que la fusion ne peut produire que de la chaleur et jamais d’électricité.",
+      "Parce que tous les projets de recherche sur la fusion comme ITER ont été abandonnés.",
+      "Parce que la fusion reste au stade de recherche, sans viabilité commerciale avérée.",
+      "Parce que la fusion émet davantage de gaz à effet de serre que les centrales à gaz."
+    ],
+    "correctIndex": 2,
+    "explanation": "Bien que prometteuse, la fusion nucléaire demeure au stade de la recherche, sans aucun réacteur commercial existant et avec une viabilité économique très incertaine. Même dans les scénarios favorables, elle ne permettra de couvrir que quelques pourcents de la demande électrique mondiale à la fin du siècle. En attendant, la fission nucléaire actuelle fournit déjà massivement une électricité bas carbone, stable et pilotable pour lutter contre le changement climatique.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q341_2",
+    "factSheetId": 341,
+    "question": "À quel horizon temporel et à quelle échelle attend-on les premières productions d’électricité issues de la fusion nucléaire ?",
+    "choices": [
+      "Pas avant 2050, et uniquement sur des démonstrateurs de faible puissance.",
+      "Dès 2030, avec des réacteurs commerciaux remplaçant les centrales à gaz.",
+      "Dès la mise en service d’ITER, qui produira du courant à l’échelle industrielle.",
+      "Pas avant 2150, faute d’investissements privés dans la filière énergétique."
+    ],
+    "correctIndex": 0,
+    "explanation": "En parallèle du projet expérimental ITER implanté en France pour démontrer la faisabilité scientifique et technique de la fusion, plusieurs milliards de dollars d’investissements privés ont été engagés aux États-Unis, au Royaume-Uni et en Allemagne. Toutefois, la production d’électricité issue de la fusion n’est pas attendue avant 2050, et uniquement à l’échelle de démonstrateurs de faible puissance comme le projet DEMO. Plusieurs décennies de recherche et développement restent donc nécessaires avant une éventuelle commercialisation.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q342_1",
+    "factSheetId": 342,
+    "question": "Quelles ont été les conséquences sanitaires et environnementales avérées de l’accident de Three Mile Island en 1979 ?",
+    "choices": [
+      "Une contamination durable imposant l’évacuation définitive de la région.",
+      "Des milliers de cas de pathologies radio-induites chez les riverains.",
+      "Aucun effet sanitaire détectable et des rejets radioactifs très limités.",
+      "La destruction complète de l’enceinte de confinement lors d’une explosion."
+    ],
+    "correctIndex": 2,
+    "explanation": "Survenu en 1979 aux États-Unis, l’accident de Three Mile Island a provoqué la fusion partielle du cœur du réacteur n° 2, mais l’enceinte de confinement a efficacement retenu la quasi-totalité de la radioactivité. Classé rétroactivement au niveau 5 sur l’échelle internationale INES, il n’a entraîné que des rejets radioactifs limités. Les études indépendantes concluent à l’absence d’effet détectable sur la santé des travailleurs ou du public et à l’absence de conséquence environnementale majeure.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q342_2",
+    "factSheetId": 342,
+    "question": "Quelle dose maximale de radioactivité les habitants proches de Three Mile Island ont-ils reçue lors de l’accident de 1979 ?",
+    "choices": [
+      "Au plus 1 mSv, soit un tiers de la radioactivité naturelle annuelle moyenne locale.",
+      "Environ 100 mSv, soit trente fois la radioactivité naturelle annuelle américaine.",
+      "Près de 50 mSv, entraînant une hausse mesurable des pathologies thyroïdiennes.",
+      "Environ 10 mSv, soit le triple de la radioactivité naturelle annuelle américaine."
+    ],
+    "correctIndex": 0,
+    "explanation": "Lors de l’accident de Three Mile Island, aucun habitant des environs n’a été exposé à une dose supérieure à 1 mSv, ce qui équivaut à un tiers de la dose annuelle moyenne reçue par un Américain du fait de la radioactivité naturelle. Les conséquences radiologiques immédiates ont donc été minimes. En revanche, l’événement a ralenti l’essor du nucléaire aux États-Unis et conduit à repenser en profondeur la culture de sûreté et la formation des opérateurs.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q346_1",
+    "factSheetId": 346,
+    "question": "Quelle est la situation de la France concernant l’extraction et l’approvisionnement en uranium ?",
+    "choices": [
+      "Elle l’importe intégralement depuis 2001, tout en disposant d’importants stocks.",
+      "Elle extrait encore la moitié de son uranium dans des gisements nationaux.",
+      "Elle n’importe plus aucun uranium naturel grâce au recyclage intégral du MOX.",
+      "Elle dépend exclusivement de ses anciens stocks miniers exploités avant 1990."
+    ],
+    "correctIndex": 0,
+    "explanation": "Après avoir extrait près de 80 000 tonnes d’uranium naturel entre la fin de la Seconde Guerre mondiale et 2001, la France a fermé sa dernière mine en raison de l’épuisement des gisements et de teneurs environ 100 fois plus faibles qu’au Canada. Depuis 2001, elle importe donc l’intégralité de l’uranium qu’elle utilise, tout en réexportant une partie sous forme d’assemblages ou d’uranium enrichi. Ses importations sont diversifiées (notamment Kazakhstan, Ouzbékistan et Niger) et sécurisées par d’importants stocks stratégiques.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q346_2",
+    "factSheetId": 346,
+    "question": "De quels stocks stratégiques d’uranium la France dispose-t-elle pour sécuriser la production de ses réacteurs ?",
+    "choices": [
+      "Quelques mois de consommation, à l’image de ses stocks de pétrole et de gaz.",
+      "Environ dix ans d’uranium naturel déjà extrait des dernières mines françaises.",
+      "Uniquement six mois d’uranium enrichi importé d’Amérique du Nord et du Niger.",
+      "Deux ans en uranium naturel et sept ans en uranium appauvri réenrichissable."
+    ],
+    "correctIndex": 3,
+    "explanation": "La France détient un stock stratégique d’uranium naturel équivalant à 2 ans de production électronucléaire, ainsi qu’un stock d’uranium appauvri pouvant être réenrichi pour couvrir 7 années supplémentaires de consommation des réacteurs. Cette autonomie contraste fortement avec les quelques mois de stocks dont dispose le pays pour le pétrole et le gaz. Ainsi, même l’arrêt des exportations d’Orano depuis le Niger à partir de juillet 2023 n’a pas provoqué de dégradation franche de l’approvisionnement français.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q347_1",
+    "factSheetId": 347,
+    "question": "Dans quelle mesure le fonctionnement du parc nucléaire français dépend-il actuellement de la Russie ?",
+    "choices": [
+      "La Russie fournit plus de la moitié de l’uranium naturel brûlé dans les centrales.",
+      "Le parc peut s’en passer, le lien portant sur l’uranium de retraitement, non vital.",
+      "La France dépend entièrement de la Russie pour concevoir ses assemblages MOX.",
+      "Sans les livraisons russes d’uranium enrichi, la moitié des réacteurs s’arrêterait."
+    ],
+    "correctIndex": 1,
+    "explanation": "Selon le Comité Technique Euratom, les principaux fournisseurs d’uranium naturel de la France sont le Kazakhstan (31 %), l’Ouzbékistan (22 %) et le Niger (21 %), tandis que les importations depuis la Russie ont été négligeables ces vingt dernières années. Le principal lien concerne la conversion et l’enrichissement de l’uranium de retraitement (URT) en URE, que seuls 4 réacteurs sur 57 sont autorisés à utiliser et qui peuvent fonctionner avec du combustible standard. Par ailleurs, les quelque 200 tonnes d’uranium enrichi importées de Russie sont très inférieures aux 1 800 tonnes exportées annuellement par la France.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q347_2",
+    "factSheetId": 347,
+    "question": "Comment l’acheminement de l’uranium d’Asie centrale vers les pays occidentaux a-t-il évolué depuis le début de la guerre en Ukraine ?",
+    "choices": [
+      "Il transite encore majoritairement par la route du Nord à travers la Russie.",
+      "Il a été suspendu par Kazatomprom vers l’Europe au profit des seuls clients asiatiques.",
+      "Il est majoritairement acheminé par la route transcaspienne, évitant la Russie.",
+      "Il s’effectue principalement par pont aérien depuis les gisements du Kazakhstan."
+    ],
+    "correctIndex": 2,
+    "explanation": "Avant la guerre en Ukraine, l’uranium du Kazakhstan et d’Ouzbékistan destiné aux pays occidentaux transitait majoritairement par la « route du Nord » via la Russie et la mer Baltique. En 2023, le principal producteur mondial, Kazatomprom, a indiqué que 64 % des livraisons vers l’Occident empruntaient désormais la « route transcaspienne », contournant ainsi la Russie. De plus, l’entreprise russe Rosatom a cédé trois de ses six participations dans des mines kazakhes en 2024.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q350_1",
+    "factSheetId": 350,
+    "question": "Par quel mécanisme les centrales nucléaires françaises modulent-elles leur puissance en toute sûreté pour suivre la demande ?",
+    "choices": [
+      "Par injection directe d’eau froide non déminéralisée dans le circuit primaire sous pression.",
+      "Par arrêt complet d’un générateur de vapeur sur deux durant chaque période creuse.",
+      "Par des barres de contrôle dédiées au suivi de charge, dans le cadre des règles de sûreté.",
+      "Par variation rapide de l’enrichissement du combustible directement dans la cuve."
+    ],
+    "correctIndex": 2,
+    "explanation": "Bien que la plupart des réacteurs dans le monde fonctionnent en base à pleine puissance, le parc nucléaire français pratique couramment le « suivi de charge » pour s’adapter à la consommation résiduelle. Cette modulation est assurée grâce à des barres de contrôle spécialement conçues à cet effet. Lorsqu’il est exécuté conformément aux règles de sécurité, le suivi de charge ne menace en aucun cas la sûreté du réacteur, et les réacteurs EPR l’intègrent dès leur conception.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q350_2",
+    "factSheetId": 350,
+    "question": "Dans les études techniques sur la modulation de puissance d’un réacteur, quelle conséquence potentielle oblige l’exploitant à un arbitrage économique ?",
+    "choices": [
+      "Une usure potentiellement accélérée de pièces, surtout dans le circuit secondaire.",
+      "Une hausse immédiate de la radioactivité des rejets liquides dans le milieu.",
+      "L’obligation de remplacer les assemblages de combustible tous les trois mois.",
+      "Une baisse définitive de la puissance maximale nominale après dix modulations."
+    ],
+    "correctIndex": 0,
+    "explanation": "Si la sûreté n’est pas compromise par un suivi de charge conforme aux règles, il est globalement reconnu que la modulation de puissance peut accélérer l’usure de certaines pièces, notamment dans le circuit secondaire, et accroître les besoins de maintenance. L’ampleur de cet effet reste toutefois débattue. L’exploitant réalise donc une optimisation économique entre le coût de cette maintenance supplémentaire et la perte financière liée à une vente d’électricité à prix trop faible.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q355_1",
+    "factSheetId": 355,
+    "question": "Outre la production d’électricité, quel autre vecteur énergétique un réacteur nucléaire peut-il fournir de façon décarbonée ?",
+    "choices": [
+      "Uniquement de l’énergie mécanique pour la propulsion navale militaire.",
+      "Du gaz naturel de synthèse issu directement de la fission de l’uranium.",
+      "Aucune autre forme d’énergie, la fission ne libérant que des électrons.",
+      "De la chaleur, directement via des SMR dédiés ou par cogénération."
+    ],
+    "correctIndex": 3,
+    "explanation": "Un réacteur nucléaire génère d’abord de l’énergie thermique, qui peut être utilisée directement sans être convertie en électricité. La cogénération récupère ainsi la chaleur habituellement cédée à l’environnement pour alimenter des réseaux de chaleur, une pratique déjà adoptée en Suisse et en Europe de l’Est, tandis que des start-up comme la française Calogena développent des SMR dédiés au chauffage urbain. Ce débouché est stratégique car la chaleur reste aujourd’hui massivement produite avec des combustibles fossiles.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q355_2",
+    "factSheetId": 355,
+    "question": "Selon le scénario Net Zero de l’Agence internationale de l’énergie (AIE), comment la part de l’électricité dans la consommation finale d’énergie doit-elle évoluer d’ici 2050 ?",
+    "choices": [
+      "Passer de 40 % en 2022 à environ 75 % en 2050 pour supprimer les réseaux de chaleur.",
+      "Passer de 20 % en 2022 à plus de 50 % en 2050 pour atteindre les objectifs climatiques.",
+      "Rester stable autour de 20 % afin d’éviter toute surcharge des réseaux de transport.",
+      "Passer de 50 % en 2022 à moins de 30 % en 2050 grâce à la baisse de la demande."
+    ],
+    "correctIndex": 1,
+    "explanation": "Bien que l’électricité ne représente que 20 % de la consommation finale d’énergie, sa production génère près de 40 % des émissions liées à l’énergie, faisant de sa décarbonation une priorité absolue. L’électrification des usages étant indispensable à la transition, le scénario Net Zero de l’AIE prévoit que la part de l’électricité dans la consommation finale passe de 20 % en 2022 à plus de 50 % en 2050 afin de respecter les accords de Paris.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q356_1",
+    "factSheetId": 356,
+    "question": "Comment évolue le niveau de sûreté des centrales nucléaires françaises au fil des décennies d’exploitation ?",
+    "choices": [
+      "Il diminue inévitablement faute de pouvoir remplacer les équipements de contrôle.",
+      "Il reste figé exactement aux normes techniques en vigueur lors de la construction.",
+      "Il repose sur une simple vérification visuelle annuelle menée par l’exploitant.",
+      "Il augmente grâce aux mises à niveau régulières et aux normes plus strictes."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les centrales nucléaires françaises ne deviennent pas moins sûres avec le temps : elles sont soumises à une réglementation nettement plus stricte qu’à l’époque de leur construction. Sous le contrôle régulier de l’ASNR, des visites décennales permettent tous les dix ans de vérifier l’intégrité des équipements et d’apporter des améliorations techniques majeures. Grâce à cette évolution continue des normes et des technologies, les réacteurs actuels sont plus sûrs qu’à leur mise en service.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q356_2",
+    "factSheetId": 356,
+    "question": "Quel niveau de sûreté l’ASNR exige-t-elle pour autoriser les plus anciens réacteurs français à fonctionner au-delà de 40 ans ?",
+    "choices": [
+      "Un niveau haussé aussi proche que possible de celui des réacteurs récents de type EPR.",
+      "Un maintien strict du cahier des charges d’origine validé lors de la mise en service.",
+      "Une réduction de puissance permanente à 50 % pour limiter les contraintes thermiques.",
+      "Un remplacement complet de la cuve du réacteur au cours du programme Grand Carénage."
+    ],
+    "correctIndex": 0,
+    "explanation": "Dans le cadre du programme « Grand Carénage » d’EDF, le plus poussé de son genre au niveau mondial, les composants clés des centrales sont modernisés pour renforcer la sûreté et les capacités de production. Pour prolonger leur exploitation au-delà de 40 ans, l’ASNR exige que les plus vieilles centrales soient modifiées afin de hisser leur niveau de sûreté aussi près que possible de celui du palier EPR. Chaque autorisation est conditionnée au feu vert de l’autorité à l’issue de la visite décennale.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q357_1",
+    "factSheetId": 357,
+    "question": "Quelle est la règle juridique concernant la durée de fonctionnement des réacteurs nucléaires en France ?",
+    "choices": [
+      "La loi impose leur fermeture définitive et irrévocable dès leur quarantième année.",
+      "Aucune limite fixe n’existe, mais chaque réacteur est réévalué tous les dix ans.",
+      "Une autorisation unique de soixante ans est accordée dès l’origine de la construction.",
+      "Leur exploitation est prolongée automatiquement par tranches de cinq ans sans contrôle."
+    ],
+    "correctIndex": 1,
+    "explanation": "En France, le Code de l’environnement ne fixe aucune limite maximale de durée de fonctionnement pour les installations nucléaires. La référence aux 40 ans vient d’une hypothèse minimale de conception de certains équipements comme la cuve, empruntée à la technologie REP américaine, alors même que des réacteurs similaires aux États-Unis sont déjà autorisés au-delà de 60 ans. La prolongation est examinée tous les 10 ans lors d’un réexamen périodique suivi d’une visite décennale.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q357_2",
+    "factSheetId": 357,
+    "question": "Parmi les tests suivants, lequel correspond à l’une des trois épreuves phares d’une visite décennale en France ?",
+    "choices": [
+      "L’élévation de la puissance thermique du réacteur à 130 % durant quarante-huit heures.",
+      "Le gonflage de l’enceinte de confinement à une pression de 20 fois l’atmosphère.",
+      "La mise sous pression du circuit primaire à 200 bars contre 155 bars en exploitation.",
+      "Le prélèvement d’un fragment d’acier de 10 cm dans la paroi de la cuve du réacteur."
+    ],
+    "correctIndex": 2,
+    "explanation": "Lors de la visite décennale, chaque réacteur français subit trois épreuves réglementaires phares : la mise sous pression du circuit primaire à 200 bars (au lieu de 155 bars en fonctionnement normal), l’inspection de la cuve par des robots pour détecter toute anomalie, et le contrôle d’étanchéité de l’enceinte de confinement gonflée à 4 à 5 fois la pression atmosphérique. L’exploitant doit ainsi prouver que l’installation peut opérer en toute sûreté jusqu’à la visite suivante.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q358_1",
+    "factSheetId": 358,
+    "question": "Pourquoi est-il incomplet d’affirmer que la France est tout simplement « le pays le plus nucléarisé au monde » ?",
+    "choices": [
+      "Parce que l’électricité nucléaire représente moins de 35 % de son mix électrique.",
+      "Parce que les États-Unis ont plus de réacteurs et la Finlande produit plus par habitant.",
+      "Parce que l’Allemagne et le Japon produisent davantage d’électricité nucléaire au total.",
+      "Parce que la France a fermé la moitié de ses réacteurs nucléaires depuis l’an 2000."
+    ],
+    "correctIndex": 1,
+    "explanation": "Le rang de la France dépend du critère retenu : avec environ 70 % d’électricité d’origine nucléaire dans son mix, elle affiche l’une des plus fortes proportions au monde. En revanche, les États-Unis occupent la première place en nombre absolu de réacteurs en fonctionnement (93 contre 57 en France). Enfin, c’est la Finlande qui détient la production d’électricité nucléaire par habitant la plus élevée au monde.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q358_2",
+    "factSheetId": 358,
+    "question": "Quel était l’objectif initial du déploiement massif du parc nucléaire français après le premier choc pétrolier ?",
+    "choices": [
+      "Atteindre la neutralité carbone dès 1990 conformément aux accords internationaux.",
+      "Fournir de l’électricité bon marché aux seuls réseaux de transport ferroviaire.",
+      "Réduire la dépendance de la France aux importations de combustibles fossiles.",
+      "Remplacer les barrages hydroélectriques devenus obsolètes sur le plan technique."
+    ],
+    "correctIndex": 2,
+    "explanation": "Engagé après le premier choc pétrolier dans le cadre du Plan Messmer, le développement massif du parc nucléaire français avait d’abord pour but de réduire la dépendance du pays aux importations de combustibles fossiles. Bien que ce n’ait pas été sa motivation initiale, ce choix a permis à la France de diminuer fortement ses émissions de CO₂ grâce à une production électrique à très faible empreinte carbone (3,7 gCO₂/kWh selon l’ADEME).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q360_1",
+    "factSheetId": 360,
+    "question": "Pourquoi les arrêts des centrales nucléaires ne font-ils pas du nucléaire une énergie intermittente comme le solaire ou l’éolien ?",
+    "choices": [
+      "Parce que les réacteurs ne s’arrêtent jamais, pas même pour recharger le combustible.",
+      "Parce que sa production ne dépend pas de la météo et que ses arrêts sont planifiés.",
+      "Parce que la durée d’un arrêt de tranche nucléaire ne dépasse jamais vingt-quatre heures.",
+      "Parce que chaque centrale possède un second cœur de secours démarrant en une seconde."
+    ],
+    "correctIndex": 1,
+    "explanation": "Une centrale nucléaire peut fonctionner en continu, 24 h/24 et 7 j/7, sans fluctuer selon le vent ou l’ensoleillement comme l’éolien ou le solaire. Si des réacteurs sont mis hors service pour maintenance ou réparation, ces arrêts sont généralement planifiés et signalés à l’avance aux gestionnaires de réseau afin d’être compensés. Cette prévisibilité n’a rien de comparable avec l’intermittence météorologique des renouvelables.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q360_2",
+    "factSheetId": 360,
+    "question": "En France, qu’explique le fait que le facteur de charge du nucléaire (environ 67 % en 2024) soit nettement inférieur à celui des États-Unis (plus de 90 %) ?",
+    "choices": [
+      "La réglementation française interdit aux réacteurs de dépasser 70 % de puissance.",
+      "Les centrales françaises manquent d’uranium enrichi durant toute la période estivale.",
+      "L’usure du parc français empêche toute production continue pendant plus d’un mois.",
+      "Les réacteurs français modulent leur puissance par suivi de charge sur le réseau."
+    ],
+    "correctIndex": 3,
+    "explanation": "En France, le facteur de charge du parc nucléaire était d’environ 67 % en 2024 (contre 24 % pour l’éolien et 14 % pour le solaire), contre plus de 90 % aux États-Unis. Cet écart s’explique par le suivi de charge réalisé par les réacteurs français pour s’adapter à la demande, souvent accentué par la priorité accordée aux renouvelables intermittentes sur le réseau. Pour mesurer la capacité intrinsèque du parc, on utilise plutôt le coefficient de disponibilité (Kd), compris entre 70 et 80 % selon les années (avec un creux à 58 % en 2022 dû à des phénomènes de corrosion).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q361_1",
+    "factSheetId": 361,
+    "question": "Pourquoi l’exemple d’un mix électrique quasi 100 % renouvelable comme celui de la Norvège ou de l’Islande est-il difficilement généralisable ?",
+    "choices": [
+      "Parce que ces pays compensent l’éolien par des parcs de batteries de grande capacité.",
+      "Parce qu’il repose sur des atouts géographiques rares en hydraulique et géothermie.",
+      "Parce que ces États importent en réalité l’essentiel de leur courant depuis la France.",
+      "Parce que leur réseau électrique fonctionne uniquement avec de l’éolien et du solaire."
+    ],
+    "correctIndex": 1,
+    "explanation": "La Norvège, l’Islande ou le Costa Rica disposent d’un mix électrique quasiment 100 % renouvelable grâce à une situation géographique exceptionnelle leur offrant d’abondantes ressources hydrauliques et géothermiques. Ces sources étant pilotables, ce modèle ne peut pas être généralisé avec des énergies intermittentes dépendantes de la météo, qui ne peuvent assurer à elles seules l’adéquation permanente entre production et demande sur le réseau.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q361_2",
+    "factSheetId": 361,
+    "question": "Quelle est aujourd’hui la seule solution de stockage d’électricité bas carbone déployable à grande échelle, et quelle en est la limite ?",
+    "choices": [
+      "Les batteries stationnaires, mais leur durée de vie ne dépasse pas deux années.",
+      "Les piles à combustible, mais elles consomment plus d’eau que les centrales.",
+      "Le stockage thermique souterrain, mais il reste réservé aux climats polaires.",
+      "Le pompage-turbinage hydraulique, mais il exige des reliefs et de l’eau rares."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les technologies actuelles comme les batteries ou les piles à combustible ne permettent pas encore de stocker des volumes suffisants pour se substituer entièrement aux moyens de production pilotables. Le pompage-turbinage (STEP), qui consiste à pomper de l’eau d’un réservoir inférieur vers un réservoir supérieur grâce aux surplus électriques, demeure la seule solution de stockage bas carbone à grande échelle. Son déploiement reste toutefois contraint par la rareté des topographies et des ressources hydrauliques adaptées.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q366_1",
+    "factSheetId": 366,
+    "question": "Pourquoi le plutonium issu des combustibles usés des réacteurs électrogènes courants (REP) ne sert-il pas à fabriquer des bombes atomiques ?",
+    "choices": [
+      "Parce qu’il contient trop de plutonium 240, loin de la qualité militaire requise.",
+      "Parce que ces réacteurs ne produisent que du plutonium sous forme gazeuse instable.",
+      "Parce que les combustibles usés des REP sont détruits intégralement dans le cœur.",
+      "Parce que le plutonium 239 n’est produit que lors de l’enrichissement de l’uranium."
+    ],
+    "correctIndex": 0,
+    "explanation": "Pour être efficace dans une arme nucléaire, le plutonium doit être de qualité militaire, c’est-à-dire riche en isotope fissile Pu-239 et contenant moins de 6,5 % de plutonium 240 (un isotope fertile). Ce n’est pas le cas du plutonium issu du combustible usé des réacteurs à eau pressurisée (REP) électrogènes comme en France. Produire du plutonium militaire exige des réacteurs spécifiques exploités en irradiation courte non commerciale, une activité facilement détectable tout comme le dégagement gazeux lié à son extraction.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q366_2",
+    "factSheetId": 366,
+    "question": "Comment les deux voies de prolifération nucléaire (uranium et plutonium) se distinguent-elles vis-à-vis des installations civiles ?",
+    "choices": [
+      "La voie du plutonium utilise directement le combustible standard des REP commerciaux.",
+      "La voie du plutonium repose uniquement sur les cascades d’enrichissement civil.",
+      "Aucune de ces deux voies ne fait l’objet d’inspections de l’AIEA sous le TNP.",
+      "La voie de l’uranium reprend l’enrichissement civil, mais poussé à plus de 90 %."
+    ],
+    "correctIndex": 3,
+    "explanation": "Contrairement à la voie du plutonium qui requiert des réacteurs dédiés en irradiation courte, la voie de l’uranium utilise les mêmes technologies d’enrichissement que le secteur civil, en poussant l’enrichissement à plus de 90 % au lieu de quelques pourcents. L’AIEA mène des inspections spécifiques et poussées pour prévenir tout détournement dans le cadre du Traité de non-prolifération (TNP). La quasi-totalité des États l’ont signé, à l’exception de l’Inde, d’Israël, du Pakistan, du Soudan du Sud et de la Corée du Nord (retirée en 2003).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q748_1",
+    "factSheetId": 748,
+    "question": "Lors d’une tempête extrême (vents à 220 km/h) détruisant une partie des lignes électriques aériennes, pourquoi des réacteurs nucléaires peuvent-ils devoir s’arrêter ?",
+    "choices": [
+      "Parce que le vent endommage directement les cuves en acier exposées à l’air libre.",
+      "Parce que le réseau électrique endommagé ne peut plus évacuer l’électricité produite.",
+      "Parce que la chute de pression atmosphérique stoppe les réactions de fission en chaîne.",
+      "Parce que les bâtiments réacteurs ne résistent pas aux rafales supérieures à 150 km/h."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les centrales nucléaires sont fortement résilientes aux vents violents : leurs équipements critiques sont abrités dans des bâtiments en béton armé ou précontraint, et des centrales opèrent même dans des zones cycloniques comme en Floride ou au Japon. Si des réacteurs doivent être arrêtés lors d’une tempête (comme à Flamanville et au Blayais en 1999, ou à Belleville à l’été 2025), ce n’est généralement pas pour éviter des incidents réacteurs, mais parce qu’il n’y a plus de réseau disponible pour évacuer l’électricité produite.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q748_2",
+    "factSheetId": 748,
+    "question": "Face à une tempête majeure qui isole localement des portions du réseau électrique, quelle vulnérabilité distingue un système à forte part d’énergies renouvelables d’un parc nucléaire ?",
+    "choices": [
+      "Les parcs solaires et éoliens résistent mieux que le béton armé aux vents de 220 km/h.",
+      "Les centrales nucléaires dépendent plus des flux interrégionaux pour stabiliser la fréquence.",
+      "Un réseau très renouvelable fonctionne mieux lorsqu’une région se retrouve totalement isolée.",
+      "Les moyens renouvelables sont plus exposés au vent et dépendent plus des flux entre régions."
+    ],
+    "correctIndex": 3,
+    "explanation": "Contrairement aux réacteurs nucléaires protégés dans des structures assimilables à des bunkers en béton armé ou précontraint, les éoliennes, panneaux photovoltaïques et lignes aériennes sont directement exposés aux tempêtes. Par ailleurs, un réseau à forte pénétration d’énergies renouvelables repose bien davantage sur les échanges électriques entre régions et pays pour garantir sa stabilité. En cas d’événement extrême isolant des zones — comme lorsque les tempêtes Lothar et Martin de 1999 mirent hors d’usage un quart du réseau français de grand transport — ce type de réseau devient plus fragile.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q751_1",
+    "factSheetId": 751,
+    "question": "En cas de vague de froid extrême provoquant la formation de glace en surface, pourquoi le refroidissement d’une centrale nucléaire côtière reste-t-il assuré ?",
+    "choices": [
+      "Parce que les réacteurs fonctionnent uniquement par refroidissement à l’air sec sans eau.",
+      "Parce que les centrales injectent en continu du sel industriel devant les digues.",
+      "Parce que l’eau circule sous la glace et que les rejets tièdes dégagent la zone.",
+      "Parce que l’eau de mer gèle plus tardivement lorsque la puissance est coupée à zéro."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le gel de la Manche n’est pas envisagé, même dans les scénarios du pire, et une éventuelle banquise maritime resterait superficielle en laissant l’eau circuler librement en dessous vers des prises d’eau protégées par des digues. De surcroît, l’eau tiède rejetée par la centrale maintiendrait naturellement une zone libre de glace autour de l’installation. Un refroidissement climatique lié à l’arrêt du Gulf Stream mettrait de toute façon plusieurs décennies à s’installer, laissant le temps d’anticiper.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q751_2",
+    "factSheetId": 751,
+    "question": "Lors du vortex polaire au Texas en février 2021 (températures sous les -15 °C), comment les quatre réacteurs nucléaires en service ont-ils réagi par rapport aux centrales à gaz ?",
+    "choices": [
+      "Un seul réacteur a subi une brève fausse alarme, face à une paralysie des centrales à gaz.",
+      "Tous les réacteurs nucléaires se sont arrêtés, tandis que les centrales à gaz ont tenu.",
+      "Deux réacteurs ont subi une perte de refroidissement durable pendant plus de deux mois.",
+      "Les quatre réacteurs ont dû être refroidis par camions-citernes pendant l’épisode."
+    ],
+    "correctIndex": 0,
+    "explanation": "Pendant la crise énergétique texane de février 2021, des températures inférieures à -15 °C ont paralysé de nombreuses infrastructures, en particulier des centrales à gaz non conçues pour un tel froid. Sur les 4 réacteurs nucléaires alors en fonctionnement dans l’État, un seul a connu une défaillance, provoquée par une fausse alarme d’un capteur non adapté à ces températures. Ce réacteur a redémarré moins de deux jours plus tard.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q752_1",
+    "factSheetId": 752,
+    "question": "Pourquoi de l’eau marine faiblement contaminée par d’anciens déchets radioactifs immergés ne pourrait-elle pas déclencher la fusion du cœur d’un réacteur côtier ?",
+    "choices": [
+      "Parce que les réacteurs côtiers refroidissent exclusivement leurs circuits à l’air.",
+      "Parce que le circuit primaire fonctionne avec du sodium liquide et sans aucune eau.",
+      "Parce que la dilution, la déionisation et l’absence d’effet neutronique l’empêchent.",
+      "Parce que le sel marin neutralise instantanément toute radioactivité dans l’océan."
+    ],
+    "correctIndex": 2,
+    "explanation": "D’une part, la faible intensité des fuites possibles et leur dilution en mer empêchent qu’une eau significativement radioactive atteigne les côtes, et les déchets ne contiennent aucun isotope ayant un effet neutronique notable sur la réaction nucléaire. D’autre part, l’eau injectée dans le circuit primaire subit de nombreux traitements, dont une déionisation poussée éliminant la quasi-totalité des ions dissous, radioactifs ou non. Enfin, la radioactivité des circuits est contrôlée en permanence et alerterait immédiatement l’opérateur.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q752_2",
+    "factSheetId": 752,
+    "question": "Quel principe de temps et de sûreté régit l’éventualité d’une fracture géologique sous un site de stockage géologique sous-marin de déchets radioactifs ?",
+    "choices": [
+      "Le changement climatique provoque l’apparition soudaine de failles en moins d’un siècle.",
+      "Les fûts immergés entre 1960 et 1993 continuent d’être déposés sur les dorsales.",
+      "La dangerosité des déchets dure des milliards d’années, plus que la tectonique.",
+      "Une faille se forme en millions d’années, bien au-delà de la dangerosité des déchets."
+    ],
+    "correctIndex": 3,
+    "explanation": "Un site de stockage géologique sous-marin est sélectionné pour sa stabilité et son éloignement de toute zone sismique, sachant qu’une nouvelle faille tectonique n’est pas liée au climat et exige des millions d’années pour apparaître. Or la dangerosité des déchets radioactifs ne dépasse pas quelques centaines d’années en cas de contact et quelques dizaines de milliers d’années en cas d’ingestion. Par ailleurs, l’immersion de fûts sur les fonds marins, pratiquée entre 1960 et 1993, est interdite depuis 1993.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q762_1",
+    "factSheetId": 762,
+    "question": "Quelle est la principale vulnérabilité climatique réelle des centrales nucléaires situées sur des cours d’eau, et comment est-elle gérée ?",
+    "choices": [
+      "La fonte des cuves lors des canicules, gérée par un arrêt total durant l’été.",
+      "Le manque d’eau ou sa température, gérés par des tours de refroidissement.",
+      "L’évaporation complète des circuits, gérée par le remplacement du parc.",
+      "L’impossibilité légale d’adapter les sites après leur mise en service."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les centrales nucléaires sont conçues pour résister aux tempêtes, aux inondations et aux variations de température, avec des normes régulièrement révisées. Leur principal défi climatique concerne les sites implantés sur des cours d’eau, où les sécheresses prolongées ou le réchauffement de l’eau peuvent restreindre la disponibilité de l’eau de refroidissement et déclencher des limitations sur les rejets thermiques. L’ajout de tours de refroidissement permet notamment de réduire cette dépendance à l’eau de surface.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q762_2",
+    "factSheetId": 762,
+    "question": "Quel programme spécifique EDF a-t-il lancé en 2022 pour renforcer la résilience de ses centrales nucléaires face au changement climatique ?",
+    "choices": [
+      "Le programme ADAPT, dédié à l’adaptation du parc aux évolutions du climat.",
+      "Le programme ITER, destiné à refroidir les réacteurs par fusion magnétique.",
+      "Le programme MOX, visant à supprimer totalement le besoin d’eau fluviale.",
+      "Le programme INES, consacré au classement des épisodes caniculaires en France."
+    ],
+    "correctIndex": 0,
+    "explanation": "En 2022, EDF a lancé le programme ADAPT pour évaluer les effets potentiels du changement climatique sur ses centrales et déployer des mesures d’adaptation dédiées. Cette démarche complète la surveillance permanente des autorités de sûreté et des exploitants. Les enseignements tirés d’événements majeurs comme l’accident de Fukushima (séisme et tsunami) ont également conduit à renforcer les exigences de protection contre les inondations et les séismes.",
+    "reviewStatus": "draft_ai"
+  }
+]

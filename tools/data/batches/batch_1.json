@@ -1,0 +1,400 @@
+[
+  {
+    "id": 68,
+    "slug": "la-vapeur-deau-emise-par-les-centrales-nucleaires-renforce-le-changement-climatique",
+    "title": "La vapeur d’eau émise par les centrales nucléaires renforce le changement climatique",
+    "verdict": "Faux",
+    "categories": [
+      "Climat"
+    ],
+    "summaryShort": "Les centrales nucléaires émettent de la vapeur d’eau, un puissant gaz à effet de serre, mais celle-ci se condense rapidement en précipitations en raison de la capacité limitée de l’air à la retenir. Ces émissions ne contribuent donc pas à l’augmentation de l’effet de serre.",
+    "detailText": "Les panaches blancs sortant des tours aéroréfrigérantes constituent indéniablement le symbole du nucléaire dans l'imaginaire collectif. Pourtant, ces panaches ne sont rien d'autres que de la vapeur d’eau.\n\nUn séjour trop court pour avoir un impact\n\nLa vapeur d’eau étant un puissant gaz à effet de serre, il est légitime de se poser la question des effets de ces rejets. Toutefois la capacité de l’air à contenir de la vapeur d’eau est limitée. En basse atmosphère, la concentration en vapeur d’eau est proche du niveau de saturation et tout ajout supplémentaire de vapeur d’eau finit par recondenser. Pour l'anecdote, une molécule d’eau ne reste en moyenne dans l’atmosphère que deux semaines. Ce séjour est bien trop court pour que la vapeur d’eau produite par les centrales nucléaires puisse avoir le moindre impact sur le réchauffement climatique.\n\nVapeur d'eau et réchauffement climatique\n\nMais alors, pourquoi entend-on souvent parler de l’impact de la vapeur d’eau sur le réchauffement climatique ?\n\nLa clé pour comprendre cela est le mécanisme de rétroaction. En effet, toute augmentation de température à la surface de la Terre augmente la concentration admissible de vapeur d’eau dans l’air, une hausse de concentration qui, à son tour, participe à l’élévation de la température. Il est important de noter que la situation est très différente en haute atmosphère : l’air n’y étant pas saturé en vapeur d’eau, les ajouts ne s’y condensent pas. C’est l’un des mécanismes de contribution de l’aviation au changement climatique.",
+    "sources": [
+      "[1] Vapeur d’eau et réchauffement climatique, François-Marie Bréon (Chercheur en sciences du climat), https://theconversation.com/oui-la-vapeur-deau-est-un-gaz-a-effet-de-serre-et-a-un-impact-sur-le-rechauffement-climatique-199017"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/la-vapeur-deau-emise-par-les-centrales-nucleaires-renforce-le-changement-climatique/",
+    "modifiedAt": "2026-05-04T20:19:11"
+  },
+  {
+    "id": 75,
+    "slug": "des-pays-etrangers-se-debarrassent-de-leurs-dechets-nucleaires-en-france",
+    "title": "Des pays étrangers se débarrassent de leurs déchets nucléaires en France",
+    "verdict": "Faux",
+    "categories": [
+      "Déchets"
+    ],
+    "summaryShort": "Il est strictement interdit pour un pays étranger de stocker ses déchets nucléaires en France. Cependant un certain nombre de pays étrangers expédient leur combustible usé en France en vue de leur retraitement. Une fois les matières valorisables et les déchets ultimes séparés, ces derniers sont systématiquement réexpédiés une fois conditionnés.",
+    "detailText": "On entend parfois que la France serait la « poubelle nucléaire » du monde entier. Pourtant, la loi est extrêmement claire : il est interdit pour un pays étranger, exception faite de la principauté de Monaco, de stocker ses déchets nucléaires en France [1].\n\nConfusion entre combustible usé et déchet\n\nIl faut distinguer l’envoi en France de combustible usé en vue de son retraitement et le stockage permanent de déchets nucléaires étrangers. La France, l'un des rares pays à maîtriser le retraitement du combustible, reçoit de nombreux assemblages combustible usés étrangers pour leur traitement. Cependant, après séparation des matières valorisables et des déchets à proprement dit, ces derniers sont systématiquement réexpédiés une fois conditionnés [1].\n\nQuelques rares exceptions\n\nL’interdiction pour les pays étrangers de stocker leurs déchets nucléaires sur le sol français, inscrite dans la loi depuis 1991, n’a pas eu d’effet rétroactif : certains contrats de retraitement passés dans les années 1970 ne prévoyaient pas le renvoi des déchets [1]. Ces contrats portés sur un total 1600 tML (tonnes métal lourd, c’est-à-dire leur poids en uranium et plutonium) de combustible usé. À titre de comparaison, environ 1200 tML de combustible usé sont déchargés chaque année des réacteurs d’EDF en France.[2] [3]\n\nParfois, pour des raisons de conditionnement, les pays expéditeurs ne peuvent pas récupérer exactement les mêmes déchets que ceux correspondant au traitement de leurs combustibles usés.. Les contrats prévoient alors que la France réexpédie un ensemble de déchets équivalent en masse et en radioactivité. Certains déchets nucléaires japonais ont fait l’objet d’un accord de ce type en novembre 2024 [4].",
+    "sources": [
+      "[1] Loi déchets étrangers sur le sol français, ANDRA,https://www.andra.fr/node/1710",
+      "[2] Traitement des combustibles usés provenant de l’étranger dans les installations d’Orano la Hague, Orano, https://cdn.orano.group/orano/docs/default-source/orano-doc/groupe/publications-reference/rapport-orano-art-8-2023.pdf?sfvrsn=2f63b4c3_6 p.32",
+      "[3] Stratégie d’EDF de gestion des capacités d’entreposage de combustibles usés REP , EDF, https://www.asn.fr/Media/Files/00-PNGMDR/PNGMDR-2016-2018/Strategie-d-EDF-de-gestion-des-capacites-d-entreposage-de-combustibles-uses-REP",
+      "[4] Demande de recours à un envoi équivalent pour des déchets japonais, ORANO,https://www.consultations-publiques.developpement-durable.gouv.fr/IMG/pdf/creates_alternatif_-_dossier_recours_a_l_equivalent.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/des-pays-etrangers-se-debarrassent-de-leurs-dechets-nucleaires-en-france/",
+    "modifiedAt": "2025-07-17T17:33:53"
+  },
+  {
+    "id": 76,
+    "slug": "aucune-autre-forme-denergie-na-cause-daussi-grands-deplacements-de-population",
+    "title": "Aucune autre forme d’énergie n’a causé d’aussi grands déplacements de population.",
+    "verdict": "Faux",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "L’énergie nucléaire bénéficie de la très grande densité énergétique de l’uranium ce qui permet de limiter l’empreinte au sol des centrales nucléaires et des mines d'uranium. Les déplacements induits par les catastrophes de Tchernobyl et de Fukushima restent très inférieurs à ceux causés par les mines de charbon ou les grands projets de barrages.",
+    "detailText": "Lorsque l’on s’intéresse aux différents modes de production d’électricité, on tombe généralement assez rapidement sur des graphiques montrant que l’énergie nucléaire serait l’une des sources conduisant au moins de décès par unité d’énergie produite [7]. Certains affirment alors que, si l’industrie électronucléaire n’a causé dans son histoire que peu de morts, aucune autre forme d’énergie n’a causé de déplacements de populations aussi massifs.\n\nUn véritable champs d'étude\n\nLe sujet des déplacements de population dus à de grands projets industriels est largement étudié dans la littérature scientifique. On désigne généralement les populations déplacées par le terme DIDR (Development-Induced Displacement and Resettlement) dans le cas général, ou MIDR (Mining-Induced Displacement and Resettlement) dans le secteur minier.\n\nUne énergie qui tire profit de sa densité énergétique\n\nDu fait de la densité énergétique élevée de l’uranium, les déplacements de population liés à l’extraction de minerai et à la construction de centrales nucléaires sont très limités. Les principaux déplacements de population induits par l’industrie nucléaire sont le fait des deux catastrophes majeures de Tchernobyl et de Fukushima, qui ont respectivement causé le déplacement définitif de 200 000 personnes selon l'AIEA (les estimations des différents organismes allant de 116 000 à 400 000 personnes) [2] et de 40 000 personnes [1].\n\nUn bilan bien plus terne pour le charbon et l'hydraulique\n\nBarrage des Trois Gorges (22,5 GW) en Chine\n\nEn réalité, ce sont les barrages et les mines qui causent le plus grand nombre de déplacés. On peut citer le barrage des Trois Gorges en Chine (22,5 GW), qui a nécessité le déplacement de 1,3 million de personnes (estimation basse) [6]. Quant au secteur minier, le charbon est certainement le symbole de ce phénomène, notamment en Europe, avec le cas de l’Allemagne, où l’exploitation minière de la lignite a causé le déplacement de 120 000 personnes et la destruction de 300 villages [4]. L'Asie est fortement touchée par ce phénomène, que ce soit en Chine, dans la province de Shanxi, qui ne compte que 35 millions d’habitants et a pourtant connu le déplacement de 2,3 millions de personnes [5], ou en Inde, où près de 1,7 million de personnes déplacées ont été recensées rien qu’entre 1950 et 1990 [3].",
+    "sources": [
+      "[1] Accident de Fukushima-Daiichi, WNA, https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident (https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident#:~:text=However%2C%20some%20160%2C000%20people%20were,radiological%20effects%20from%20the%20accident)",
+      "[2] Accident de Tchernobyl, IAEA, https://www.iaea.org/newscenter/focus/chernobyl/faqs",
+      "[3] Nombre de personnes déplacées en Inde , Bhakthavatsala Bharati, S. 1999. “Human Rights and Development Projects in India”, https://egyankosh.ac.in/bitstream/123456789/42057/1/Unit-1.pdf",
+      "[4] Nombre de déplacés en Allemagne lignite, Journal of Environmental Resarch and Public Health, https://pmc.ncbi.nlm.nih.gov/articles/PMC9223024/",
+      "[5] Nombre de personnes déplacées dans la province de Shanxi, Resources Policy, https://www.sciencedirect.com/science/article/abs/pii/S0301420717301514",
+      "[6] Barrage des Trois Gorges, University of Nebraska, https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1193&context=nebanthro",
+      "[7] L‘incidence sur la santé humaine des différentes sources de production d’énergie électrique , Communication à l’Académie des Technologies, https://www.academie-technologies.fr//srv/www/voix-du-nucleaire.org/releases/20250326001418/web/app/uploads/2022/06/filieresproductionnergie_sante_final.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/aucune-autre-forme-denergie-na-cause-daussi-grands-deplacements-de-population/",
+    "modifiedAt": "2025-07-17T17:32:03"
+  },
+  {
+    "id": 79,
+    "slug": "aucune-commune-ne-voudra-accueillir-la-construction-de-futures-centrales-nucleaires",
+    "title": "Aucune commune ne voudra accueillir la construction de futures centrales nucléaires",
+    "verdict": "Trompeur",
+    "categories": [
+      "Démocratie et Société"
+    ],
+    "summaryShort": "Toutes les communes ne sont évidemment pas prêtes à accueillir une centrale nucléaire. En revanche, plusieurs d’entre elles, déjà dotées d’installations nucléaires, se montrent favorables à de nouveaux projets.",
+    "detailText": "Bien que certaines communes puissent être réticentes à accueillir de nouvelles installations nucléaires, d'autres y sont favorables pour diverses raisons : retombées économiques, emplois ou attachement à la filière.\n\nBanderole en opposition à la fermeture de la centrale de Fessenheim, Photo de Teva Meyer\n\nPremièrement, il est important de noter que de nombreuses communes en France abritent déjà des installations nucléaires, telles que des centrales de production d'électricité, des sites de recherche et des installations de retraitement des déchets. Ces communes ont souvent une longue histoire de collaboration avec l'industrie nucléaire et ont développé une proximité et un attachement avec ces installations, au point que le blason de certaines communautés de communes, comme celle de Cattenom, fait référence à la centrale présente sur leur territoire [1]. Par exemple, la commune de Flamanville, en Normandie, accueille une centrale nucléaire en exploitation ainsi qu'un réacteur EPR en construction. Les habitants à proximité des centrales sont généralement favorables à l'industrie nucléaire, en partie parce qu'elle génère des emplois souvent jeunes, très qualifiés et bien rémunérés, tout en soutenant l'économie locale [2]. EDF réalise par ailleurs des baromètres d’opinion autour de certaines centrales. La presse a publié début 2025 les résultats pour la centrale de Chinon, qui révèlent que 81 % des riverains se déclarent favorables au nucléaire [3].\n\nBlason de la communauté de communes Cattenom et Environs\n\nDu fait de l'acceptabilité sociale facilitée dans les territoires déjà nucléarisés, c'est ces zones qui ont été choisies par EDF pour l'implantation des six premiers EPR2 [3].\n\nEn conclusion, affirmer qu'aucune commune française ne voudra accueillir la construction de futures centrales nucléaires est une hypothèse fragile. Plusieurs communes, notamment celles qui accueillent déjà des installations nucléaires, sont favorables à de nouveaux projets sur leur territoire en raison des bénéfices économiques et de l'emploi qu'ils génèrent.\n\nPour en apprendre plus sur l'intégration au tissu local des installations nucléaires, on ne peut que vous conseiller la lecture de cet article rédigé par Teva Meyer (Maitre de conférence en géographie et géopolitique à l'Université de Haute Alsace) : https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation/articles-scientifiques/nucleaire-territoires-france",
+    "sources": [
+      "[1] Blason, Communauté de communes Cattenom et Environs,https://www.ccce.fr//srv/www/voix-du-nucleaire.org/releases/20250326001418/web/app/uploads/2019/07/bouton_accueil_ccce_2019-2.png",
+      "[2] Plus de 6 000 emplois générés par l’activité des centrales nucléaires normandes, INSEE,https://www.insee.fr/fr/statistiques/fichier/6475007/nr_cp_2022_ina_104.pdf",
+      "[3] Baromêtre EDF Centrale Chinon, France bleu, https://www.francebleu.fr/infos/economie-social/autour-de-la-centrale-de-chinon-80-de-la-population-favorable-a-l-energie-nucleaire-8220307",
+      "[4] Présentation EDF programme EPR2, EDF,https://provence.sfen-regions.org//srv/www/voix-du-nucleaire.org/releases/20250326001418/web/app/uploads/sites/3/2023/12/3-S-Buresi-EDF-DIPNN-Dir-Performance-EPR2-Le-Projet-d_EDF-de-construire-3-paires-d_EPR2.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/aucune-commune-ne-voudra-accueillir-la-construction-de-futures-centrales-nucleaires/",
+    "modifiedAt": "2025-07-17T17:30:44"
+  },
+  {
+    "id": 84,
+    "slug": "on-utilise-que-30-de-lenergie-nucleaire-pour-faire-de-lelectricite-et-on-gaspille-les-70-restants",
+    "title": "On utilise que 30% de l’énergie nucléaire pour faire de l’électricité et on gaspille les 70% restants",
+    "verdict": "Incomplet",
+    "categories": [
+      "Réalités méconnues"
+    ],
+    "summaryShort": "La réaction qui a lieu au sein du réacteur nucléaire produit de la chaleur dont environ un tiers seulement est converti en énergie électrique par la centrale. Il est toutefois possible de réutiliser une partie de la chaleur non convertie ; il existe des centrales nucléaires à cogénération couplées à des réseaux de chaleur urbains à côté de la production de l’électricité.",
+    "detailText": "Des rendements limités par les lois thermodynamiques\n\nComme tout système s’appuyant sur un cycle thermodynamique, seule une partie limitée de la chaleur produite peut effectivement être convertie en énergie utile. Si le rendement net des réacteurs nucléaires tend à s’améliorer légèrement avec le temps — environ 33 % pour les paliers historiques en France contre 36 % pour les EPR [1], ces rendements sont toutefois limités par des lois physiques qui ne sont pas propres à l’industrie nucléaire. Par exemple, un moteur de voiture thermique ne convertit typiquement que 40 % de l’énergie issue de la combustion du carburant en énergie utile au mouvement du véhicule ; les centrales électriques thermiques classiques au gaz et au charbon possèdent un rendement du même ordre, à l’exception des centrales à gaz à cycle combiné dont les rendements avoisinent les 60 % [3].\n\nExploiter la chaleur perdue : la cogénération\n\nAfin d’exploiter au mieux l’énergie thermique produite par les centrales nucléaires, un certain nombre de pays utilisent aujourd’hui la cogénération, qui consiste à récupérer une partie de la chaleur habituellement perdue afin d’alimenter en chaleur des réseaux de chaleur urbain ou d'autres installations industrielles [2]. Si la cogénération nucléaire n’est actuellement pas utilisée en France, il ne s’agit pas d’un phénomène marginal à l’échelle mondiale puisqu’environ 70 réacteurs dans le monde (sur un total d’environ 430) fonctionnent selon ce mode. Ce procédé est principalement utilisé dans les pays de l’Est de l’Europe mais aussi en Suisse, par exemple. La chaleur récupérée sert généralement à alimenter des réseaux de chaleur urbains, mais l’Inde et le Japon expérimentent actuellement son utilisation dans le cadre d’usines de dessalement [2].",
+    "sources": [
+      "[1] Présentation des EPR, Connaissance des énergies , https://www.connaissancedesenergies.org/fiche-pedagogique/reacteur-nucleaire-epr",
+      "[2] Cogénération, SFEN https://www.sfen.org/rgn/nucleaire-produire-electricite-chaleur/",
+      "[3] Rendement des centrales thermiques, Ecole des mines de Paris https://direns.minesparis.psl.eu/Sites/Thopt/fr/co/prod-electricite.html"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/on-utilise-que-30-de-lenergie-nucleaire-pour-faire-de-lelectricite-et-on-gaspille-les-70-restants/",
+    "modifiedAt": "2025-07-17T17:03:38"
+  },
+  {
+    "id": 86,
+    "slug": "les-centrales-nucleaires-sont-la-cause-des-prix-negatifs-de-lelectricite-sur-les-marches",
+    "title": "Le nucléaire est la cause des prix négatifs sur les marchés de l’électricité",
+    "verdict": "Incomplet",
+    "categories": [
+      "Coûts et financement"
+    ],
+    "summaryShort": "Les prix négatifs sur les marchés de gros de l’électricité sont un marqueur d’un manque de flexibilité de l’offre comme de la demande. Les contrats de production d’énergie renouvelable à tarif fixe constituent le principal contributeur à l’émergence de ce phénomène.",
+    "detailText": "Les prix négatifs\n\nLes prix négatifs sur les marchés de gros de l’électricité (principalement le marché SPOT) sont un marqueur d’un manque de flexibilité de la production comme de la consommation. La formation de prix négatifs n’est pas nécessairement le signe d’un dysfonctionnement du marché et peut fournir un signal prix aux producteurs pour moduler leur production, inciter à la construction d’outil de stockage ou bien inciter les consommateurs à revoir leurs habitudes de consommation.\n\nLes contrats d'obligation d'achat\n\nNéanmoins, il arrive que l’apparition de prix négatifs ne soit pas le fruit d’une optimisation économique des moyens de production mais soit dû à certains mécanismes réglementaires engendrant une perte économique pour la collectivité. [1] Afin de s’assurer le développement des énergies renouvelables, certains pays européens ont mis en place des tarifs d’achat fixes pour certaines installations solaires, éoliennes ou hydrauliques. Les exploitants n’étant alors plus sensibles au signal-prix et n’ayant donc aucune incitation à moduler à la baisse lorsque le prix de marché devient inférieur au coût marginal de production (nul dans le cas de l’éolien et du solaire). En France, on parle de contrat OA (Obligation d’Achat). [1]\n\nPrix négatifs et centrales conventionnelles\n\nIl arrive également que pour des raisons d’optimisation économique, les exploitants de certaines centrales thermiques à flamme ou nucléaires choisissent de maintenir leur production afin d’être capable de produire à pleine puissance lors du retour de prix positifs. Les centrales thermiques à cogénération, constitue un dernier cas où l’exploitant peut être incité à ne pas réduire sa production malgré des prix négatifs. [1] L’impact des centrales nucléaires sur les prix négatifs dépend largement du mode de gestion choisi par l’exploitant. L’usage des capacités de modulation des centrales permettant de limiter la vente de la production à des prix négatifs.\n\nOn peut finalement noter que l’Allemagne constitue l’un des pays européens le plus touché par des épisodes de prix négatifs alors même qu’elle ne dispose plus de centrales nucléaires. [2]",
+    "sources": [
+      "[1] Analyse de la CRE sur le phénomène de prix négatif de l’électricité, CRE, https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2024/241126_Note_Prix_negatifs.pdf",
+      "[2] German electricity market data, Bundesnetzagentur, https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2025/20250103_SMARD.html (https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2025/20250103_SMARD.html#:~:text=The%20average%20day%2Dahead%20wholesale,of%208%2C760%20hours%20in%202023)"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/les-centrales-nucleaires-sont-la-cause-des-prix-negatifs-de-lelectricite-sur-les-marches/",
+    "modifiedAt": "2025-10-16T08:28:05"
+  },
+  {
+    "id": 87,
+    "slug": "il-nest-pas-possible-de-construire-de-reacteurs-nucleaires-dans-les-pays-chauds",
+    "title": "Il n’est pas possible de construire de réacteurs nucléaires dans les pays chauds.",
+    "verdict": "Faux",
+    "categories": [
+      "Réalités méconnues"
+    ],
+    "summaryShort": "C'est un mythe. De nombreuses centrales nucléaires fonctionnent dans des zones au climat désertique, comme Barakah aux Émirats arabes unis ou Palo Verde aux États-Unis. Cette dernière utilise même les eaux usées de la ville Phoenix pour son refroidissement.",
+    "detailText": "La nécessité de refroidissement des centrales nucléaires est souvent présentée comme une limite absolue empêchant toute installation de réacteur nucléaire dans des pays tropicaux ou désertiques. Cette idée reçue est souvent alimentée par les arrêts de certaines centrales nucléaires françaises durant les épisodes de canicule. Il est important d’avoir en tête que ces arrêts ne sont pas dus à une impossibilité technique d’exploiter les centrales au-delà d’une certaine température. Ces arrêts sont en réalité le fait de contraintes réglementaires visant à empêcher une élévation trop importante de la température des cours d’eau. [2]\n\nCentrale nucléaire de Palo Verde\n\nDes exemples qui ne manquent pas\n\nEn réalité, plusieurs centrales nucléaires sont déjà construites dans des zones « désertiques » ou « tropicales ». Par exemple, la centrale de Palo Verde, en Arizona, située dans le désert de Sonora, possède la particularité de n’être située à proximité ni d’un fleuve ni du littoral. Le refroidissement de cette centrale, par ailleurs la plus grande des États-Unis, est assuré grâce aux eaux usées de la ville de Phoenix [1].\n\nLes fameux EPR chinois de Taishan sont quant à eux situés dans une zone quasiment tropicale. Le design initial des EPR a donc été légèrement « tropicalisé » afin d’être plus adapté à ces conditions locales. [3]\n\nBarakah : quatre réacteurs nucléaires aux Émirats arabes unis\n\nLa centrale de Barakah, aux Émirats arabes unis, constitue un autre exemple de centrale nucléaire conçue pour fonctionner dans un environnement désertique et soumis à de fortes températures. Située sur le littoral du golfe Persique, elle utilise l'eau de mer désalinée pour son refroidissement.\n\nTout cela démontre bien qu’il n’y a aucune véritable impossibilité technique à construire et à exploiter des centrales nucléaires dans des zones au climat tropical ou désertique.",
+    "sources": [
+      "[1] Cas des centrales de Palo Verde et Barakah, Cour des comptes, https://www.ccomptes.fr/system/files/2023-03/20230321-Adaptation-du-parc-de-reacteurs-nucleaires-au-changement-climatique_0.pdf p.77",
+      "[2] Bilan été 2022 France, EDF, https://www.edf.fr/sites/groupe/files/2022-11/EDF Production nucléaire Bilan été 2022.pdf (https://www.edf.fr/sites/groupe/files/2022-11/EDF%20Production%20nucl%C3%A9aire%20Bilan%20%C3%A9t%C3%A9%202022.pdf)",
+      "[3] Rapport public thématique : La filière EPR, Cour des comptes, https://www.ccomptes.fr/sites/default/files/2023-10/20200709-rapport-filiere-EPR.pdf p.132"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/il-nest-pas-possible-de-construire-de-reacteurs-nucleaires-dans-les-pays-chauds/",
+    "modifiedAt": "2026-09-29T19:35:51"
+  },
+  {
+    "id": 89,
+    "slug": "lextraction-duranium-est-responsable-de-lemergence-de-plusieurs-conflits-armes-en-afrique",
+    "title": "L’extraction d’uranium est responsable de l’émergence de plusieurs conflits armés en Afrique",
+    "verdict": "Biaisé",
+    "categories": [
+      "Uranium"
+    ],
+    "summaryShort": "Les études tendent à montrer que l’extraction d’uranium ne constitue pas à lui seul un facteur favorisant l’apparition de conflits. Toutefois, si l’extraction d’uranium est associée à la présence sur le même territoire de groupes ethniques défavorisés alors le risque de conflits armés est majoré.",
+    "detailText": "Ville d'Arlit au Niger\n\nPour les Français, l’évocation des mots \"uranium\" et \"Afrique\" fait immédiatement penser au Niger. Ce pays a en effet été le théâtre de conflits armés par le passé, notamment dans la région d’Arlit, où l’extraction d’uranium figurait parfois parmi les revendications des belligérants. Pourtant, généraliser la situation du Niger au reste de l’Afrique serait pour le moins hasardeux.\n\nLe rôle des conflits ethniques préexistant\n\nEn effet, l’étude Does Uranium Mining Increase Civil Conflict Risk ? de Carlo Koos et Mathias Basedeau, montre que l’extraction d’uranium en tant que telle n’est pas un facteur significatif d’apparition de conflits armés en Afrique, mais que la conjonction de la présence de groupes défavorisés et de mines d’uranium dans une même région peut participer à l’émergence de conflits armés. L’étude souligne néanmoins que le lien n’a pu être démontré que dans le cas du Niger, malgré l’étude de quatre autres cas présentant une telle conjonction [1].\n\nLe cas du Niger\n\nAfin de comprendre le rôle de l’uranium dans les conflits armés au Niger, il faut en tout premier lieu comprendre le rôle prépondérant de cette ressource dans l’économie nigérienne. En effet, l’uranium a constitué 35 % des exportations du Niger durant la décennie 2010-2019 [2]. À ce rôle fondamental de l’uranium dans l’économie nationale s’ajoute un fait géographique très important : les gisements d’uranium du Niger sont principalement situés dans des zones historiquement touarègues. L’arrivée des mines d’uranium dans la région a suscité un grand espoir pour les populations touarègues. Rapidement déçues, ces dernières considérant qu’elles ne bénéficiaient pas suffisamment de l’exploitation du sous-sol de leur région, et ce, malgré le fait qu’elles en subissent les principales externalités [3].\n\nAinsi, c’est bien la conjonction de deux phénomènes qui ont fait de l’uranium un enjeu important des conflits ethniques de la région : une ressource qui constitue la principale manne financière de la région et la présence d’un groupe ethnique défavorisé.",
+    "sources": [
+      "[1] Does Uranium Mining increase civil conflict risk ?, Carlo Koos & Mathias Basedeau,https://www.tandfonline.com/doi/abs/10.1080/13698249.2013.842744",
+      "[2] Rapport Banque de France Niger 2019, Banque de France,https://www.banque-france.fr/system/files/2023-08/Banque%20de%20France%20%E2%80%93%20cmaf2019_niger.pdf",
+      "[3] Niger : un État à forte teneur en uranium, Emmanuel Grégoire,https://shs.cairn.info/revue-herodote-2011-3-page-206?lang=fr&tab=texte-integral#s1n5 (Partie : Les Touaregs et l’uranium)"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/lextraction-duranium-est-responsable-de-lemergence-de-plusieurs-conflits-armes-en-afrique/",
+    "modifiedAt": "2026-07-21T07:49:38"
+  },
+  {
+    "id": 92,
+    "slug": "on-ne-prend-jamais-en-compte-le-cout-des-dechets",
+    "title": "On ne prend jamais en compte le coût des déchets",
+    "verdict": "Faux",
+    "categories": [
+      "Déchets"
+    ],
+    "summaryShort": "Conformément à la loi française, les coûts du démantèlement et de la gestion des déchets nucléaires sont inclus dans le coût du nucléaire, sous forme de provisions financières obligatoires constituées par l'exploitant. Ces coûts sont également systématiquement intégrés aux évaluations lors de l'élaboration de politiques publiques.",
+    "detailText": "L’idée reçue selon laquelle les coûts du démantèlement et des déchets ne seraient pas inclus dans le coût du nucléaire est factuellement fausse. Les exploitants d’installations nucléaires sont légalement tenus de constituer des provisions financières pour couvrir les coûts futurs du démantèlement des installations et de la gestion des déchets nucléaires. [1]\n\nProvisions des exploitants\n\nEn France, ce mécanisme de provisionnement se fait sous le contrôle de la direction générale de l’énergie et du climat (DGEC) qui peut recourir à l’appui technique de l’ASNR. [2]. Les exploitants, comme EDF, doivent estimer et réviser régulièrement les prévisions des coûts du démantèlement et de la gestion des déchets, et allouer des fonds en conséquence. Ces fonds sont placés dans des actifs dédiés, distincts de l'exploitation courante de l'entreprise, afin de garantir leur disponibilité lorsque les coûts seront engagés.\n\nExtrait des comptes consolidés d'EDF en 2023\n\nEn 2023, les actifs dédiés d'EDF pour les obligations nucléaires de long terme s’élevaient à environ 37 milliards d’euros, soit 108,5 % du montant exigé par le règlement [3]. L'estimation des coûts futurs du démantèlement et de la gestion des déchets nucléaires est complexe et peut varier en fonction des hypothèses techniques, économiques et réglementaires. Cependant, ces incertitudes sont prises en compte par les autorités de régulation, qui exigent des marges de sécurité et des révisions périodiques des estimations pour s'assurer que les provisions financières restent adéquates [2].\n\nPolitiques publiques\n\nLors des estimations du coût de production de l’électricité nucléaire dans le cadre de politiques publiques, les coûts liés aux déchets et au démantèlement sont systématiquement pris en compte comme en témoignent les rapports de RTE [4] ou de la Cour des comptes [5].\n\nLa loi de 2006 sur les déchets nucléaires a créé une commission indépendante, la CNEF, pour évaluer et contrôler le financement des charges à long terme du démantèlement des installations nucléaires de base et de la gestion des combustibles usés et des déchets radioactifs. Toutefois, la commission n’a produit son premier rapport qu’en 2012.[6] La commission des lois du Sénat a proposé en janvier 2025 la suppression de cette instance, jugée redondante avec les contrôles déjà exercés par l’Etat.[7]\n\nLes coûts du démantèlement et de la gestion des déchets nucléaires sont donc bien répercutés à la fois au niveau des exploitants mais aussi lors de l’élaboration de politiques publiques.",
+    "sources": [
+      "[1] Le financement du démantèlement, ASN, https://www.asn.fr/information/dossiers-pedagogiques/le-demantelement-des-installations-nucleaires#le-financement-du-demantelement",
+      "[2] Coût et financement des charges nucléaires de long terme, Ministère de l’écologie, https://www.ecologie.gouv.fr/politiques-publiques/demantelement-gestion-dechets-radioactifs#cout-et-financement-des-charges-nucleaires-de-long-terme-3",
+      "[3] Comptes consolidées au 31 décembre 2023, EDF, https://www.edf.fr/sites/groupe/files/2024-02/resultats-annuels-2023-comptes-consolides-2024-02-16.pdf (p.93)",
+      "[4] Futurs énergétiques 2050 : l’analyse économique, RTE, https://assets.rte-france.com/prod/public/2022-06/FE2050%20_Rapport%20complet_11.pdf p.11",
+      "[5] L’analyse des couts du système de production électrique en France, Cour des comptes, https://www.ccomptes.fr/sites/default/files/2021-12/20211213-S2021-2052-analyse-couts-systeme-production-electrique-France.pdf (p.15-16)",
+      "[6] https://www.assemblee-nationale.fr/14/cr-oecst/11-12/c1112002.asp#P6_578",
+      "[7] https://www.senat.fr/rap/l24-239/l24-2394.html"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/on-ne-prend-jamais-en-compte-le-cout-des-dechets/",
+    "modifiedAt": "2025-07-17T16:56:20"
+  },
+  {
+    "id": 94,
+    "slug": "ils-ont-dit-que-le-nuage-de-tchernobyl-na-pas-traverse-la-frontiere",
+    "title": "Ils ont dit que le nuage de Tchernobyl n’avait pas traversé la frontière",
+    "verdict": "Trompeur",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "Au moment de l’accident, ni les pouvoirs publics ni les médias n’ont affirmé que « le nuage de Tchernobyl n’a pas traversé la frontière ». Dès le 1er mai 1986, soit 3 jours après la découverte de l’accident en Occident, le journal télévisé d’Antenne 2 indiquait que le nuage radioactif avait été détecté au-dessus du territoire français.",
+    "detailText": "Que s’est-il vraiment passé ? Le 26 avril 1986, l’accident de la centrale de Tchernobyl, en Ukraine, explose et rejette des éléments radioactifs dangereux dans l’atmosphère, y compris très loin [1]. Le 28 avril, un niveau de radioactivité anormal est détecté en Suède, puis ailleurs en Europe. L’URSS reconnaît alors l’accident [2].\n\nLe fameux panneau STOP\n\nLe 30 avril, le journal d’Antenne 2 présente une carte météorologique sur laquelle figure un panneau de signalisation “STOP” entre France et Allemagne, car l’anticyclone prévue sur la France pourrait repousser le nuage radioactif. La météorologiste souligne toutefois qu’il s’agit de prévisions à 3 jours et que la centrale de Tchernobyl pourrait continuer à relâcher des radionucléides après cette échéance.\n\nLe climat médiatique était d’autant plus angoissant que l'État fédéral allemand de Baden-Württemberg, de l'autre côté du Rhin, avait imposé des restrictions alimentaires en prévision des retombées radioactives attendues.\n\nhttps://www.youtube.com/watch?v=s4q91IZGQcY\n\nL'annonce du passage du nuage radioactif\n\nLes prévisions météorologiques ayant évolué, Antenne 2 annonce le 1er mai dès midi l’arrivée du nuage sur le territoire français, en affirmant néanmoins qu’il ne présentait pas de risque pour la santé publique. Cela reflète les propos du Professeur Pellerin, directeur du SCPRI (service responsable de la radioprotection à l’époque) dans un communiqué transmis le même jour à l’Agence France Presse [3].\n\nhttps://www.youtube.com/watch?v=7DamV8MP2_o\n\nUne communication maladroite de certains ministères\n\nLe 6 mai, le ministère français de l’Agriculture annonce que : « Le territoire français, en raison de son éloignement, a été totalement épargné par les retombées de radionucléides consécutives à l’accident de la centrale de Tchernobyl. » C’est faux : Les retombées ont été plus faibles que dans certains pays européens, mais elles ont existé. Le communiqué se contredit dans la phrase qui suit : « À aucun moment, les hausses observées de radioactivité n’ont posé le moindre problème d’hygiène publique. » [4].\n\nCette phrase du « nuage arrêté à la frontière » a été forgée et utilisée a posteriori, souvent pour symboliser la différence entre les mesures prises en France et celles prises dans certains pays voisins, avec une critique directe de la réaction française.[5]\n\nhttps://www.youtube.com/watch?v=OeY8dQ-XCTM",
+    "sources": [
+      "[1] Le déroulement de l’accident de Tchernobyl, ASNR, https://recherche-expertise.asnr.fr/savoir-comprendre/crise/deroulement-laccident-tchernobyl",
+      "[2] L’accident de Tchernobyl, Connaissance des énergies, https://www.connaissancedesenergies.org/fiche-pedagogique/tchernobyl",
+      "[3] Telex Professeur Pellerin 1er mai 1986, SCPRI, https://inis.iaea.org/records/3ksk6-1c529/files/43095317.pdf?download=1 (p.42)",
+      "[4] Affaire Mamère, Cour européenne des droits de l’homme, https://actu.dalloz-etudiant.fr/fileadmin/actualites/pdfs/02_2016/AFFAIRE_MAMERE_c._FRANCE.pdf (p.5)",
+      "[5] Pour en apprendre plus sur le sujet, consultez la vidéo de l’Association Française pour l’Information Scientifique (AFIS) sur le sujet : Le nuage de Tchernobyl s’est-il arrêté à la frontière ? (https://youtu.be/OeY8dQ-XCTM)"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/ils-ont-dit-que-le-nuage-de-tchernobyl-na-pas-traverse-la-frontiere/",
+    "modifiedAt": "2026-04-08T21:15:17"
+  },
+  {
+    "id": 96,
+    "slug": "le-transport-de-dechets-nucleaires-est-irresponsable",
+    "title": "Le transport de matières radioactives est irresponsable",
+    "verdict": "Faux",
+    "categories": [
+      "Déchets"
+    ],
+    "summaryShort": "Le transport des matières radioactives issues de l’industrie nucléaire est strictement réglementé en raison de la diversité des matériaux concernés et des enjeux de sûreté qu’ils impliquent. Les colis les plus dangereux sont conçus pour résister à des conditions extrêmes, comme des chutes, des chocs violents, des immersions profondes et des incendies intenses.",
+    "detailText": "Colis dans son camion de transport nucléaire / Source : IRSN\n\nTout d’abord, un grand nombre de transports de matières radioactives relèvent du secteur médical et industriel [1]. Toutefois nous nous concentrerons ici sur le transport des matières radioactives issues de l’industrie nucléaire.\n\nLors des différentes étapes du « cycle » du combustible nucléaire, des matières radioactives sont transportées entre les différentes installations nécessaires à leur préparation et leur évacuation. Ces transports suscitent souvent des craintes au sein des populations. Ils sont pourtant soumis à un cadre réglementaire très strict.\n\nDes colis très divers\n\nLes transports concernent une grande diversité de matières, même si l’on se restreint au secteur électronucléaire : uranium naturel, uranium enrichi, combustible usé… Ces matières entraînent des enjeux de sûreté et donc des réglementations très différents, mais tous font l’objet de préparation et d’emballage dans des colis adaptés au risque qu’ils présentent. Les déchets les plus dangereux, dont la radiotoxicité est la plus élevée, sont enfermés dans des colis qu’on désigne par la lettre C. Ces emballages sont conçus afin de résister aux agressions les plus extrêmes : résistance à une chute de 9 m, à un choc à 48 km/h sur cible indéformable, à l’immersion sous deux cents mètres d’eau, résistance pendant 30 minutes à des feux à plus de 800°C [2].\n\nLes Américains ont même réalisé des vidéos des crash-test de ces colis :\n\nhttps://www.youtube.com/watch?v=1mHtOW-OBO4\n\nVu qu’il s’agit de colis transportables et que les étapes de gestion des déchets peuvent impliquer plusieurs pays ainsi que des espaces internationaux, la réglementation des transports de matières radioactives est de nature internationale - c’est à dire, chaque autorité nationale se conforme aux règles adoptées au niveau mondial sous l’égide de l’AIEA.",
+    "sources": [
+      "[1] Bilan 2015 des transports de matières radioactives à usage civil, IRSN, https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/IRSN-Rapport-Surete-Transport-2014-2015.pdf",
+      "[2] Livret de transport de matières radioactives, IRSN, https://www.irsn.fr/sites/default/files/documents/connaissances/installations_nucleaires/transport/transport-matiere-radioactive/irsn_livret_transport_matieres_radioactives.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/le-transport-de-dechets-nucleaires-est-irresponsable/",
+    "modifiedAt": "2025-07-24T13:56:44"
+  },
+  {
+    "id": 98,
+    "slug": "on-na-jamais-demantele-un-seul-reacteur-dans-le-monde",
+    "title": "On ne sait pas démanteler un réacteur nucléaire",
+    "verdict": "Faux",
+    "categories": [
+      "Réalités méconnues"
+    ],
+    "summaryShort": "Plusieurs réacteurs nucléaires ont déjà été démantelés à travers le monde, aux États-Unis mais aussi en Europe. Au total, six réacteurs nucléaires américains de technologie similaire à celle des réacteurs actuellement en fonctionnement en France ont été démantelés. Les opérations de démantèlement ont duré moins de 15 ans pour chacune de ces centrales.",
+    "detailText": "Site de l'ancienne centrale nucléaire de Maine Yankee\n\nL'affirmation selon laquelle on ne saurait pas démanteler un réacteur nucléaire est incorrecte. En réalité, plusieurs réacteurs ont déjà été démantelés et certains sites ont été réhabilités. Par exemple, aux États-Unis, le réacteur de la centrale nucléaire de Maine Yankee a été démantelé avec succès entre 1997 et 2005. En Allemagne, la centrale nucléaire de Niederaichbach a été démantelée entre 1974 et 1995. [1]\n\nSelon la technologie utilisée par le réacteur, le démantèlement peut s'avérer plus ou moins complexe. Par exemple, le démantèlement des réacteurs UNGG, filière développée en France dans les années 60, est une opération bien plus complexe que le démantèlement des réacteurs à eau pressurisée (REP) actuellement en fonctionnement dans le parc français. Il serait donc parfaitement malhonnête d’extrapoler les coûts et les délais de démantèlement des réacteurs UNGG au cas des réacteurs REP. [2]\n\nCentrale Chooz A\n\nL’exemple le plus avancé de démantèlement de réacteur REP en France est celui de Chooz A, qui a débuté en 2007 et qui sera probablement achevé en 2026.\n\nLe 7 mars 2025, EDF a annoncé que la cuve de Chooz A a été retirée avec succès[3]. Les futurs démantèlements de réacteurs nucléaires français pourront bénéficier du retour d’expérience de Chooz A et ainsi gagner en efficacité. [4]\n\nPour conclure, un nombre conséquent de réacteurs ont déjà été démantelés par le passé, notamment aux États-Unis. Ces réacteurs étaient pour certains de technologie très similaire à ceux actuellement exploités par EDF en France, et l’expérience acquise lors du démantèlement de ces réacteurs permettra de faciliter le processus dans les centrales françaises.",
+    "sources": [
+      "[1] Etat des lieux démantèlement en Europe et aux Etats-Unis, IRSN,https://www.irsn.fr/savoir-comprendre/surete/demantelements-reacteurs-europe-etats-unis-etat-lieux-experience-acquise",
+      "[2] Rapport Enjeux du démantèlement des réacteurs à eau sous pression, IRSN,https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/IRSN_Rapport-2018-00016_Enjeux-Demantelement-REP.pdf (p.2)",
+      "[3] Une avancée majeure pour le démantèlement de Chooz A : levée réussie de la cuve du réacteur – 06/03/2025 | EDF FR (https://www.edf.fr/la-centrale-nucleaire-de-chooz/les-actualites-de-la-centrale-nucleaire-de-chooz/une-avancee-majeure-pour-le-demantelement-de-chooz-a-levee-reussie-de-la-cuve-du-reacteur)",
+      "[4] Chooz A Fiche presse 2024, EDF,https://www.edf.fr/sites/groupe/files/2024-07/Chooz%20A%20-%20Fiche%20presse%202024.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/on-na-jamais-demantele-un-seul-reacteur-dans-le-monde/",
+    "modifiedAt": "2025-07-17T16:47:00"
+  },
+  {
+    "id": 100,
+    "slug": "avec-le-changement-climatique-on-ne-pourra-plus-refroidir-les-centrales-nucleaires",
+    "title": "Avec le changement climatique on ne pourra plus refroidir les centrales nucléaires",
+    "verdict": "Trompeur",
+    "categories": [
+      "Climat"
+    ],
+    "summaryShort": "Le changement climatique n’aura pas d’impact sur la sureté des centrales nucléaires, mais pourra diminuer leur production lors des périodes où la température des fleuves sera trop élevée, ou que leur débit sera moindre. Des solutions d’adaptation sont disponibles pour réduire ces impacts sur la production et seront mises en place si leur rentabilité économique s’avère intéressante.",
+    "detailText": "Des contraintes réglementaires\n\nL'affirmation selon laquelle \"avec le changement climatique on n'arrivera plus à refroidir les centrales nucléaires\" est volontairement trompeuse. Il est avant tout primordial de comprendre que les arrêts de centrales que l’on a pu connaître lors de canicules sont le fait de la réglementation environnementale et non d’une menace concernant la sûreté.\n\nEn effet, les centrales françaises sont soumises à des contraintes strictes en matière de température des rejets afin de limiter l’impact sur l’environnement. Il arrive donc parfois qu’EDF soit contrainte d’arrêter certains réacteurs afin de ne pas dépasser les seuils limites de température.\n\nLes différents types de circuit de refroidissement\n\nLes centrales nucléaires peuvent être classées en deux catégories en fonction de leur système de refroidissement : les centrales en cycle ouvert et les centrales en cycle fermé. [1]\n\nCircuit ouvert (à gauche) et circuit fermé (à droite) / Source : Futurs énergétiques 2050, RTE\n\nDans les centrales en cycle ouvert, l'eau de refroidissement est directement prélevée dans une source naturelle (rivière, lac, océan), utilisée pour refroidir la vapeur d'eau en sortie de turbine, puis rejetée dans la source d'origine. Dans les centrales en cycle fermé, l'eau de refroidissement est recyclée dans des tours de refroidissement et réutilisée pour le refroidissement, avec un prélèvement d'eau nettement inférieur, mais une légère consommation pour compenser l’évaporation. [1]\n\nLes solutions envisageables\n\nLe changement climatique peut affecter les deux types de centrales en provoquant une augmentation de la température de l'eau de refroidissement ou une diminution des volumes d’eau disponibles. Cependant, des solutions d'adaptation existent pour relever ces défis. Le passage d’une centrale en circuit ouvert au circuit fermé permet de réduire d’un facteur 30 les prélèvements d’eau dans les cours d’eau et donc de s’adapter à des débits plus faibles tout en limitant l’échauffement de la source d’eau. [2]\n\nCentrale nucléaire de Palo Verde en Arizona\n\nDans le cas où le prélèvement en eau deviendrait extrêmement contraint, il est possible de refroidir les centrales à l’aide de sources d’eau alternatives. La centrale nucléaire de Palo Verde, aux États-Unis, utilise par exemple les eaux usées de la ville de Phoenix pour son refroidissement. Et ce alors même qu'il s'agit de la plus grande centrale nucléaire des États-Unis, avec une capacité de production de 4 GW répartie en trois réacteurs. [3]\n\nFinalement, il est aussi possible d’adapter temporairement les seuils réglementaires de température. Par exemple, en France, à l’été 2022, l'Autorité de sûreté nucléaire (ASN) a autorisé EDF à augmenter temporairement les seuils de température de l'eau de refroidissement. [4]",
+    "sources": [
+      "[1] Les besoins en eau d’une centrale nucléaire, SFEN, https://www.sfen.org/vos-questions/quels-sont-les-besoins-en-eau-dune-centrale-nucleaire/",
+      "[2] Rapport d’information : « Éviter la panne sèche – Huit questions sur l’avenir de l’eau », Sénat, https://www.senat.fr/rap/r22-142/r22-14223.html#fnref100",
+      "[3] « Canicule 2020, quel impact sur les centrales nucléaires françaises et les autres énergies ? », SFEN, https://www.sfen.org/rgn/canicule-2020-impact-centrales-nucleaires-francaises-energies/",
+      "[4] L’ASN modifie temporairement ses prescriptions encadrant les rejets thermiques des centrales nucléaires de Blayais, Bugey, Golfech, Saint-Alban et Tricastin, ASN, https://www.asn.fr/information/archives-des-actualites/modification-temporaire-des-prescriptions-encadrant-les-rejets-thermiques-de-5-centrales-nucleaires (https://www.sfen.org/rgn/canicule-2020-impact-centrales-nucleaires-francaises-energies/)"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/avec-le-changement-climatique-on-ne-pourra-plus-refroidir-les-centrales-nucleaires/",
+    "modifiedAt": "2026-03-26T14:31:08"
+  },
+  {
+    "id": 149,
+    "slug": "les-reacteurs-de-generation-iii-a-limage-de-lepr-ne-sont-pas-plus-surs-que-ceux-des-generations-precedentes",
+    "title": "Les réacteurs de génération III à l’image de l’EPR ne sont pas plus sûrs que ceux des générations précédentes",
+    "verdict": "Faux",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "La sûreté a été placée au cœur de la conception des EPR. Ainsi les retours d’expérience de Tchernobyl et de Three Mile Island ont été intégrés dès la conception de l’EPR. Cela a permis de réduire par un facteur 10 la probabilité de fusion de cœur par rapport aux réacteurs de génération II, tout en réduisant la probabilité de dommage à l’extérieur de la centrale dans le cas d’une fusion de coeur ou d’un accident grave.",
+    "detailText": "Intégration du retour d’expérience\n\nGrâce aux enseignements tirés des incidents et accidents passés, mais aussi grâce aux progrès techniques et théoriques depuis la fin de la Seconde Guerre Mondiale, la sûreté des réacteurs nucléaires a pu être significativement améliorée. .. En effet, certains réacteurs nucléaires se sont révélés avoir des défauts majeurs de conception. C’est le cas, par exemple, des réacteurs RBMK (comme Tchernobyl), qui possédaient, entre autres défauts, un coefficient positif de réactivité (la réactivité du réacteur augmentait lorsque la puissance augmentait) , rendant le réacteur instable et difficile à contrôler. [1]\n\nDes progrès majeurs en terme de sûreté\n\nLes designs les plus performants, comme celui de l’EPR, atteignent actuellement des probabilités de fusion de cœur extrêmement basses, de l’ordre de 10⁻⁶ / réacteur.an (10 fois moins que les paliers précédents), tout en limitant drastiquement les conséquences à l’extérieur de la centrale en cas de fusion de cœur. [2]\n\nAfin d’aboutir à de telles performances, plusieurs progrès majeurs ont eu lieu : par exemple, l’apparition des études probabilistes de sûreté en 1975 afin de compléter l’approche déterministe habituellement adoptée [4] ou l’apparition des systèmes passifs de sécurité [3], mais aussi le développement d’une véritable culture de la sûreté nucléaire à la suite de l’accident de Three Mile Island. [5]",
+    "sources": [
+      "[1] Sécurité des réacteurs nucléaires, WNA, https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/safety-of-nuclear-power-reactors",
+      "[2] Dossier EPR, ASN, https://www.asn.fr/Media/Files/dossier164",
+      "[3] Système passif de sécurité, IRSN, https://en.irsn.fr/news/considerations-performance-and-reliability-passive-safety-systems-nuclear-reactors",
+      "[4] Rôle et limite des études probabilistes de sûreté, ASN, https://www.asn.fr/Media/Files/p039-0691",
+      "[5] Culture de la sûreté, US NRC, https://www.nrc.gov/docs/ML0906/ML090640998.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/les-reacteurs-de-generation-iii-a-limage-de-lepr-ne-sont-pas-plus-surs-que-ceux-des-generations-precedentes/",
+    "modifiedAt": "2025-07-17T16:43:10"
+  },
+  {
+    "id": 151,
+    "slug": "les-catastrophes-de-fukushima-et-de-tchernobyl-ont-eu-des-consequences-massives-sur-la-biodiversite-locale",
+    "title": "Les catastrophes de Fukushima et de Tchernobyl ont eu des conséquences massives sur la biodiversité locale.",
+    "verdict": "Incomplet",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "Les faits suggèrent un réensauvagement au sein des zones d’évacuation de Fukushima et de Tchernobyl, la présence humaine créant une plus grande pression sur les populations animales que les niveaux de radioactivité. Certaines espèces apparaissent plus affectées que d’autres par les effets des radiations.",
+    "detailText": "Si les deux catastrophes ont conduit à une dissémination de produits radioactifs dans l’environnement, la superficie et le niveau de contamination sont plus importants à Tchernobyl. Deux phénomènes ont eu lieu de manière concomitante : la hausse de l’exposition à la radioactivité des espèces présentes localement et le départ des populations humaines de ces zones.\n\nÀ Tchernobyl, lors de la phase aiguë de l’accident, des dommages importants à la biodiversité ont été observés. Notamment, dans une zone de 6 km² autour de la centrale, 90 % des pins sont morts [1].\n\nToutefois, les chercheurs s’accordent à dire que la zone de Tchernobyl abrite désormais une large biodiversité [2][3]. Le programme TREE, qui étudie les effets des radiations sur la biodiversité, a détecté la présence nouvelle dans la zone d’ours bruns et de bisons européens . Des loups et des chevaux sauvages y prospèrent également [3].\n\nÀ Fukushima, l’accident n’a pas été suivi d’effets visibles à court terme sur la faune et la flore. À long terme, on observe ici aussi un réensauvagement de la zone évacuée, notamment par les mammifères et les gallinacés [2].\n\nDes effets différents selon les espèces\n\nLes effets de la radioactivité sur la biodiversité locale sont différenciés selon les espèces, moins ou plus sensibles à la radioactivité, qui s’adaptent mieux ou moins bien aux niveaux d’exposition locaux [3].\n\nÀ Tchernobyl, la faune dans la zone d’exclusion présente plusieurs modifications génétiques associées à des décennies d’exposition aux rayonnements - certaines clairement nocives mais d’autres qui reflètent l’adaptation et la sélection.[4]\n\nÀ Fukushima, la taille des populations d’oiseaux semble avoir diminué [5]. On observe également des anomalies individuelles, qui ne menacent pas pour autant la viabilité des populations. Finalement, un certain nombre d’espèces se sont adaptées au niveau de radioactivité local, à l’image des grenouilles qui tendent à devenir plus foncées dans les zones fortement contaminées [3].\n\nPour un grand nombre d'espèces, la contamination due à un accident nucléaire semblerait moins nocive que la présence humaine. L’occupation militaire russe en 2022 de la zone de Tchernobyl, qui a perturbé la terre et remis en circulation des particules radioactives, a rajouté une couche d’incertitude concernant la récupération de l’écosystème de la zone.",
+    "sources": [
+      "[1] L’avenir de la zone d’exclusion de Tchernobyl, ASNR, https://recherche-expertise.asnr.fr/savoir-comprendre/crise/lavenir-zone-dexclusion-tchernobyl-contamination-lenvironnement",
+      "[2] Rewilding of Fukushima’s human evacuation zone, Frontiers in Ecology and the Environment,https://www.jstor.org/stable/26986193",
+      "[3] La nature à Tchernobyl, German Orizaola Professeur de Zoologie,https://theconversation.com/tchernobyl-35-ans-apres-laccident-nucleaire-decouvrez-comment-la-nature-y-a-repris-ses-droits-118082",
+      "[4] https://www.sciencedirect.com/science/article/abs/pii/S1383571825000579",
+      "[5] Abundance of birds in Fukushima, Environmental Pollution, https://www.sciencedirect.com/science/article/abs/pii/S0269749112000255https://www.sciencedirect.com/science/article/abs/pii/S0269749112000255"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/les-catastrophes-de-fukushima-et-de-tchernobyl-ont-eu-des-consequences-massives-sur-la-biodiversite-locale/",
+    "modifiedAt": "2026-04-13T21:07:03"
+  },
+  {
+    "id": 161,
+    "slug": "les-accidents-de-tchernobyl-et-de-fukushima-sont-comparables",
+    "title": "Les accidents de Tchernobyl et de Fukushima sont comparables",
+    "verdict": "Faux",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "Si ces deux accidents ont pour origine des centrales nucléaires, ils diffèrent nettement par leurs conséquences et par la séquence d’événements qui les ont causés.",
+    "detailText": "Deux accidents nucléaires aux causes très différentes\n\nLes accidents de Tchernobyl (1986) et de Fukushima (2011) ne se ressemblent que par le fait qu’ils ont tous deux impliqué des réacteurs nucléaires civils et entraîné la dispersion d’éléments radioactifs dans l’environnement. En effet, ni la technologie des réacteurs impliqués ni la nature des accidents ne sont similaires.\n\nLe cas de Tchernobyl\n\nLa technologie RBMK (avec des combustibles en canal, refroidis par l’eau bouillante, insérés dans un bloc de graphite) du réacteur impliquée dans la catastrophe de Tchernobyl présentait des défauts de conception le rendant difficile à contrôler. Par exemple, le coefficient de réactivité positif de ce type de réacteur impliquait qu’une augmentation de la puissance du cœur entraîne une augmentation de la réactivité, qui à son tour provoque une nouvelle augmentation de la puissance [1]. Lors d’un test mal préparé, une série d’erreurs a conduit à une excursion de puissance, c’est-à-dire une augmentation brutale et incontrôlée de la puissance du réacteur [2].\n\nLe cas de Fukushima\n\nÀ Fukushima-Daiichi, les réacteurs impliqués utilisaient tous la technologie américaine des réacteurs à eau bouillante (BWR). Lors du tremblement de terre initial, les réacteurs se sont automatiquement arrêtés (insertion des barres de contrôle) et les générateurs diesel de secours se sont activés. Cependant, ces générateurs et leurs réserves de fuel, placés au niveau de la mer, ont été noyés par le tsunami qui a suivi le séisme. Cela a entraîné une perte de refroidissement des cœurs des réacteurs, provoquant leur fusion et la production d’hydrogène, lequel a ensuite provoqué plusieurs explosions dont certaines ont empêché le confinement des matières radioactives à l’intérieur de l’enceinte du réacteur [3].\n\nDes niveaux de rejets radioactifs bien différents\n\nSe pose alors la question de la quantité de rejets radioactifs émis par ces deux accidents. Le ministère japonais de l’Environnement a publié en 2017 un tableau permettant de comparer les rejets des deux accidents :\n\nToutefois, les conséquences sanitaires des rejets ne sont pas directement proportionnelles à la quantité de radioactivité émise. Elles dépendent grandement du type de radionucléide - le Xénon 133 étant bien moins dangereux que l’Iode 131 - ainsi que des mesures de protection prises par les pouvoirs publics. La gestion de l’accident au Japon s'est avérée bien plus efficace que celle des autorités soviétiques à Tchernobyl [4].",
+    "sources": [
+      "[1] Réacteurs RMBK, https://recherche-expertise.asnr.fr/savoir-comprendre/surete/reacteurs-rbmk",
+      "[2] Déroulement accident de Tchernobyl, https://recherche-expertise.asnr.fr/savoir-comprendre/crise/deroulement-laccident-tchernobyl",
+      "[3] Déroulement de l’accident de Fukushima Daiichi, IRSN, https://www.youtube.com/watch?v=gF19Ukb4S-I",
+      "[4] Comparaison des accidents de Fukushima-Daiichi et Tchernobyl, Préfecture de Fukushima, FAQ de l’Agence de reconstruction – En quoi les accidents de Tchernobyl et de Fukushima-Daiichi diffèrent-ils (https://fukushima-updates.reconstruction.go.jp/fr/faq/fk_200.html)"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/les-accidents-de-tchernobyl-et-de-fukushima-sont-comparables/",
+    "modifiedAt": "2026-04-13T17:34:32"
+  },
+  {
+    "id": 178,
+    "slug": "lepr-est-vulnerable-a-la-chute-dun-avion-de-ligne",
+    "title": "L’EPR est vulnérable à la chute d’un avion de ligne",
+    "verdict": "Biaisé",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "Si la chute accidentelle d’un avion sur une centrale nucléaire est hautement improbable, la possibilité d’une attaque terroriste ne peut pas être exclue. L’EPR a été conçu pour résister à l’impact mécanique d’un avion militaire ainsi qu’à celui d’un avion de grande capacité. Une incertitude demeure toutefois quant à l’effet de l’embrasement des dizaines de tonnes de carburant contenues dans ce type d’avion.",
+    "detailText": "Un sujet de controverse\n\nDès les attaques terroristes du 11 septembre 2001 aux États-Unis, une question s’est immédiatement posée dans les pays nucléarisés : nos centrales nucléaires sont-elles suffisamment résistantes face à l’éventualité d’une chute d’avion ? Le sujet de la résistance de l’EPR à la chute éventuelle d’un avion commercial a été l’objet de vives controverses entre les concepteurs et diverses associations opposées au nucléaire. Cette controverse a été renforcée suite à la diffusion, par une association hostile au nucléaire, d’un document « confidentiel défense » portant sur ce sujet [1].\n\nLe cas des avions de grand capacité\n\nSi la plupart des parties prenantes de cette controverse s’accordent sur la résistance de l’EPR face à des attaques d’aéronefs de loisir et d’avions militaires, le sujet des avions commerciaux suscite des débats. Bien que la résistance mécanique de l’EPR à la chute d’un avion commercial semble établie, une incertitude demeure quant aux effets de l’embrasement du carburant contenu dans l’aéronef. Ainsi, lors d’une commission d’enquête parlementaire portant sur l’industrie nucléaire, Philippe Jamet, alors commissaire de l’ASN, a déclaré : « Je confirme que l’enceinte de l’EPR a été conçue pour résister à un crash d’avion. ». Jacques Repussard, alors directeur général de l'IRSN, a complété un peu plus tard en affirmant : « Je ne pourrais pas affirmer sous serment qu’en cas de crash d’un avion de très grande capacité, chargé de dizaines de tonnes de carburant, les conséquences de l’incendie seraient maîtrisées. Le risque zéro n’existe pas » [2].\n\nDans le contexte international, la NRC (Commission de réglementation nucléaire des États-Unis) a conclu à la pleine conformité du réacteur quant aux exigences fédérales concernant la chute d’un avion gros porteur [3].",
+    "sources": [
+      "[1] Aptitude de résistance EPR chute d’avion 2006 (Confidentiel défense), Sortir du nucléaire,https://www.sortirdunucleaire.org/IMG/pdf/DGSNR-EDF.pdf",
+      "[2] Audition parlementaire de Jacques Repussard directeur général de l’IRSN et François Jamet commissaire de l’ASN, Assemblée Nationale,https://www.assemblee-nationale.fr/14/cr-cenucleaire/13-14/c1314022.asp",
+      "[3] Communiqué d’Areva décision NRC, Areva,https://www.sa.areva.com/news-etats-unis-la-nrc-valide-la-surete-de-lepr-face-au-risque-de-chute-davion"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/lepr-est-vulnerable-a-la-chute-dun-avion-de-ligne/",
+    "modifiedAt": "2025-07-17T16:32:27"
+  },
+  {
+    "id": 179,
+    "slug": "fukushima-et-tchernobyl-ont-cause-des-millions-de-morts",
+    "title": "Fukushima et Tchernobyl ont causé des millions de morts",
+    "verdict": "Faux",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "L’OMS a estimé à environ 8 000 le nombre de décès potentiels dus aux radiations de Tchernobyl. Quant à Fukushima, l’UNSCEAR n’attend aucune augmentation détectable des cas de cancer ou de mortalité dus à l’exposition aux rayonnements en raison des faibles doses reçues.",
+    "detailText": "Après ces accidents, certains ont affirmé que les fatalités se comptaient par dizaines ou par centaines de milliers. Si ces accidents ont indubitablement bouleversé la vie les populations concernées, des études scientifiques n’ont pas démontré un impact sanitaire aussi massif dû à l’exposition aux rayonnements.\n\nLe cas de Tchernobyl\n\nPour Tchernobyl (1986) l’UNSCEAR (Comité scientifique des Nations Unies pour l'étude des effets des radiations ionisantes) rapporte 2 décès immédiats et 28 dans les 4 mois qui ont suivi l’accident, tous parmi les travailleurs de la centrale et les pompiers exposés à des niveaux de radiations extrêmement élevés ; une 31e personne (pompier) est décédée en 2004. Parmi les 600 travailleurs sur le site le jour de l’accident, 103 autres ont été atteints du syndrome aigu d’irradiation ; seuls ceux qui ont reçu les doses les plus élevées ont développé des leucémies ou des cataractes.\n\nEn 2005, le rapport du Forum Tchernobyl (agences ONU) projetait jusqu’à 4 000 décès futurs par cancer radio-induit parmi les ~600 000 personnes les plus exposées : liquidateurs, évacués et résidents des zones les plus contaminées. Un nombre similaire de décès était attendu parmi les habitants non évacués vivant dans des zones contaminées à plus de 37 kBq par m² [1][3], mais le Forum a conclu qu’il serait impossible de distinguer les cancers dus à Tchernobyl à cause du faible pourcentage par rapport à l’incidence générale (moins d’1%). [3]\n\nUne exception : une augmentation statistiquement significative de l’incidence du cancer de la thyroïde a été observée parmi les enfants et adolescents proches de la centrale qui ont été exposés au nuage de Tchernobyl (Iode-131) en 1986. Environ 20,000 cas ont été détectés jusqu’en 2015, dont quelques 5,000 sont considérés comme résultant de l’exposition (niveau de dose, caractéristiques). Seuls 15 décès [4] sont attribués à l’accident jusqu’en 2005.\n\nFukushima: conséquences directes et indirectes\n\nQuant à l'accident de Fukushima en 2011, le gouvernement japonais rapporte 2 décès directs dus à des blessures parmi les travailleurs. Environ 2 300 décès sont attribués aux effets de l’évacuation, dont 90 % concernaient des personnes de plus de 66 ans - principalement dus au stress et des complications de santé liées au déplacement et aux conditions de vie en abris temporaires. [5]\n\nL’UNSCEAR conclut en 2013 que, étant donné le bas niveau des doses à la population, il sera impossible de détecter des effets sanitaires associés aux expositions dues à l’accident nucléaire de Fukushima.\n\nCette fiche a été sélectionnée pour apporter un éclairage sur la vision du nucléaire présentée dans le film Rembrandt.",
+    "sources": [
+      "[1] https://recherche-expertise.asnr.fr/savoir-comprendre/crise/mortalite-due-laccident,",
+      "[2] https://www.cnsc-ccsn.gc.ca/fra/resources/health/health-effects-chornobyl-accident/",
+      "[3] https://iris.who.int/server/api/core/bitstreams/1fca23bb-df91-4a83-bf74-a9eecf806272/content",
+      "[4] https://www.debatpublic.fr/sites/default/files/2025-07/Annexe-22d-La-note-demandee-par-le-comite-de-la-donnee-a-l-ASNR-Effets-sanitaires-de-l-accident-de-Tchernobyl-Comment-comptabiliser-le-nombre-de-deces-et-de-maladies.pdf#:~:text=L’accident%20de%20Tchernobyl%2C%20survenu%20le,sur%20la%20santé%20des%20personnes (https://www.debatpublic.fr/sites/default/files/2025-07/Annexe-22d-La-note-demandee-par-le-comite-de-la-donnee-a-l-ASNR-Effets-sanitaires-de-l-accident-de-Tchernobyl-Comment-comptabiliser-le-nombre-de-deces-et-de-maladies.pdf#:~:text=L)",
+      "[5] https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accidenthttps://recherche-expertise.asnr.fr/savoir-comprendre/crise/mortalite-due-laccident",
+      "Illustration: https://reporterre.net/Tchernobyl-pres-d-un-million-de-morts-selon-de-nouvelles-etudes?__cf_chl_tk=es8bXdUkV9wTbbc8rq5ZhOWESRPkpoJPDTi29D2wyQA-1775404337-1.0.1.1-xaLT23ERhsOhWWpuwG4KSYADgjVjviq6P25TulBgqRc"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/fukushima-et-tchernobyl-ont-cause-des-millions-de-morts/",
+    "modifiedAt": "2026-04-13T17:35:28"
+  },
+  {
+    "id": 180,
+    "slug": "on-a-frole-la-catastrophe-en-1999-a-la-centrale-du-blayais",
+    "title": "On a frôlé la catastrophe en 1999 à la centrale du Blayais",
+    "verdict": "Trompeur",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "En 1999, la tempête Martin a provoqué des inondations à la centrale nucléaire du Blayais, entraînant la perte d'électricité et des défaillances de pompes de refroidissement. Les équipes ont maîtrisé l'incident, qui n’a eu aucune conséquence sur l’environnement ni les populations. Cet événement a conduit à renforcer la protection des centrales françaises face aux inondations et aux aléas climatiques.",
+    "detailText": "En 1999, la centrale nucléaire du Blayais, située près de Bordeaux en France, a connu un incident majeur en raison des intempéries causées par la tempête Martin. Le 27 décembre 1999, des vents violents et des pluies importantes ont provoqué des inondations dans la région.\n\nCentrale du Blayais au bord de l’estuaire de la Gironde - Source : EDF\n\nLe déroulement de l’accident\n\nLe site du Blayais a été touché par une montée des eaux exceptionnelle, qui a submergé les digues de protection de la centrale. Les eaux ont envahi les locaux techniques des réacteurs 1 et 2, causant la perte de sources électriques externes et la mise en défaillance de certaines pompes de refroidissement. Les opérateurs de la centrale ont dû mettre en œuvre des procédures d'urgence pour assurer la sûreté des réacteurs [1]. Grâce à la mobilisation des équipes et aux systèmes de secours, l'incident a été maîtrisé et les réacteurs ont été progressivement arrêtés et refroidis sans aucun dommage pour l'environnement ou la population [2].\n\nUn incident sans conséquence\n\nL'inondation de la centrale nucléaire du Blayais est un incident nucléaire classé au niveau 2/7 sur l'échelle INES. A propos de cet accident, l’Autorité de sûreté nucléaire a déclaré le 5 janvier\n\n2000 : « à aucun moment la situation n'a été menaçante, plusieurs lignes de défense étant toujours restées disponibles. » tout en admettant que « le niveau de sûreté des installations a été affecté » [3].\n\nModification de la centrale du Blayais depuis la tempête de 1999 - Source : IRSN\n\nLe retour d’expérience de cet incident a néanmoins permis le lancement de travaux permettant d'accroître la résilience des installations nucléaires françaises face aux aléas climatiques et aux événements naturels extrêmes. Des mesures correctives ont notamment été mises en place pour renforcer la protection des centrales nucléaires françaises face aux inondations, notamment en améliorant les digues et les systèmes de drainage et en renforçant les procédures d'urgence [4].",
+    "sources": [
+      "[1] Rapport sur l’inondation du site du Blayais, IPSN,https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/rapport_sur_l_inondation_du_site_du_blayais.pdf",
+      "[2] Point radioécologique suite inondation du Blayais, IPSN,https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/point_radioecologique_de_l_estuaire_de_la_gironde.pdf",
+      "[3] COMMUNIQUE DE PRESSE N°9 – Incident sur le site du Blayais, ASN,https://www.asn.fr/information/archives-des-actualites/communique-de-presse-n-9-incident-sur-le-site-du-blayais",
+      "[4] Retour d’expérience Blayais, IRSN,https://www.irsn.fr/savoir-comprendre/surete/zoom-sur-centrale-blayais-protection-renforcee-apres-linondation"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/on-a-frole-la-catastrophe-en-1999-a-la-centrale-du-blayais/",
+    "modifiedAt": "2025-06-26T08:24:20"
+  },
+  {
+    "id": 184,
+    "slug": "certains-accidents-du-nucleaire-sont-caches-en-france",
+    "title": "Certains accidents du nucléaire sont cachés en France",
+    "verdict": "Faux",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "L'industrie nucléaire française est soumise à des régulations strictes et à des obligations de transparence. Les exploitants sont tenus de signaler les incidents et les accidents, qui sont ensuite évalués et rendus publics par les autorités compétentes. En France, tous les incidents et accidents sont rapportés à l'ASNR et publiés dès le niveau 1 de l’échelle INES.",
+    "detailText": "On ne peut pas nier que certains accidents nucléaires ont été traités avec un manque de transparence coupable. On peut évidemment citer le cas de l’accident de Tchernobyl, qui n’a été communiqué par les soviétiques aux autorités européennes qu’après les premières détections de radioactivité anormale en Suède [1].\n\nUne obligation de transparence\n\nIl serait néanmoins faux de prétendre que des accidents du nucléaire sont cachés. L'industrie nucléaire est soumise à des régulations strictes et à des obligations de transparence, imposées par des organismes nationaux et internationaux, tels que l'Autorité de sûreté nucléaire et de radioprotection (ASNR) en France [2]. En France, les accidents signalés à l’ASNR sont ensuite évalués et classés selon l'échelle internationale des événements nucléaires (INES), qui va de 0 (écart sans conséquence) à 7 (un accident majeur). Les informations relatives aux événements de niveau supérieur à 1 sont rendues publiques et sont accessibles à tous [3].\n\nEchelle INES - Source : Silver Spoon\n\nSurveillance de la radioactivité par des organismes indépendants\n\nEn outre, en France la transparence est renforcée par le travail d'instances telles que le Haut Comité pour la transparence et l'information sur la sécurité nucléaire (HCTISN) et le contrôle parlementaire. Par ailleurs, certaines associations mesurent régulièrement les niveaux de radioactivité à proximité des centrales françaises et étudient la présence d’isotopes artificiels dans l’environnement. Un rejet anormal même faible d’éléments radioactifs dans l’environnement serait donc de toute façon très difficile à cacher [4].\n\nDes rapports détaillant les performances en matière de sûreté des installations nucléaires sont publiés chaque année par l’ASNR, et des visites régulières de centrales nucléaires sont organisées pour les élus locaux et les citoyens. Il est donc inexact de prétendre que certains accidents du nucléaire sont cachés.",
+    "sources": [
+      "[1] Accident de Tchernobyl, Connaissance des Energies,https://www.connaissancedesenergies.org/fiche-pedagogique/tchernobyl",
+      "[2] Devoir de signalement des exploitants à l’ASN, IRSN,https://www.irsn.fr/savoir-comprendre/surete/incidents-accidents",
+      "[3] Avis d’incident des installations nucléaires https://www.asn.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires",
+      "[4] Réseau national de mesures de la radioactivité, IRSN , https://www.irsn.fr/savoir-comprendre/environnement/objectifs-enjeux-reseau-national-mesures-radioactivite"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/certains-accidents-du-nucleaire-sont-caches-en-france/",
+    "modifiedAt": "2025-07-17T20:58:00"
+  },
+  {
+    "id": 186,
+    "slug": "la-cuve-de-lepr-de-flamanville-est-defectueuse-cest-une-passoire-a-radiations",
+    "title": "La cuve de l’EPR de Flamanville est défectueuse, c’est une passoire à radiations",
+    "verdict": "Faux",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "Après la détection d’anomalies dans la cuve de l’EPR de Flamanville, un programme de caractérisation des défauts a été réalisé. À la suite d’analyses approfondies, l'ASN a autorisé son utilisation tout en demandant des contrôles renforcés à EDF et le remplacement au premier arrêt programmé du couvercle de cuve. Tous les documents liés à cette autorisation sont publiés en toute transparence et accessibles à tous.",
+    "detailText": "Les défauts de la cuve de l’EPR de Flamanville\n\nPose de la cuve d’un EPR - Source : Areva\n\nLa cuve de l'EPR de Flamanville a effectivement présenté des anomalies concernant la concentration en carbone de l'acier dans certaines zones, notamment au niveau de la calotte supérieure et du fond de cuve. Lors du processus de fabrication du lingot d’acier servant à construire certaines pièces de la cuve d’un réacteur nucléaire, l'acier est fondu et moulé avant d'être refroidi. Durant cette étape de refroidissement, le carbone se dissémine de manière inégale dans l'acier. Dans le cas de la cuve de Flamanville, un contrôle insuffisant du processus de fabrication et des paramètres de refroidissement a entraîné une concentration en carbone trop élevée dans certaines zones. [1]\n\nConséquences et contrôles demandés par l’ASN\n\nCette concentration élevée de carbone peut réduire la résistance mécanique et la ductilité de l'acier, c’est-à-dire sa capacité à limiter la propagation de fissures en cas de défaut préexistant. L'Autorité de Sûreté Nucléaire (ASN) a alors demandé au constructeur de démontrer que ces anomalies ne remettaient pas en cause la sûreté du réacteur. Ces tests ont inclus des essais mécaniques pour évaluer la résistance et la ductilité de l'acier, des examens non destructifs pour détecter d'éventuelles imperfections, ainsi que des simulations numériques pour modéliser le comportement de la cuve sous diverses conditions. [1]\n\nDes résultats rassurants\n\nÀ la suite des résultats des tests et des expertises, l'ASN a autorisé la mise en service de la cuve sous certaines conditions, notamment à travers des contrôles réguliers du fond de cuve une fois en service et le changement du couvercle de la cuve lors du premier arrêt du réacteur. [2] L'ASN a estimé que les caractéristiques mécaniques des différents éléments de la cuve étaient suffisantes, y compris en cas d’accident. [3]",
+    "sources": [
+      "[1] Analyse des conséquences de l’anomalie de fabrication du fond et du couvercle de la cuve du réacteur EPR de Flamanville, IRSN,https://www.irsn.fr/sites/default/files/documents/actualites_presse/actualites/IRSN_Anomalie-cuve-EPR_Fiche-pedagogique_20170628.pdf",
+      "[2] Décision de l’ASN autorisant la mise en service et l’utilisation de la cuve du réacteur EPR de la centrale nucléaire de Flamanville, ASN,https://www.asn.fr/content/download/189879/file/D%C3%A9cision%20n%C2%B0%202023-DC-0760%20de%20l%E2%80%99ASN%20du%2016%20mai%202023.pdf",
+      "[3] Position ASN Cuve Flamanville, ASN,https://www.asn.fr/information/archives-des-actualites/l-asn-presente-sa-position-sur-l-anomalie-de-la-cuve-du-reacteur-epr-de-flamanville"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/la-cuve-de-lepr-de-flamanville-est-defectueuse-cest-une-passoire-a-radiations/",
+    "modifiedAt": "2025-06-26T13:28:56"
+  }
+]

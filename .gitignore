@@ -1,0 +1,13 @@
+# Android / Gradle / local machine files
+local.properties
+.gradle/
+.kotlin/
+build/
+app/build/
+.idea/
+*.iml
+
+# Python / OS caches
+__pycache__/
+*.pyc
+.DS_Store

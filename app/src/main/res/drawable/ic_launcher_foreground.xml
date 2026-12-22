@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized atom orbital rings (Les Voix du Nucléaire emblem motif) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="30">
+        <path
+            android:pathData="M54,28 A26,11 0 1,0 53.99,28 Z"
+            android:strokeWidth="2.4"
+            android:strokeColor="#FFFFFF"
+            android:fillColor="#00000000" />
+    </group>
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-30">
+        <path
+            android:pathData="M54,28 A26,11 0 1,0 53.99,28 Z"
+            android:strokeWidth="2.4"
+            android:strokeColor="#FFFFFF"
+            android:fillColor="#00000000" />
+    </group>
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="90">
+        <path
+            android:pathData="M54,28 A26,11 0 1,0 53.99,28 Z"
+            android:strokeWidth="2.4"
+            android:strokeColor="#177C8A"
+            android:fillColor="#00000000" />
+    </group>
+    <!-- Central soundwave bars representing Voix du Nucléaire -->
+    <path
+        android:fillColor="#D13A66"
+        android:pathData="M45,48 h3 v12 h-3 z M50.5,43 h3 v22 h-3 z M56,46 h3 v16 h-3 z M61.5,50 h3 v8 h-3 z" />
+</vector>

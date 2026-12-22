@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Quiz Face au Nucléaire">
+  <rect width="108" height="108" rx="24" fill="#003B48"/>
+  <g transform="rotate(30 54 54)">
+    <ellipse cx="54" cy="54" rx="15" ry="34" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+  </g>
+  <g transform="rotate(-30 54 54)">
+    <ellipse cx="54" cy="54" rx="15" ry="34" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+  </g>
+  <g transform="rotate(90 54 54)">
+    <ellipse cx="54" cy="54" rx="15" ry="34" fill="none" stroke="#177C8A" stroke-width="3.2"/>
+  </g>
+  <rect x="41.5" y="46" width="4" height="16" rx="2" fill="#D13A66"/>
+  <rect x="48.5" y="39" width="4" height="30" rx="2" fill="#D13A66"/>
+  <rect x="55.5" y="43" width="4" height="22" rx="2" fill="#D13A66"/>
+  <rect x="62.5" y="49" width="4" height="10" rx="2" fill="#D13A66"/>
+</svg>

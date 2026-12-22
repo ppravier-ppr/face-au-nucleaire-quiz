@@ -1,0 +1,590 @@
+[
+  {
+    "id": "q763_1",
+    "factSheetId": 763,
+    "question": "Quel constat décrit le mieux le niveau de transparence de l’industrie nucléaire civile aujourd’hui ?",
+    "choices": [
+      "Elle ne transmet ses bilans de sûreté qu’aux gouvernements, sans accès pour les citoyens.",
+      "Elle garde ses incidents internes secrets afin d’éviter toute inquiétude du grand public.",
+      "Elle est strictement encadrée et publie ses rapports, sauf données sensibles de sécurité.",
+      "Elle applique une transparence totale sans aucune restriction liée à la malveillance."
+    ],
+    "correctIndex": 2,
+    "explanation": "Bien que certaines données soient protégées contre les actes malveillants, l’industrie nucléaire est soumise à un contrôle rigoureux garantissant une forte transparence. En France, EDF publie des rapports de sûreté et de radioprotection accessibles en ligne, tandis que l’ASNR diffuse des rapports d’expertise et des informations sur les incidents. Cette transparence est renforcée à l’international par des revues par les pairs et par la publication des événements sur l’échelle INES.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q763_2",
+    "factSheetId": 763,
+    "question": "Quel est le rôle principal de l’échelle internationale INES dans le secteur nucléaire ?",
+    "choices": [
+      "Classer les événements selon 7 niveaux de gravité pour informer les médias et le public.",
+      "Évaluer l’état de vieillissement des centrales lors des inspections de sûreté européennes.",
+      "Notifier de façon confidentielle les écarts mineurs entre seuls exploitants industriels.",
+      "Certifier le respect des accords commerciaux sur le retraitement des combustibles usés."
+    ],
+    "correctIndex": 0,
+    "explanation": "Développée après l’accident de Tchernobyl, l’Échelle internationale des événements nucléaires (INES) classe les incidents et accidents selon 7 niveaux de gravité. Elle vise à permettre aux médias et au public de connaître rapidement les faits survenus dans les installations nucléaires, la gestion du site publiant ces classements étant assurée par l’AIEA. En parallèle, l’AIEA encourage le partage d’expérience via trois systèmes de notification réservés aux professionnels.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q808_1",
+    "factSheetId": 808,
+    "question": "Pourquoi une longue demi-vie radioactive n’implique-t-elle pas qu’un déchet soit plus dangereux pour l’organisme ?",
+    "choices": [
+      "Plus la demi-vie est longue, plus les rayonnements produits sont systématiquement de type alpha.",
+      "Plus la demi-vie est longue, plus les désintégrations par seconde sont rares pour une masse donnée.",
+      "Les atomes à vie longue cessent toute émission radioactive tant qu’ils restent à l’air libre.",
+      "Une demi-vie longue signifie que l’élément émet uniquement des photons gamma à très faible dose."
+    ],
+    "correctIndex": 1,
+    "explanation": "L’activité d’une source radioactive, mesurée en becquerels (Bq), correspond au nombre de désintégrations par seconde. Pour une masse donnée, plus la demi-vie d’un radioélément est longue, moins ses atomes se désintègrent rapidement et plus son activité est faible. À l’inverse, un élément à demi-vie courte comme l’iode 131 (8 jours) présente une forte radiotoxicité, contrairement au potassium 40 (1,35 milliard d’années) présent dans le corps humain.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q808_2",
+    "factSheetId": 808,
+    "question": "Dans quelles conditions le rayonnement alpha émis par le plutonium 239 présente-t-il un réel danger pour l’organisme ?",
+    "choices": [
+      "Lors d’une exposition externe, car il traverse plusieurs centimètres de béton.",
+      "Au simple contact de la main, car la particule alpha traverse sans peine l’épiderme.",
+      "Par diffusion rapide dans l’air, le dioxyde de plutonium étant un gaz très volatil.",
+      "Lors d’une exposition interne, si l’élément est directement inhalé ou ingéré."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le rayonnement alpha, constitué d’un noyau d’hélium, est très peu pénétrant : il est arrêté par une simple feuille de papier ou par la couche de peau morte de l’épiderme, ce qui le rend sans danger en exposition externe. En revanche, s’il est inhalé ou ingéré, il libère son énergie directement sur les cellules internes, rendant l’élément très radiotoxique. Dans le combustible, le plutonium 239 se présente sous forme de céramique solide (PuO₂), non volatile et très peu mobile.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q811_1",
+    "factSheetId": 811,
+    "question": "Quel statut juridique s’applique réellement à l’épaisseur de l’enceinte de confinement de l’EPR de Flamanville ?",
+    "choices": [
+      "Elle n’est pas classée secret défense et est accessible en ligne auprès d’instances publiques.",
+      "Elle relève du niveau « Très Secret » de la défense nationale et son accès est passible de sanctions.",
+      "Elle est protégée par un timbre secret défense, mais peut être consultée uniquement par les élus.",
+      "Elle est totalement inaccessible au public, y compris dans les rapports de l’ASNR ou de l’OPECST."
+    ],
+    "correctIndex": 0,
+    "explanation": "L’épaisseur de l’enceinte de Flamanville n’est pas protégée par le secret de la défense nationale, lequel exige légalement l’apposition d’un timbre de classification (« Secret » ou « Très Secret » selon l’IGI 1300). Cette donnée est d’ailleurs accessible sur internet via des documents de l’ASNR, de l’OPECST ou sur Wikipédia. Si la version publique du Rapport de Sûreté de Flamanville 3 comporte des passages expurgés, c’est au titre de la propriété industrielle ou de la prévention d’actes de malveillance classiques.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q811_2",
+    "factSheetId": 811,
+    "question": "Dans la conception à double paroi de l’enceinte du bâtiment réacteur de Flamanville, quel est le rôle spécifique de l’enceinte externe en béton armé ?",
+    "choices": [
+      "Assurer directement l’étanchéité interne grâce au revêtement métallique appelé « liner ».",
+      "Résister en priorité à la surpression interne générée dans le bâtiment en cas d’accident.",
+      "Protéger le réacteur contre les événements météorologiques extrêmes et les chutes d’avion.",
+      "Maintenir l’espace entre les deux parois en surpression pour bloquer toute fuite de gaz."
+    ],
+    "correctIndex": 2,
+    "explanation": "L’enceinte de confinement de l’EPR de Flamanville repose sur deux parois emboîtées en béton armé : l’enceinte externe protège l’installation contre les agressions externes telles que les événements météorologiques extrêmes et les chutes d’avion. L’enceinte interne précontrainte résiste aux surpressions internes, tandis que la peau métallique (« liner ») posée sur sa face interne garantit l’étanchéité. L’espace situé entre les deux parois est maintenu en dépression afin de recueillir d’éventuels gaz en cas d’accident.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q851_1",
+    "factSheetId": 851,
+    "question": "Que montrent les études menées avant mars 2011 quant à la prévisibilité du tsunami à Fukushima Daiichi ?",
+    "choices": [
+      "Aucun modèle scientifique ni aucune donnée historique n’évoquait un tsunami supérieur à 3,1 m.",
+      "Les experts avaient prévu avec certitude une rupture simultanée de 500 km de faille en 2011.",
+      "La méthode officielle JSCE avait fixé dès 2002 la hauteur de protection nécessaire à 15 m.",
+      "Des méthodes exploratoires avaient estimé des vagues jusqu’à 15,7 m, mais trop tard pour agir."
+    ],
+    "correctIndex": 3,
+    "explanation": "Si le scénario global du 11 mars 2011 (séisme de magnitude 9,1 avec rupture de 500 km de faille) n’avait été anticipé par aucun spécialiste, trois méthodes exploratoires avaient néanmoins évalué des hauteurs d’eau bien supérieures aux 6,1 m retenus via la norme JSCE en 2009, atteignant jusqu’à 15,7 m. Jugées encore non stabilisées, ces approches ont conduit TEPCO à lancer un groupe de travail en août 2010, trop tard avant les vagues de 11,5 à 15 m de mars 2011.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q851_2",
+    "factSheetId": 851,
+    "question": "Selon les analyses scientifiques et celles de l’AIEA, quelle défaillance méthodologique a contribué à sous-estimer l’aléa sismique dans la région de Fukushima ?",
+    "choices": [
+      "L’impossibilité technique d’instrumenter et de mesurer l’énergie des failles sous-marines.",
+      "L’excès de confiance dans le modèle des « séismes caractéristiques » par portions de faille.",
+      "L’absence totale de toute trace écrite ou géologique de tsunamis anciens avant l’an 1960.",
+      "La suppression totale de toute digue côtière sur le site pour faciliter le pompage de l’eau."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les études menées a posteriori, notamment par l’AIEA, soulignent un excès de confiance dans le paradigme dominant des « séismes caractéristiques », qui découpait les failles en portions de quelques dizaines de kilomètres. Les experts ont aussi insuffisamment intégré des événements anciens comme le séisme de Jogan (869) et supposé que 80 % de l’énergie accumulée sur certaines failles se dissipait par glissement sans séisme, alors que 500 km de faille ont rompu d’un coup en 2011.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q893_1",
+    "factSheetId": 893,
+    "question": "Pourquoi le livre « La Supplication » de Svetlana Alexeïvitch ne constitue-t-il pas un bilan scientifiquement fiable des conséquences de Tchernobyl ?",
+    "choices": [
+      "Il minimise la gravité de la catastrophe en affirmant que les autorités soviétiques ont dit vrai.",
+      "Il s’appuie exclusivement sur les chiffres officiels de l’UNSCEAR sans aucun récit humain.",
+      "Il mêle témoignages authentiques et rumeurs infondées contredites par les études scientifiques.",
+      "Il nie l’existence de tout syndrome d’irradiation aiguë chez les pompiers intervenus en 1986."
+    ],
+    "correctIndex": 2,
+    "explanation": "Publié en 1997, « La Supplication » restitue avec force la dimension humaine et les mensonges des autorités soviétiques, mais juxtapose des faits réels et des spéculations sans fondement, comme l’existence de fosses communes humaines ou une hausse prouvée des malformations congénitales. De plus, l’auteure n’a conservé aucune bande sonore de ses entretiens de 1994-1996, plaçant l’ouvrage du côté de la littérature plutôt que du bilan scientifique établi par l’UNSCEAR.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q893_2",
+    "factSheetId": 893,
+    "question": "Selon le bilan de l’UNSCEAR, combien de décès ont pu être attribués aux quelque 7 000 cancers de la thyroïde causés par l’iode 131 après Tchernobyl ?",
+    "choices": [
+      "Environ 15 décès, car le cancer de la thyroïde reste rarement fatal.",
+      "Environ 1 500 décès, faute de suivi médical adapté dans la région.",
+      "Environ 3 500 décès, soit près de la moitié des personnes atteintes.",
+      "Près de 7 000 décès, la quasi-totalité des cas ayant été mortels."
+    ],
+    "correctIndex": 0,
+    "explanation": "D’après le rapport de l’UNSCEAR, près de 7 000 cas de cancers de la thyroïde chez les personnes alors enfants ou adolescents en Biélorussie, Ukraine et Russie ont été attribués à l’iode 131 issu de Tchernobyl. Le nombre total de cas détectés a été plus que doublé par un vaste effet de dépistage (« screening »). Toutefois, le cancer de la thyroïde n’étant que rarement fatal, quelque 15 décès issus de ces cancers ont été liés à l’accident.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q899_1",
+    "factSheetId": 899,
+    "question": "Quel impact réel ont eu les instabilités du flux d’eau observées en fond de cuve sur la sûreté des réacteurs EPR ?",
+    "choices": [
+      "Elles ont provoqué un arrêt définitif des réacteurs EPR en Chine pour risque de fusion du cœur.",
+      "Elles n’ont compromis ni la sûreté ni le fonctionnement et ont été corrigées avant Flamanville.",
+      "Elles ont imposé la démolition et la refonte complète de la cuve du réacteur de Flamanville.",
+      "Elles empêchent les réacteurs EPR français de dépasser la moitié de leur puissance nominale."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les instabilités du flux d’eau en fond de cuve ont bien été observées lors de la mise en service des premiers EPR à Taishan en Chine, où elles ont causé des vibrations et une usure prématurée de certains crayons de combustible AFA 3G. Cependant, ce phénomène ne perturbe ni le fonctionnement ni la sûreté du réacteur : Taishan 2 a même établi en 2023 un record de production annuelle, évitant 12,9 millions de tonnes de CO₂. Ce retour d’expérience a permis d’anticiper et de corriger le problème pour Flamanville par une modification du combustible.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q899_2",
+    "factSheetId": 899,
+    "question": "Pourquoi l’EPR finlandais OL3 n’a-t-il pas souffert de l’usure prématurée des crayons observée avec le combustible AFA 3G à Taishan ?",
+    "choices": [
+      "Il fonctionnait à une pression et une température d’eau deux fois plus faibles qu’à Taishan.",
+      "Il ne comportait aucune plaque de distribution au fond de sa cuve lors de sa construction.",
+      "Il fonctionnait en régime stabilisé permanent sans jamais modifier sa puissance électrique.",
+      "Il utilisait le combustible HTP de Framatome doté de grilles différentes et plus nombreuses."
+    ],
+    "correctIndex": 3,
+    "explanation": "À Taishan, les turbulences plus fortes que prévu en fond de cuve ont affecté le combustible de conception française AFA 3G. L’EPR finlandais OL3 a échappé à ce phénomène car il recourt au design allemand HTP de Framatome, équipé de grilles différentes et plus nombreuses. Cette expérience chinoise a servi à modifier le combustible prévu pour l’EPR de Flamanville afin d’éviter toute usure similaire.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q951_1",
+    "factSheetId": 951,
+    "question": "Pourquoi l’enfouissement géologique en profondeur est-il considéré comme la seule solution fiable à long terme pour les déchets de haute et moyenne activité à vie longue (HA-MAVL) ?",
+    "choices": [
+      "Il garantit un isolement passif sur des dizaines de millénaires sans intervention humaine continue.",
+      "Il permet de détruire totalement la radioactivité des déchets grâce à la pression des roches.",
+      "Il permet aux générations futures de surveiller et reconditionner les colis tous les siècles.",
+      "Il constitue une étape provisoire en attendant d’envoyer ces déchets dans l’espace par fusée."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les déchets HA-MAVL, qui représentent 2,5 % du volume des déchets radioactifs en France mais concentrent 99,9 % de leur radioactivité, restent dangereux sur plusieurs dizaines de millénaires. Aucune installation de surface ou civilisation passée ne garantit une maintenance continue sur de telles durées. L’enfouissement en couche géologique profonde (environ 500 m en France, dans une roche stable depuis 40 millions d’années) assure un isolement passif reposant sur les propriétés intrinsèques du milieu.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q951_2",
+    "factSheetId": 951,
+    "question": "Que permettrait concrètement la transmutation (ou « incinération ») des actinides mineurs comme l’américium et le curium si elle devenait industrielle ?",
+    "choices": [
+      "Éliminer intégralement tous les déchets HA-MAVL existants afin de rendre inutile tout stockage géologique.",
+      "Transformer instantanément les matières radioactives en métaux stables valorisables en surface sans réacteur.",
+      "Réduire la chaleur et l’emprise du stockage souterrain, sans toutefois supprimer le besoin d’enfouissement.",
+      "Remplacer l’enfouissement profond dès aujourd’hui grâce à des usines industrielles déjà opérationnelles."
+    ],
+    "correctIndex": 2,
+    "explanation": "La séparation et la transmutation des actinides mineurs (américium, curium) dans des réacteurs dédiés ne disposent à ce jour ni de procédés de séparation ni de réacteurs industriels opérationnels. Même si ces technologies étaient développées à l’avenir, elles ne supprimeraient pas les déchets HA-MAVL : elles réduiraient leur dégagement thermique, l’emprise du stockage et sa dangerosité à long terme, tout en nécessitant toujours un stockage souterrain en complément.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q979_1",
+    "factSheetId": 979,
+    "question": "Quel est le bilan établi par le comité scientifique des Nations unies (UNSCEAR) concernant les décès et cancers dus aux radiations de Fukushima ?",
+    "choices": [
+      "Plusieurs milliers de décès par cancer ont été directement confirmés dans la région.",
+      "Près de 1 850 personnes sont décédées d’irradiation aiguë dans les semaines suivant 2011.",
+      "Environ 316 jeunes habitants ont développé un cancer mortel provoqué par les retombées.",
+      "Aucun décès ni cancer n’a été observé et aucune hausse mesurable n’est attendue."
+    ],
+    "correctIndex": 3,
+    "explanation": "Selon les conclusions définitives de l’UNSCEAR, aucun décès ni aucun cancer n’a pu être attribué aux rejets radioactifs de Fukushima-Daiichi parmi la population, les travailleurs ou les secours, et aucune augmentation observable n’est attendue. Les quelque 18 500 morts et disparus du 11 mars 2011 résultent à plus de 90 % du tsunami et à environ 10 % du séisme. Les rejets radioactifs, dix fois moindres qu’à Tchernobyl, n’ont exposé la population qu’à des doses au plus comparables à celles d’un scanner médical.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q979_2",
+    "factSheetId": 979,
+    "question": "Pourquoi l’Agence internationale de recherche sur le cancer préconise-t-elle de réserver le dépistage de la thyroïde après un accident nucléaire aux cas à plus haut risque ?",
+    "choices": [
+      "Parce que le dépistage massif pratiqué à Fukushima n’a détecté aucune tumeur chez les jeunes.",
+      "Pour éviter le risque de surdiagnostic engendré par un dépistage massif de la population.",
+      "Car la majorité des tumeurs détectées chez les jeunes n’ont pas pu être opérées après 2011.",
+      "Parce que l’examen médical utilisé expose chaque patient à une dose similaire à un scanner."
+    ],
+    "correctIndex": 1,
+    "explanation": "À Fukushima, les autorités japonaises ont dépisté environ 360 000 personnes âgées de 18 ans ou moins en 2011, détectant 316 tumeurs suspectes en 2024 (dont 219 opérées). Face à ce dépistage massif susceptible de révéler des lésions sans danger clinique, l’Agence internationale de recherche sur le cancer met en garde contre le surdiagnostic et recommande de cibler les groupes à plus haut risque.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q980_1",
+    "factSheetId": 980,
+    "question": "Quelle a été la véritable cause principale des pertes humaines et des destructions du 11 mars 2011 au Japon ?",
+    "choices": [
+      "Les rejets radioactifs de la centrale nucléaire, qui ont causé plus de la moitié des décès.",
+      "Le séisme du Tōhoku et le tsunami, responsables de près de 18 500 morts et disparus.",
+      "L’explosion simultanée d’une cinquantaine de réacteurs nucléaires le long de la côte est.",
+      "Les seules ruptures de barrages hydroélectriques, devant les dégâts côtiers du tsunami."
+    ],
+    "correctIndex": 1,
+    "explanation": "La quasi-totalité des près de 18 500 morts et disparus directs du 11 mars 2011 est due au séisme du Tōhoku et au tsunami qui l’a suivi. Cette catastrophe naturelle a également provoqué une cinquantaine d’accidents industriels hors nucléaire, faisant une trentaine de morts, dont 8 lors de la rupture du barrage de Fujinuma. À l’inverse, l’exposition aux rejets radioactifs de Fukushima-Daiichi n’a entraîné aucune victime enregistrée 15 ans après l’accident.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q980_2",
+    "factSheetId": 980,
+    "question": "Quelle confusion médiatique notable a contribué à exagérer la perception des dégâts à la centrale de Fukushima-Daiichi ?",
+    "choices": [
+      "Les images de l’incendie de la raffinerie Cosmo Oil ont été détournées pour illustrer la centrale.",
+      "Les rejets de 1 000 m³ de fioul de la centrale nucléaire ont été attribués à une cimenterie.",
+      "Les rejets d’acide chlorhydrique de la centrale ont été confondus avec des rejets de bitume.",
+      "Les fumées de la rupture du barrage de Fujinuma ont été présentées comme un nuage radioactif."
+    ],
+    "correctIndex": 0,
+    "explanation": "Selon le panorama dressé en 2013 par le ministère français de l’Écologie, les images spectaculaires de l’incendie de la raffinerie Cosmo Oil — qui a rejeté du bitume sur 42 km en mer et d’importantes fumées toxiques — ont été abondamment détournées pour illustrer la centrale de Fukushima-Daiichi. Parallèlement, la cinquantaine d’autres accidents industriels (1 000 m³ de fioul au port d’Ofunato, acide chlorhydrique, ammoniac, hydroxyde de sodium) est restée très peu médiatisée.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q981_1",
+    "factSheetId": 981,
+    "question": "Qu’a constaté l’Agence internationale de l’énergie atomique (AIEA) au sujet de l’impact écologique des rejets marins de Fukushima ?",
+    "choices": [
+      "Une destruction durable des plantes et des animaux marins dans l’ensemble de l’océan.",
+      "Les rejets de césium, dix fois supérieurs à ceux de Tchernobyl, menacent tout l’océan Pacifique.",
+      "Aucun effet direct dû à la radioactivité n’a été observé sur les plantes ni sur les animaux.",
+      "L’eau aux abords de la centrale demeure impropre à toute vie aquatique pour plusieurs siècles."
+    ],
+    "correctIndex": 2,
+    "explanation": "Après l’accident de Fukushima-Daiichi, l’augmentation de la radioactivité de l’eau aux abords de la centrale est restée temporaire et est revenue à des niveaux similaires à ceux d’avant l’accident. Dans son rapport de 2015, l’AIEA conclut qu’aucun effet direct dû à la radioactivité n’a été observé sur les plantes ou les animaux, et qu’il est très improbable que les écosystèmes subissent des conséquences radiologiques significatives.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q981_2",
+    "factSheetId": 981,
+    "question": "Quels mécanismes expliquent le retour à la normale de la concentration en césium 134 et 137 dans l’océan après les rejets de Fukushima (3,5 PBq) ?",
+    "choices": [
+      "Le pompage intégral et l’évaporation artificielle de l’eau côtière contaminée par l’opérateur TEPCO.",
+      "La transformation chimique spontanée du césium radioactif en sels marins non ionisants au contact de l’eau.",
+      "L’accumulation du césium exclusivement dans les organismes marins, nettoyant ainsi la colonne d’eau.",
+      "La durée limitée des rejets, la dilution océanique, le piégeage sédimentaire et la décroissance radioactive."
+    ],
+    "correctIndex": 3,
+    "explanation": "Les rejets dans le Pacifique se sont élevés à 3,5 PBq (pétabecquerels) de césium 134 et 137, soit dix fois moins que les rejets de Tchernobyl. Leur durée limitée, la forte dilution dans l’océan, le piégeage dans les sédiments et la décroissance radioactive naturelle — il ne reste plus que 36 % du césium initialement libéré — ont ramené l’eau côtière à ses niveaux d’avant l’accident.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q982_1",
+    "factSheetId": 982,
+    "question": "Quelle est la situation radiologique de la préfecture de Fukushima par rapport au reste du monde aujourd’hui ?",
+    "choices": [
+      "97,6 % du territoire est habitable avec des niveaux comparables à des zones naturelles du globe.",
+      "La totalité de la préfecture reste inhabitable avec des doses dépassant partout 70 mSv par an.",
+      "Seule une faible fraction de 2,4 % du territoire a pu être rouverte aux habitants depuis 2023.",
+      "Les niveaux de radioactivité y restent dix fois supérieurs aux maxima naturels mesurés en Inde."
+    ],
+    "correctIndex": 0,
+    "explanation": "Début 2026, 97,6 % de la préfecture de Fukushima est habitable, l’ordre d’évacuation ayant été levé entre 2014 et 2023 dans les zones où l’exposition ne dépasse pas 20 mSv par an ; seuls 2,4 % demeurent en « zones à retour difficile ». Ces niveaux sont comparables à la radioactivité naturelle de régions comme le Kerala en Inde (jusqu’à 70 mSv/an) ou certaines zones granitiques françaises (plus de 10 mSv/an), sans effet sanitaire démontré.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q982_2",
+    "factSheetId": 982,
+    "question": "Que montre l’observation de la radioactivité naturelle dans certaines régions comme le Kerala en Inde ou les massifs granitiques français ?",
+    "choices": [
+      "La radioactivité naturelle ne dépasse jamais 2,9 mSv/an sur l’ensemble de la planète, même sur roche granitique.",
+      "L’exposition peut atteindre plus de 10 mSv/an en France et 70 mSv/an au Kerala sans surmortalité cancéreuse.",
+      "Toute région dépassant 6 mSv/an de radioactivité naturelle présente une hausse démontrée des décès par cancer.",
+      "Seules les zones proches d’accidents nucléaires atteignent des niveaux naturels compris entre 10 et 20 mSv/an."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les organismes vivants évoluent naturellement dans un environnement faiblement radioactif. En France, l’exposition naturelle moyenne est de 2,9 mSv/an mais dépasse 10 mSv/an dans des régions granitiques comme la Bretagne ou le Massif central. Dans le Kerala, en Inde, elle est en moyenne de 6 mSv/an et peut atteindre 70 mSv/an sans qu’aucune corrélation avec la mortalité par cancer ne soit observée.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q983_1",
+    "factSheetId": 983,
+    "question": "Comment évolue la concentration en tritium de l’eau traitée et rejetée en mer à Fukushima par rapport aux normes sanitaires ?",
+    "choices": [
+      "Maintenue au-dessus du seuil OMS d’eau potable, elle reste nocive sur le littoral même après rejet.",
+      "Éliminée intégralement par filtration mécanique, elle devient nulle avant tout rejet dans l’océan.",
+      "Piégée près du rivage sans dilution océanique, elle demeure supérieure à la limite OMS d’eau potable.",
+      "Diluée sous le seuil OMS d’eau potable avant rejet, elle chute jusqu’à 10 000 fois plus bas en mer."
+    ],
+    "correctIndex": 3,
+    "explanation": "Après décontamination, l’eau entreposée à Fukushima (jusqu’à 1,3 million de m³ début 2023) fait l’objet avant rejet d’une dilution contrôlée à l’eau de mer qui abaisse sa concentration en tritium d’un ordre de grandeur sous la limite fixée par l’OMS pour l’eau potable. Une fois en mer, la dilution naturelle réduit encore cette concentration jusqu’à 10 000 fois en dessous du seuil de potabilité, sans risque sanitaire ni environnemental.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q983_2",
+    "factSheetId": 983,
+    "question": "Pourquoi les systèmes de décontamination installés à Fukushima ne parviennent-ils pas à filtrer le tritium présent dans l’eau ?",
+    "choices": [
+      "Parce que la durée de vie très longue du tritium empêche toute rétention par des filtres mécaniques.",
+      "Parce que le tritium est un élément métallique solide trop lourd pour les résines de filtration.",
+      "Parce que le tritium fait partie intégrante de la molécule d’eau et ne peut donc en être séparé.",
+      "Parce que l’OMS interdit techniquement de filtrer le tritium afin de préserver les cuves d’acier."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le tritium est le seul élément que les systèmes de décontamination ne peuvent pas extraire en amont, car il constitue un élément à part entière de la molécule d’eau. Il présente par ailleurs une faible radioactivité, une faible radiotoxicité et une durée de vie courte, et la dilution contrôlée garantit une concentration très inférieure aux recommandations de l’OMS.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q984_1",
+    "factSheetId": 984,
+    "question": "Pourquoi un scénario de catastrophe identique à celui de Fukushima n’est-il pas transposable au parc nucléaire français ?",
+    "choices": [
+      "Les centrales françaises ne sont pas situées à proximité de cours d’eau ou de littoraux exposés.",
+      "Un séisme et un tsunami d’une telle ampleur sont exclus en France et les systèmes limitent les rejets.",
+      "Les réacteurs français rendent physiquement impossible toute fusion du combustible en cas de crise.",
+      "La France a équipé toutes ses centrales de digues anti-tsunami conçues pour des vagues de 30 mètres."
+    ],
+    "correctIndex": 1,
+    "explanation": "Un séisme suivi d’un tsunami de l’ampleur de celui du 11 mars 2011 au Japon n’est pas envisageable en France. De plus, bien qu’un accident avec fusion du cœur reste théoriquement possible, sa probabilité est très faible et toutes les centrales européennes disposent de systèmes redondants pour le prévenir et limiter d’éventuels rejets hors site. À la suite des évaluations post-Fukushima (ECS), l’ASN a jugé les centrales françaises robustes face aux aléas sismiques et d’inondation.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q984_2",
+    "factSheetId": 984,
+    "question": "Comment se situe l’inondation de la centrale du Blayais lors de la tempête de 1999 par rapport à l’accident de Fukushima sur l’échelle INES ?",
+    "choices": [
+      "Au niveau 2 sur 7, contre un niveau 7 pour Fukushima, et son retour d’expérience a renforcé tout le parc.",
+      "Au niveau 5 sur 7, ayant entraîné une fusion partielle du cœur et l’évacuation des communes voisines.",
+      "Au niveau 7 sur 7, la centrale du Blayais ayant subi des rejets équivalents avant d’être arrêtée.",
+      "Hors classement INES, l’ASN ayant jugé que les inondations ne relèvent pas du référentiel de sûreté."
+    ],
+    "correctIndex": 0,
+    "explanation": "L’inondation survenue à la centrale du Blayais pendant la tempête de 1999 a été classée au niveau 2 sur les 7 de l’échelle INES, sans commune mesure avec l’accident majeur de Fukushima classé au niveau 7. La centrale a démontré sa résilience lors de cet incident, et un retour d’expérience complet a été appliqué à l’ensemble des centrales françaises, incluant les piscines de désactivation du combustible.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q985_1",
+    "factSheetId": 985,
+    "question": "Quelle a été la conséquence immédiate de l’arrêt du parc nucléaire japonais après 2011 sur le mix électrique et les émissions de CO₂ du pays ?",
+    "choices": [
+      "Les énergies renouvelables ont immédiatement comblé les 30 % d’électricité nucléaire sans hausse d’émissions.",
+      "La baisse de consommation électrique a permis au Japon de réduire ses émissions dès les deux premières années.",
+      "Le recours massif au charbon et au gaz a fait bondir les émissions de CO₂ de 36 % par kWh jusqu’en 2013.",
+      "L’abandon total des centrales à charbon à partir de 2012 a compensé le manque d’électricité nucléaire."
+    ],
+    "correctIndex": 2,
+    "explanation": "L’arrêt des centrales nucléaires japonaises a brutalement privé le pays de 30 % de son électricité, qui a été compensée principalement par des énergies fossiles (charbon et gaz naturel). Ce basculement a provoqué une hausse de 36 % des émissions de CO₂ par kWh entre 2010 et 2013 et le développement d’une douzaine de nouvelles centrales au charbon depuis 2012. Au total, 2,2 milliards de tonnes de CO₂ auraient pu être évitées entre l’accident et 2035.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q985_2",
+    "factSheetId": 985,
+    "question": "Quel impact l’arrêt du parc nucléaire après Fukushima a-t-il eu sur l’indépendance énergétique et la facture du Japon ?",
+    "choices": [
+      "Le pays a gagné en autonomie énergétique grâce aux gisements nationaux de charbon et de gaz naturel liquéfié.",
+      "Les prix de l’électricité ont baissé de 10 à 20 % grâce à l’essor rapide du gaz naturel et des renouvelables.",
+      "Le redémarrage de 15 réacteurs en 2025 a permis de supprimer totalement les importations de GNL et de pétrole.",
+      "L’indépendance a chuté de 20 % à 6,5 % en 2012, avec plus de 180 milliards de dollars d’importations en 2024."
+    ],
+    "correctIndex": 3,
+    "explanation": "Privé d’une source locale majeure d’électricité, le Japon a vu son taux d’indépendance énergétique chuter de 20 % à 6,5 % dès 2012. Malgré le redémarrage de 15 réacteurs fournissant environ 9 % de l’électricité en 2025, la facture des importations de gaz naturel liquéfié (GNL) et de pétrole dépassait encore 180 milliards de dollars en 2024, maintenant les prix de l’électricité en hausse de 10 à 20 % selon les secteurs.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q986_1",
+    "factSheetId": 986,
+    "question": "Quel effet majeur les décisions politiques prises dans plusieurs pays après l’accident de Fukushima ont-elles eu sur la transition climatique ?",
+    "choices": [
+      "La fermeture de réacteurs sûrs et l’arrêt de projets ont freiné durablement la décarbonation.",
+      "Le retrait du nucléaire a accéléré partout le remplacement complet du charbon par le solaire.",
+      "Aucun pays hors du Japon n’a modifié sa politique nucléaire civile ni fermé de réacteur en service.",
+      "Tous les pays européens ont définitivement renoncé à construire ou prolonger des réacteurs."
+    ],
+    "correctIndex": 0,
+    "explanation": "Après l’accident de Fukushima, plusieurs pays ont fermé des réacteurs sûrs et opérationnels — comme l’Allemagne (8 GW fermés immédiatement sur 22 GW), le Japon (arrêt de ses 54 réacteurs) ou la Belgique — ou gelé le renouvellement de leur parc comme la Suisse. Ces retraits ou coups d’arrêt aux programmes nucléaires civils ont durablement nui aux efforts mondiaux de lutte contre le réchauffement climatique.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q986_2",
+    "factSheetId": 986,
+    "question": "Comment le paysage nucléaire international a-t-il évolué depuis la crise énergétique entamée fin 2021 et l’invasion de l’Ukraine en 2022 ?",
+    "choices": [
+      "L’ensemble des pays européens suivent le modèle allemand et ferment leurs derniers réacteurs.",
+      "De nombreux pays relancent ou prolongent le nucléaire, seule l’Allemagne maintenant sa sortie.",
+      "Les États-Unis et la Chine ont mis fin à leurs programmes pour privilégier les seuls renouvelables.",
+      "Le Japon refuse tout redémarrage de ses réacteurs et interdit désormais tout projet de nouvelle unité."
+    ],
+    "correctIndex": 1,
+    "explanation": "La crise énergétique de 2021-2022 a remis au premier plan la souveraineté énergétique et la décarbonation. Début 2026, plusieurs pays prolongent ou relancent leurs programmes (Belgique, Pays-Bas, États-Unis avec les SMR, Canada, Japon avec 15 réacteurs redémarrés et 18 en attente), tandis que la Chine poursuit une expansion rapide ; parmi les grands pays industriels, l’Allemagne reste quasiment seule sur la ligne d’une sortie totale.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q987_1",
+    "factSheetId": 987,
+    "question": "Quel serait, selon les estimations scientifiques sur la période allant jusqu’à 2035, le bilan mondial du remplacement par des fossiles des centrales nucléaires arrêtées après Fukushima ?",
+    "choices": [
+      "Une baisse nette de 17 800 millions de tonnes de CO₂ grâce aux économies d’énergie.",
+      "Environ 260 000 vies sauvées dans le monde grâce au recul rapide des énergies fossiles.",
+      "Un bilan neutre en carbone, les renouvelables ayant compensé dès 2012 tous les arrêts.",
+      "Jusqu’à 260 000 décès prématurés et près de 17 800 millions de tonnes de CO₂ émises."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le remplacement de centrales nucléaires sûres et opérationnelles par des centrales fossiles à la suite de l’accident de Fukushima devrait entraîner, à l’horizon 2035, jusqu’à 260 000 décès prématurés et près de 17 800 millions de tonnes de CO₂ supplémentaires dans le monde, soit environ six mois d’émissions mondiales. Au Japon comme en Allemagne, maintenir le nucléaire tout en développant les renouvelables aurait permis d’éviter des dizaines de milliers de morts et des milliards de tonnes de CO₂.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q987_2",
+    "factSheetId": 987,
+    "question": "En Allemagne, qu’aurait permis le choix de fermer les centrales à charbon plutôt que les réacteurs nucléaires sur la période 2011-2035, à rythme égal de renouvelables ?",
+    "choices": [
+      "Augmenter de 38 % la facture électrique des ménages sans réduire les émissions de CO₂.",
+      "Supprimer totalement le besoin d’énergies éoliennes et solaires sur le réseau allemand.",
+      "Éviter l’émission de 1,4 milliard de tonnes de CO₂ et 21 000 décès prématurés.",
+      "Doubler les émissions de CO₂ du secteur électrique malgré la baisse de consommation."
+    ],
+    "correctIndex": 2,
+    "explanation": "En Allemagne, l’essor de l’éolien et du solaire ainsi que les économies d’énergie dans le résidentiel ont permis de ne pas augmenter les émissions électriques lors de la sortie du nucléaire. Toutefois, fermer des centrales à charbon plutôt que les centrales nucléaires au même rythme de déploiement des renouvelables aurait permis d’éviter 1,4 milliard de tonnes de CO₂ et 21 000 décès prématurés sur 2011-2035.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q988_1",
+    "factSheetId": 988,
+    "question": "Pourquoi qualifier Fukushima d’« accident nucléaire le plus grave du XXIᵉ siècle » donne-t-il une image trompeuse au grand public ?",
+    "choices": [
+      "Cet accident n’a eu aucune couverture médiatique malgré ses milliers de victimes radiologiques.",
+      "C’est le seul accident majeur du siècle, mais il n’a causé ni mort ni cancer dû aux radiations.",
+      "Les enquêtes officielles ont en réalité dénombré plus de 500 morts attribuables aux radiations.",
+      "La probabilité d’un accident grave est très élevée et menace régulièrement les populations."
+    ],
+    "correctIndex": 1,
+    "explanation": "Dire que Fukushima est « l’accident nucléaire le plus grave du XXIᵉ siècle » est factuellement vrai au sens strict, car c’est le seul accident nucléaire majeur survenu au XXIᵉ siècle. Toutefois, cette formule entretient une peur disproportionnée par rapport à la réalité sanitaire : aucun décès direct ou indirect ni cancer dû aux radiations n’a été enregistré, alors même que 55 % des Français croyaient en 2020 qu’il avait fait plus de 500 morts irradiés.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q988_2",
+    "factSheetId": 988,
+    "question": "Que révèle l’édition 2025 du baromètre de perception des risques (IRSN/ASNR) en France au sujet de la peur suscitée par l’accident de Fukushima ?",
+    "choices": [
+      "Plus de Français (18 %) le jugent le plus effrayant que le Covid-19 (15 %) ou le séisme d’Haïti (1 %).",
+      "Plus de 90 % des Français estiment désormais que le risque d’accident nucléaire est totalement négligeable.",
+      "Le séisme d’Haïti (230 000 morts) effraie dix fois plus les répondants que l’accident de Fukushima.",
+      "Moins de 2 % des personnes interrogées citent encore le risque d’accident comme un argument antinucléaire."
+    ],
+    "correctIndex": 0,
+    "explanation": "D’après le baromètre 2025 réalisé par l’IRSN (intégré à l’ASNR), 18 % des Français désignent l’accident de Fukushima comme « l’événement le plus effrayant » d’une liste proposée, devant la pandémie de Covid-19 (15 %, 7,1 millions de décès déclarés) et très loin devant le séisme d’Haïti (1 %, 230 000 morts). De plus, 23 % des répondants considèrent le risque d’accident comme l’argument le plus fort contre le nucléaire.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q989_1",
+    "factSheetId": 989,
+    "question": "Quel a été le principal impact sanitaire réel de l’accident nucléaire de Fukushima sur les populations touchées selon l’UNSCEAR et l’OMS ?",
+    "choices": [
+      "L’apparition de nombreuses malformations héréditaires chez les nouveau-nés de la préfecture.",
+      "Des maladies chroniques généralisées causées directement par l’irradiation des habitants.",
+      "La dégradation de la santé mentale liée à l’évacuation, à la peur et à la stigmatisation.",
+      "L’empoisonnement durable des sols empêchant toute vie humaine sans protection médicale."
+    ],
+    "correctIndex": 2,
+    "explanation": "Selon l’UNSCEAR et l’OMS, alors que les rejets radioactifs ont eu des effets extrêmement limités sur la santé physique, le principal impact sanitaire de l’accident provient de l’évacuation, de l’éloignement durable, de la peur des radiations et de la stigmatisation sociale. Ces facteurs ont profondément affecté le bien-être et la santé mentale des habitants et des travailleurs, aggravés par des rumeurs et un traitement médiatique anxiogène.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q989_2",
+    "factSheetId": 989,
+    "question": "Quelle conséquence sociale documentée par l’OMS a touché les travailleurs et anciens résidents de la préfecture de Fukushima après l’accident ?",
+    "choices": [
+      "Une interdiction légale de quitter la préfecture pour travailler dans le reste du Japon.",
+      "La transmission génétique avérée d’anomalies radiologiques sur plusieurs générations.",
+      "L’indifférence totale de la société japonaise envers les risques nucléaires après 2011.",
+      "Des discriminations et une crainte de dévoiler leur origine ou de concevoir des enfants."
+    ],
+    "correctIndex": 3,
+    "explanation": "L’OMS rapporte que les travailleurs de la centrale ont subi un fort stress psychologique ainsi que des discriminations et du harcèlement de la part du reste de la population. De nombreux anciens habitants hésitent également à mentionner leur lieu d’origine après un déménagement, et des femmes ont exprimé des réticences à concevoir un enfant par crainte du jugement social lié aux prétendus effets héréditaires des radiations.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q990_1",
+    "factSheetId": 990,
+    "question": "Quel constat ressort des recherches comparant l’impact sanitaire des évacuations de Fukushima à celui des rejets radioactifs ?",
+    "choices": [
+      "L’évacuation forcée et prolongée a causé 2 200 morts, dépassant le risque lié aux doses reçues.",
+      "Sans évacuation immédiate des 160 000 habitants, les radiations auraient causé des milliers de décès.",
+      "Le retour rapide de plus de 80 % des déplacés dès 2012 a évité toute conséquence sur leur santé.",
+      "L’évacuation n’a provoqué aucun décès indirect, contrairement aux faibles doses de rayonnement."
+    ],
+    "correctIndex": 0,
+    "explanation": "L’évacuation immédiate, forcée et prolongée d’environ 160 000 personnes autour de Fukushima a entraîné 2 200 décès — notamment parmi les personnes âgées — et dégradé la santé mentale des déplacés. Les études montrent que cet impact sanitaire dépasse largement celui qu’auraient provoqué les faibles doses radioactives si les populations étaient restées ou revenues plus vite, ce qui plaide pour des évacuations non systématiques et limitées dans le temps.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q990_2",
+    "factSheetId": 990,
+    "question": "Qu’indique l’indicateur mathématique dit « valeur J », fondé notamment sur l’espérance de vie, lorsqu’on l’applique aux évacuations de Fukushima et de Tchernobyl ?",
+    "choices": [
+      "Les évacuations de 1986 et 2011 étaient toutes deux insuffisantes face au risque radioactif mesuré.",
+      "Aucune évacuation n’était nécessaire à Fukushima et 5 à 10 fois trop de personnes l’ont été à Tchernobyl.",
+      "L’évacuation totale de Fukushima était indispensable, mais aurait dû durer dix fois moins longtemps.",
+      "La seconde vague d’évacuation à Tchernobyl en 1990 était la seule pleinement justifiée scientifiquement."
+    ],
+    "correctIndex": 1,
+    "explanation": "Mis au point par des chercheurs pour mesurer l’efficacité des mesures de protection selon l’espérance de vie, l’indicateur « valeur J » montre que les autorités ont évacué 5 à 10 fois trop de personnes à Tchernobyl (trois fois trop en 1986 — 110 000 au lieu de 31 000 — et une seconde vague injustifiée en 1990). Appliquée à Fukushima, cette méthode établit qu’aucune évacuation n’aurait été réellement nécessaire au regard des faibles doses reçues.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q993_1",
+    "factSheetId": 993,
+    "question": "Quelle est la situation sanitaire réelle des denrées alimentaires produites dans la région de Fukushima aujourd’hui ?",
+    "choices": [
+      "Elles restent massivement contaminées, surtout les poissons côtiers et les cultures maraîchères.",
+      "Les autorités japonaises ont dû relever leurs seuils limites au-delà des normes européennes.",
+      "Les exportations agricoles ont retrouvé leur niveau normal grâce à l’absence de tout contrôle.",
+      "Elles respectent des seuils japonais plus stricts qu’en Europe et sont sans danger sanitaire."
+    ],
+    "correctIndex": 3,
+    "explanation": "Si les rejets de Fukushima ont affecté certaines productions alimentaires durant la première année, leur impact est rapidement devenu imperceptible, hormis quelques exceptions marginales comme certains champignons forestiers. Les autorités japonaises ont imposé des seuils de radioactivité nettement plus contraignants qu’en Europe, rendant la production locale parfaitement sûre, même si la peur et l’image négative ont lourdement pénalisé les producteurs et les exportations.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q993_2",
+    "factSheetId": 993,
+    "question": "Selon le chiffrage réalisé par l’ASNR (ex-IRSN) pour un scénario d’accident nucléaire grave en France, quelle part du coût total correspond aux coûts d’image ?",
+    "choices": [
+      "Moins de 5 % du coût total, l’impact économique étant presque exclusivement matériel.",
+      "Environ 85 % du coût total, en incluant les importations d’énergies fossiles du pays.",
+      "Près de 40 % du coût total, bien que non justifiés par les faits sanitaires.",
+      "Aucune part mesurable, les pertes de réputation n’étant pas intégrées aux estimations."
+    ],
+    "correctIndex": 2,
+    "explanation": "Au-delà du coût direct de l’accident évalué à 170-177 milliards d’euros par le gouvernement japonais, l’effondrement des exportations alimentaires illustre le poids des perceptions négatives. Dans son évaluation économique de scénarios d’accident en France, l’ASNR estime ainsi que les coûts d’image — pourtant non justifiés par la réalité sanitaire — représenteraient près de 40 % du coût total.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1011_1",
+    "factSheetId": 1011,
+    "question": "Quel amalgame récurrent déforme la perception publique du bilan humain des événements de mars 2011 à Fukushima ?",
+    "choices": [
+      "Attribuer au tsunami des milliers de décès par irradiation aiguë survenus dans la centrale.",
+      "Attribuer à l’accident nucléaire les près de 18 500 morts causés par le séisme et le tsunami.",
+      "Confondre les victimes civiles du séisme du Tōhoku avec celles de l’accident de Tchernobyl.",
+      "Exagérer la part des victimes du tsunami afin de dissimuler le nombre réel de cancers mortels."
+    ],
+    "correctIndex": 1,
+    "explanation": "La vague géante provoquée par le séisme sous-marin du Tōhoku a ravagé la côte japonaise et fait près de 18 500 morts. Bien que l’OMS et l’UNSCEAR confirment qu’aucune victime des rejets radioactifs n’a été observée 15 ans après, de nombreux discours politiques, militants ou médiatiques omettent la catastrophe naturelle ou imputent ses milliers de morts à l’accident nucléaire.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q1011_2",
+    "factSheetId": 1011,
+    "question": "Quel exemple médiatique concret illustre la confusion entre la catastrophe naturelle et l’accident nucléaire à Fukushima ?",
+    "choices": [
+      "Une dépêche AFP d’octobre 2024 imputant les victimes du tsunami au nucléaire, soumise au CDJM.",
+      "Un rapport officiel de l’OMS de 2024 attribuant directement le séisme du Tōhoku à la centrale.",
+      "Une révision de l’UNSCEAR intégrant les victimes de la vague dans le bilan des radiations.",
+      "Une directive des autorités japonaises interdisant d’évoquer le tsunami dans la presse locale."
+    ],
+    "correctIndex": 0,
+    "explanation": "Plusieurs médias ont entretenu cette confusion, soit par omission, soit par méconnaissance : en juillet 2017, un journal du soir de France Inter allait jusqu’à attribuer le tsunami et ses victimes à l’accident nucléaire. En octobre 2024, une dépêche de l’AFP reprenant ce même amalgame entre les victimes du tsunami et l’accident nucléaire a suscité de vives critiques et entraîné une saisine du Conseil de déontologie journalistique et de médiation (CDJM).",
+    "reviewStatus": "draft_ai"
+  }
+]

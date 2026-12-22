@@ -1,0 +1,590 @@
+[
+  {
+    "id": "q188_1",
+    "factSheetId": 188,
+    "question": "Que reflète réellement le grand nombre d’incidents déclarés chaque année dans les centrales nucléaires françaises ?",
+    "choices": [
+      "Une hausse continue des pannes graves sur les réacteurs",
+      "Des rejets radioactifs fréquents dans l’environnement",
+      "Une majorité d’écarts mineurs sans impact sur la sûreté",
+      "Des arrêts d’urgence mensuels sur la plupart des sites"
+    ],
+    "correctIndex": 2,
+    "explanation": "S’il existe bien plusieurs centaines de signalements par an en France, l’immense majorité correspond à des écarts de niveau 0 ou des anomalies de niveau 1 sur l’échelle INES, sans conséquence sur la sûreté ni sur l’environnement. Les incidents graves restent très rares et les installations sont étroitement contrôlées par l’ASNR.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q188_2",
+    "factSheetId": 188,
+    "question": "En France, combien d’incidents nucléaires de niveau 2 ou plus sur l’échelle INES surviennent généralement chaque année ?",
+    "choices": [
+      "Au plus quelques événements par an",
+      "Environ une centaine d’anomalies par an",
+      "Plusieurs centaines d’écarts par an",
+      "Près d’un millier d’incidents par an"
+    ],
+    "correctIndex": 0,
+    "explanation": "L’échelle INES gradue les événements de 0 (déviation mineure sans impact sur la sûreté) à 7 (accident majeur). En France, on recense chaque année plusieurs centaines d’écarts de niveau 0 et environ une centaine d’anomalies de niveau 1, tandis que les incidents de niveau 2 ou plus représentent au plus quelques événements par an, dont les rapports sont publiés par l’ASNR dès le niveau 1.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q192_1",
+    "factSheetId": 192,
+    "question": "Quelle était la durée médiane de construction d’un réacteur nucléaire dans le monde entre 2015 et 2025 ?",
+    "choices": [
+      "4 ans et 2 mois",
+      "7 ans et 6 mois",
+      "11 ans et 9 mois",
+      "16 ans et 8 mois"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bien que les EPR de Flamanville (près de 17 ans) et d’Olkiluoto (à peine moins) aient marqué les esprits par leurs retards, ils constituent une exception plutôt qu’une norme. Selon les données analysées pour la décennie 2015-2025, la durée médiane mondiale de construction d’un réacteur était de 7 ans et 6 mois, après s’être établie à 6 ans sur la période 2005-2015.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q192_2",
+    "factSheetId": 192,
+    "question": "En combien de temps ont été construits les réacteurs de génération III+ AP1000 à Vogtle (États-Unis) et APR-1400 à Barakah (Émirats arabes unis) ?",
+    "choices": [
+      "En moins de 4 ans chacun",
+      "En 10 ans ou moins chacun",
+      "En près de 17 ans chacun",
+      "En plus de 20 ans chacun"
+    ],
+    "correctIndex": 1,
+    "explanation": "Si la Chine se distingue par le rythme et la rapidité de ses chantiers, d’autres pays ont aussi construit des réacteurs de génération III+ nettement plus vite que les près de 17 ans de Flamanville. Aux États-Unis, deux réacteurs AP1000 ont été achevés à Vogtle en 10 ans, tandis qu’aux Émirats arabes unis, chacun des quatre réacteurs coréens APR-1400 de Barakah a été construit en moins de 10 ans.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q193_1",
+    "factSheetId": 193,
+    "question": "Pourquoi est-il trompeur d’affirmer que la sortie du nucléaire en Allemagne n’a pas augmenté les émissions de CO₂ ?",
+    "choices": [
+      "Les émissions du secteur électrique allemand ont doublé depuis l’accident de Fukushima",
+      "Le pays n’a installé aucune capacité éolienne ou solaire pour compenser les fermetures",
+      "L’arrêt des centrales a forcé l’Allemagne à devenir exportatrice nette d’électricité",
+      "Le maintien des réacteurs aurait évité des dizaines de millions de tonnes de CO₂ par an"
+    ],
+    "correctIndex": 3,
+    "explanation": "Si les émissions électriques allemandes ont reculé grâce aux énergies renouvelables et au passage d’un statut d’exportateur net à celui d’importateur structurel d’électricité, le pays conserve l’un des facteurs d’émission par kWh les plus élevés d’Europe. Les études montrent que prolonger le parc nucléaire (passé de 21,5 GW en 2010 à zéro en 15 ans) aurait permis d’éviter plusieurs dizaines de millions de tonnes de CO₂ par an et de sortir plus tôt du charbon.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q193_2",
+    "factSheetId": 193,
+    "question": "Selon une étude économique portant sur la période 2012-2019, quel impact annuel en émissions de CO₂ et en mortalité est attribué à la sortie du nucléaire allemand par rapport au maintien des centrales ?",
+    "choices": [
+      "Environ 2 MtCO₂ et aucun décès supplémentaire recensé par an",
+      "Environ 5 MtCO₂ et près de 120 décès supplémentaires par an",
+      "Environ 26 MtCO₂ et près de 800 décès supplémentaires par an",
+      "Environ 90 MtCO₂ et près de 2 500 décès supplémentaires par an"
+    ],
+    "correctIndex": 2,
+    "explanation": "Une étude publiée dans le Journal of the European Economic Association sur la période 2012-2019 estime que la fermeture des centrales nucléaires allemandes a engendré 26 MtCO₂ d’émissions supplémentaires par an, soit l’équivalent de 15 millions de vols aller-retour Paris-New York. La dégradation de la qualité de l’air liée à la combustion d’énergies fossiles aurait parallèlement causé près de 800 décès supplémentaires chaque année.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q194_1",
+    "factSheetId": 194,
+    "question": "Comment se situent les émissions de CO₂ du nucléaire sur l’ensemble de son cycle de vie par rapport aux autres sources d’électricité ?",
+    "choices": [
+      "Comparables aux renouvelables et très inférieures aux fossiles",
+      "Intermédiaires entre le gaz naturel et les centrales à charbon",
+      "Quatre à cinq fois supérieures à celles du solaire photovoltaïque",
+      "Strictement nulles sur l’ensemble de la construction et du cycle"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le nucléaire est une énergie bas carbone : le 5ᵉ rapport du GIEC retient un facteur d’émission médian de 12 g CO₂/kWh, proche de l’éolien (14 g CO₂/kWh) et du solaire photovoltaïque (44 g CO₂/kWh) selon l’ADEME. Ces émissions, issues surtout de la construction des centrales, de l’extraction et de l’enrichissement de l’uranium, restent inférieures de plusieurs ordres de grandeur à celles du gaz naturel (418 g CO₂/kWh) et du charbon (1 060 g CO₂/kWh).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q194_2",
+    "factSheetId": 194,
+    "question": "Pourquoi le facteur d’émission retenu en France par l’ADEME pour le nucléaire (3,7 g CO₂/kWh) est-il particulièrement bas par rapport à la médiane mondiale du GIEC (12 g CO₂/kWh) ?",
+    "choices": [
+      "Les centrales françaises fonctionnent sans étape préalable d’extraction minière",
+      "Les calculs d’EDF excluent totalement la construction des réacteurs du bilan",
+      "Les réacteurs français recyclent l’uranium sans aucun nouvel enrichissement",
+      "Les étapes d’enrichissement et de traitement utilisent une électricité décarbonée"
+    ],
+    "correctIndex": 3,
+    "explanation": "En France, l’ADEME utilise le facteur d’émission de 3,7 g CO₂/kWh établi par EDF à partir d’une analyse du cycle de vie du parc nucléaire français. Ce niveau particulièrement faible par rapport à la médiane mondiale du GIEC (12 g CO₂/kWh) s’explique par le recours à une électricité déjà décarbonée lors des étapes de traitement et d’enrichissement de l’uranium.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q206_1",
+    "factSheetId": 206,
+    "question": "En France, quel est l’ordre de grandeur du facteur d’émission du chauffage électrique selon les méthodes recommandées par l’ADEME, comparé au chauffage au gaz ?",
+    "choices": [
+      "Environ 10 gCO₂e/kWh, contre 400 à 450 gCO₂e/kWh pour le gaz",
+      "Environ 80 gCO₂e/kWh, contre 180 à 210 gCO₂e/kWh pour le gaz",
+      "Environ 240 gCO₂e/kWh, contre 180 à 210 gCO₂e/kWh pour le gaz",
+      "Environ 500 gCO₂e/kWh, contre 180 à 210 gCO₂e/kWh pour le gaz"
+    ],
+    "correctIndex": 1,
+    "explanation": "L’ADEME recommande la méthode mensualisée par usage pour les bilans carbone et la méthode incrémentale pour le pilotage des politiques publiques. Elles aboutissent respectivement à 79 gCO₂e/kWh (note de l’ADEME de 2020) et à 80 gCO₂e/kWh (étude conjointe RTE-ADEME, avec une incertitude liée aux hypothèses), soit nettement moins que le gaz brûlé en chaudière (180 à 210 gCO₂e/kWh).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q206_2",
+    "factSheetId": 206,
+    "question": "Pourquoi l’estimation parfois avancée de 500 gCO₂e/kWh pour le chauffage électrique en France est-elle jugée erronée ?",
+    "choices": [
+      "Elle oublie de compter les pertes thermiques des chaudières à gaz",
+      "Elle intègre à tort les émissions de fabrication des radiateurs électriques",
+      "Elle suppose à tort que la centrale marginale est toujours fossile",
+      "Elle repose sur une moyenne annuelle incluant le charbon importé"
+    ],
+    "correctIndex": 2,
+    "explanation": "Les facteurs proches de 500 gCO₂e/kWh viennent d’une application fautive de la méthode marginale (non recommandée par l’ADEME pour cet usage), qui postule que la dernière centrale appelée sur le réseau est systématiquement fossile. Une étude de Carbone 4 sur 2018-2019 montre que le charbon, le gaz et le fioul réunis atteignent difficilement 15 % de marginalité, ramenant ce calcul à 150 gCO₂e/kWh.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q270_1",
+    "factSheetId": 270,
+    "question": "Quelle nuance essentielle manque lorsqu’on affirme que le GIEC privilégie uniquement l’éolien et le solaire au détriment du nucléaire ?",
+    "choices": [
+      "Le GIEC classe désormais le photovoltaïque comme une énergie moyennement carbonée",
+      "Les rapports du GIEC recommandent de fermer toutes les centrales nucléaires avant 2035",
+      "Le potentiel attribué par le GIEC au nucléaire est supérieur au solaire dès 2030",
+      "La plupart des scénarios du GIEC prévoient en moyenne un doublement du nucléaire d’ici 2050"
+    ],
+    "correctIndex": 3,
+    "explanation": "S’il est exact que le GIEC attribue aux énergies renouvelables un potentiel de réduction des émissions plus élevé qu’au nucléaire à court terme, la majorité des scénarios compilés par le GIEC reposent sur une forte expansion de la production nucléaire, qui double en moyenne d’ici 2050. Le GIEC rappelle aussi que le nucléaire produit une électricité bas carbone (12 g CO₂eq/kWh en médiane) avec une faible emprise au sol et un impact sanitaire comparable aux renouvelables.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q270_2",
+    "factSheetId": 270,
+    "question": "Pourquoi la projection du GIEC sur le potentiel de baisse des émissions entre 2019 et 2030 donne-t-elle un avantage marqué au solaire et à l’éolien sur le nucléaire et l’hydroélectricité ?",
+    "choices": [
+      "Elle porte sur un horizon mondial court de 10 ans, inférieur aux délais de décision et construction",
+      "Elle exclut par principe les technologies ayant un facteur d’émission supérieur à 10 g CO₂eq/kWh",
+      "Elle ne comptabilise que la production électrique des pays européens déjà sortis du nucléaire",
+      "Elle suppose que l’emprise au sol du nucléaire est plus importante que celle du photovoltaïque"
+    ],
+    "correctIndex": 0,
+    "explanation": "La projection issue du rapport spécial du GIEC sur le réchauffement à 1,5 °C représente une moyenne mondiale qui ne reflète pas toutes les réalités locales. Surtout, elle couvre une période courte de dix ans (2019-2030), souvent insuffisante pour des infrastructures lourdes comme les centrales nucléaires ou les barrages hydroélectriques, qui demandent fréquemment plus de dix ans entre la décision de construction et la mise en service commerciale.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q271_1",
+    "factSheetId": 271,
+    "question": "Comment le financement d’un nouveau parc nucléaire en France peut-il être envisagé malgré la dette importante d’EDF ?",
+    "choices": [
+      "Par une hausse immédiate des tarifs régulés couvrant tout le chantier d’avance",
+      "Par des mécanismes de partage des risques et l’étalement sur au moins 15 ans",
+      "Par la fermeture préalable de tous les réacteurs existants pour dégager des fonds",
+      "Par le seul autofinancement d’EDF grâce aux bénéfices d’une seule année d’exploitation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Avec une dette estimée à environ 54 milliards d’euros en juillet 2024, EDF ne pourra probablement pas financer seule un nouveau parc. Toutefois, l’étalement de la construction sur au moins 15 ans limite le besoin annuel d’investissement, et l’usage de mécanismes éprouvés avec le soutien de l’État (CfD, prêts à taux zéro, prises de participations d’énergéticiens frontaliers) permet de partager les risques et d’abaisser le coût final pour le consommateur.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q271_2",
+    "factSheetId": 271,
+    "question": "Quel modèle de financement, déjà utilisé pour certaines grandes infrastructures publiques, le Royaume-Uni a-t-il transposé au projet d’EPR de Sizewell C ?",
+    "choices": [
+      "Le financement exclusif par fonds propres",
+      "L’autofinancement intégral par EDF seul",
+      "Le modèle de « Base actifs régulés »",
+      "La mise aux enchères sur le marché spot"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pour faciliter la construction de Sizewell C, le Royaume-Uni a transposé le modèle « Base actifs régulés », déjà utilisé pour de grandes infrastructures publiques, après avoir utilisé un accord de CfD (Contract for Difference) pour Hinkley Point C. Ce type de schéma réduit le risque de construction porté par l’entreprise porteuse du projet et tend à diminuer la facture finale assumée par les consommateurs d’électricité.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q276_1",
+    "factSheetId": 276,
+    "question": "Pourquoi comparer uniquement le coût de production en sortie de parc entre nucléaire, solaire et éolien donne-t-il une image trompeuse du coût pour le consommateur ?",
+    "choices": [
+      "Cela oublie que les coûts du solaire et de l’éolien ont doublé entre 2010 et 2020",
+      "Cela suppose que les réacteurs existants coûtent plus cher à exploiter que les neufs",
+      "Cela exclut le coût du démantèlement des centrales éoliennes mais pas du nucléaire",
+      "Cela ignore les coûts d’intégration au réseau et de flexibilité (« coût système »)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Selon l’IRENA, entre 2010 et 2020, le coût en sortie de parc a chuté de près de 90 % pour le solaire photovoltaïque et de 56 % pour l’éolien terrestre. Mais les sources dépendantes de la météo exigent davantage de flexibilité et d’investissements réseau : en intégrant ce « coût système », répercuté sur le consommateur, les études de RTE montrent qu’un mix incluant du nucléaire reste moins coûteux dans le contexte français.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q276_2",
+    "factSheetId": 276,
+    "question": "D’après une étude de l’Agence de l’énergie nucléaire de l’OCDE, à partir de quel taux de pénétration les énergies intermittentes accroissent-elles les coûts système tout en déstabilisant le marché électrique ?",
+    "choices": [
+      "Au-delà d’environ 5 %",
+      "Au-delà d’environ 30 %",
+      "Au-delà d’environ 65 %",
+      "Au-delà d’environ 90 %"
+    ],
+    "correctIndex": 1,
+    "explanation": "L’étude de l’Agence de l’énergie nucléaire de l’OCDE montre qu’au-delà d’un taux de pénétration d’environ 30 %, le solaire et l’éolien augmentent sensiblement les coûts système et affectent négativement la stabilité du marché de l’électricité. À l’inverse, le nucléaire apporte une production stable au réseau et les coûts de fonctionnement et de maintenance des centrales existantes demeurent compétitifs.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q277_1",
+    "factSheetId": 277,
+    "question": "Selon la Cour des comptes, comment se décompose l’envolée du coût de l’EPR de Flamanville par rapport à l’estimation initiale de 3,3 milliards d’euros (base 2015) ?",
+    "choices": [
+      "13,2 milliards d’euros de construction et 20,4 milliards au total (base 2015)",
+      "6,5 milliards d’euros de construction et 20,4 milliards de frais financiers",
+      "13,2 milliards d’euros au total, frais financiers et études inclus (base 2023)",
+      "20,4 milliards d’euros de construction pure hors intérêts intercalaires"
+    ],
+    "correctIndex": 0,
+    "explanation": "Initialement estimé à 3,3 milliards d’euros (base 2015), le coût de construction seul de l’EPR de Flamanville se situe autour de 13,2 milliards d’euros (base 2015) selon les publications d’EDF. En incluant les coûts de maîtrise d’ouvrage et les frais financiers, la Cour des comptes évalue le coût total à 20,4 milliards d’euros de 2015, soit 23,7 milliards d’euros en base 2023 (dont 4 à 5 milliards de frais financiers).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q277_2",
+    "factSheetId": 277,
+    "question": "Outre les difficultés techniques d’un prototype, quel facteur structurel a contribué aux retards et surcoûts de l’EPR de Flamanville ?",
+    "choices": [
+      "L’interdiction faite à EDF d’emprunter pendant toute la durée du chantier",
+      "Le remplacement de la cuve du réacteur par un modèle à neutrons rapides",
+      "La suppression des contrôles réglementaires en cours de réalisation du chantier",
+      "La perte d’expérience après 20 ans sans chantier et une organisation inadaptée"
+    ],
+    "correctIndex": 3,
+    "explanation": "Après plus de vingt ans de « stop and go » politiques sans construction neuve, l’ensemble de la filière avait perdu de l’expérience, et le rapport Folz pointe des hypothèses initiales irréalistes ainsi qu’une organisation industrielle insuffisamment préparée. S’y sont ajoutées les évolutions réglementaires en cours de chantier et des reprises de travaux (génie civil, soudures du circuit secondaire principal), alourdissant les intérêts des emprunts.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q278_1",
+    "factSheetId": 278,
+    "question": "Au-delà du poids économique de la filière, quelles autres raisons motivent la poursuite du programme nucléaire en France ?",
+    "choices": [
+      "La privatisation d’EDF, d’Orano et du CEA au profit d’intérêts privés",
+      "L’augmentation ciblée des importations de gaz et de charbon bon marché",
+      "La décarbonation, la souveraineté énergétique et une production stable",
+      "Le développement d’une production dépendante des conditions météorologiques"
+    ],
+    "correctIndex": 2,
+    "explanation": "La poursuite du nucléaire répond aussi à des objectifs climatiques et stratégiques : son facteur d’émission n’est que de 3,7 g CO₂/kWh en France (12 g CO₂/kWh selon le GIEC), sa production est stable et prévisible contrairement aux renouvelables intermittents, et son emprise au sol reste limitée. Il réduit enfin la dépendance aux importations fossiles, d’autant que ses principaux acteurs (EDF, Orano, CEA) sont publics.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q278_2",
+    "factSheetId": 278,
+    "question": "Quel poids économique et industriel la filière nucléaire représente-t-elle en France selon la Direction générale des entreprises ?",
+    "choices": [
+      "12 000 emplois publics répartis entre EDF, Orano et le CEA sans sous-traitance privée",
+      "45 000 emplois, environ 400 entreprises et près de 8 milliards d’euros de chiffre d’affaires",
+      "220 000 emplois, plus de 3 000 entreprises et plus de 47,5 milliards d’euros de chiffre d’affaires",
+      "650 000 emplois, plus de 15 000 entreprises et près de 120 milliards d’euros de chiffre d’affaires"
+    ],
+    "correctIndex": 2,
+    "explanation": "D’après la Direction générale des entreprises, la filière nucléaire française constitue un secteur économique majeur totalisant 220 000 emplois directs et indirects, plus de 3 000 entreprises mobilisées et plus de 47,5 milliards d’euros de chiffre d’affaires. Fait notable dans l’industrie française, les plus grandes entités du secteur (EDF, Orano et le CEA) demeurent publiques.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q279_1",
+    "factSheetId": 279,
+    "question": "Quelle réalité nuance l’idée selon laquelle les acteurs privés se seraient totalement détournés du nucléaire ?",
+    "choices": [
+      "Ils exploitent de nombreux réacteurs existants et réinvestissent via les SMR",
+      "Ils ont financé l’intégralité des nouveaux réacteurs européens depuis 2005",
+      "Ils refusent désormais d’exploiter toute centrale déjà construite dans le monde",
+      "Ils réservent exclusivement leurs capitaux à la fermeture définitive des sites"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bien que peu d’entreprises privées aient lancé de grands chantiers neufs ces vingt dernières années (à l’image de Vogtle 3 et 4 aux États-Unis), le privé exploite une grande partie du parc américain ainsi que plusieurs réacteurs belges via Engie jusqu’en 2035 au moins. De plus, on observe un nouvel engagement privé, notamment dans les petits réacteurs modulaires (SMR) qui abaissent l’investissement initial.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q279_2",
+    "factSheetId": 279,
+    "question": "Quel signal récent illustre le regain d’intérêt des acteurs technologiques et financiers privés pour le nucléaire ?",
+    "choices": [
+      "La création d’un fonds privé visant à remplacer toutes les centrales publiques avant 2030",
+      "Le rachat de la totalité du parc nucléaire belge et américain par des fonds souverains",
+      "L’interdiction bancaire internationale de financer des réacteurs de grande puissance",
+      "L’engagement des GAFAM dans les SMR ou des réouvertures, et le soutien de 14 grandes banques"
+    ],
+    "correctIndex": 3,
+    "explanation": "Plusieurs géants du numérique (GAFAM) investissent désormais dans le nucléaire, que ce soit dans des SMR (comme Google avec Kairos) ou dans des accords de réouverture de réacteurs arrêtés (comme Microsoft et Constellation pour Three Mile Island n°1). En parallèle, quatorze grandes banques mondiales se sont engagées conjointement en septembre 2024 à renforcer leur soutien au secteur, tandis que des États étudient le partage des risques de construction.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q313_1",
+    "factSheetId": 313,
+    "question": "Où en est réellement la gestion des six catégories de déchets radioactifs en France ?",
+    "choices": [
+      "Aucune catégorie ne dispose encore de centre de stockage définitif autorisé",
+      "Cinq catégories sont déjà stockées en profondeur et seule la sixième reste à l’étude",
+      "Trois filières sont déjà opérationnelles et CIGEO est à l’étude pour les plus actifs",
+      "Toutes les catégories sont entreposées indéfiniment sur le site des centrales"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parmi les six catégories classées par l’ANDRA, trois disposent déjà d’une filière opérationnelle : les déchets à vie très courte (VTC, gérés par décroissance sur site), de très faible activité (TFA, stockés au Cires dans l’Aube) et de faible et moyenne activité à vie courte (FMA-VC, stockés dans l’Aube après saturation de la Manche en 1994). Le projet CIGEO est en cours d’autorisation pour les déchets HA et MA-VL, tandis que le stockage à faible profondeur est étudié pour les FA-VL.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q313_2",
+    "factSheetId": 313,
+    "question": "Quelle part du volume total et de la radioactivité totale de l’inventaire national de l’ANDRA concentrent les déchets HA et MA-VL destinés à CIGEO ?",
+    "choices": [
+      "2,5 % du volume total pour plus de 99,5 % de la radioactivité",
+      "5,9 % du volume total pour environ 50 % de la radioactivité",
+      "45 % du volume total pour près de 80 % de la radioactivité",
+      "85 % du volume total pour moins de 15 % de la radioactivité"
+    ],
+    "correctIndex": 0,
+    "explanation": "D’après l’inventaire national de l’ANDRA, les déchets de haute activité (HA) et de moyenne activité à vie longue (MA-VL) représentent seulement 2,5 % du volume total mais concentrent plus de 99,5 % de la radioactivité. Après conditionnement, ils ont vocation à rejoindre le centre de stockage géologique profond CIGEO dans l’argilite (à la limite entre la Meuse et la Haute-Marne), même si des incertitudes subsistent pour certains déchets MA-VL bituminés ou l’uranium appauvri.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q314_1",
+    "factSheetId": 314,
+    "question": "Pourquoi une hausse éventuelle de la quantité de déchets radioactifs ne remet-elle pas en cause le dimensionnement géologique du projet CIGEO ?",
+    "choices": [
+      "Les déchets peuvent être empilés sans espacement quel que soit leur dégagement thermique",
+      "L’ouvrage prévu occupe 29 km² au sein d’une zone géologique favorable de 250 km²",
+      "L’inventaire de référence inclut déjà tous les déchets des futurs EPR2 et SMR",
+      "Le site doit accueillir indifféremment les déchets TFA et les déchets HA sans tri"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dans la proposition actuelle de l’ANDRA, la zone d’implantation des ouvrages souterrains (ZIOS) occupe environ 29 km² pour l’inventaire de référence, à l’intérieur d’une zone de transposition (ZT) de 250 km² où la faisabilité géologique du stockage dans l’argilite est démontrée. De plus, l’ANDRA utilise un inventaire de réserve et l’IRSN a indiqué mi-2024 qu’aucune donnée géologique ne remettait en cause l’adaptabilité de CIGEO (bien que d’éventuels EPR2 ou SMR nécessiteraient une autorisation spécifique).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q314_2",
+    "factSheetId": 314,
+    "question": "Outre la logistique, quelle contrainte physique impose que le volume souterrain de CIGEO soit supérieur au volume propre des déchets stockés ?",
+    "choices": [
+      "La liquéfaction naturelle de l’argilite au contact des nappes d’eau",
+      "La nécessité de ventiler chaque colis à l’air libre durant trois siècles",
+      "La dilatation thermique rapide des fûts métalliques dans du granite",
+      "Le dégagement de chaleur de certains déchets, imposant de les espacer"
+    ],
+    "correctIndex": 3,
+    "explanation": "Le volume nécessaire au stockage dans CIGEO dépasse le volume intrinsèque des déchets de haute activité et de moyenne activité à vie longue pour des impératifs logistiques, mais aussi en raison de la chaleur dégagée par certains colis. Cet échauffement contraint l’ANDRA à espacer les déchets au sein de la couche d’argilite entre la Meuse et la Haute-Marne.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q317_1",
+    "factSheetId": 317,
+    "question": "À quand remontent les premières solutions techniques françaises de confinement des déchets nucléaires et la création de l’ANDRA ?",
+    "choices": [
+      "Respectivement à 1957 (verres du CEA) et 1979 (création de l’ANDRA)",
+      "Respectivement à 1986 (après Tchernobyl) et 2023 (dépôt de CIGEO)",
+      "Respectivement à 1991 (premiers verres) et 2006 (création de l’ANDRA)",
+      "Respectivement à 2006 (vitrification) et 2015 (création de l’ANDRA)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dès 1957, le CEA a mis au point les premiers verres borosilicatés pour confiner les radionucléides à haute activité, un procédé passé à l’échelle semi-industrielle en 1969 et devenu la référence mondiale. L’État a ensuite créé l’ANDRA en 1979 au sein du CEA, avant que le Parlement ne la transforme en agence publique indépendante en 1991, puis que la loi de 2006 encadre la gestion durable des déchets radioactifs.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q317_2",
+    "factSheetId": 317,
+    "question": "Dans quelle formation géologique et à quelle profondeur environ le projet CIGEO prévoit-il de stocker les déchets de haute activité dans la région de Bure ?",
+    "choices": [
+      "À environ 30 mètres sous terre, dans des alvéoles de béton",
+      "À environ 100 mètres sous terre, dans un massif de granite",
+      "À environ 500 mètres sous terre, dans une couche d’argilite",
+      "À environ 1 500 mètres sous terre, dans des cavités salines"
+    ],
+    "correctIndex": 2,
+    "explanation": "Depuis l’origine, l’ANDRA retient le stockage profond en couche géologique comme solution de référence pour les déchets de haute activité. Le projet CIGEO, situé dans la région de Bure (Meuse/Meurthe-et-Moselle) et dont la demande d’autorisation de création a été déposée en 2023, prévoit d’implanter les ouvrages à environ 500 mètres sous terre dans une couche d’argilite, en vue d’une exploitation industrielle en 2035 si le projet est approuvé.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q320_1",
+    "factSheetId": 320,
+    "question": "Selon les estimations de l’AIEA et de l’OCDE, combien d’années de consommation actuelle représentent les ressources en uranium accessibles à moins de 100 dollars la livre d’U₃O₈ ?",
+    "choices": [
+      "Environ 25 ans",
+      "Environ 50 ans",
+      "Environ 130 ans",
+      "Environ 400 ans"
+    ],
+    "correctIndex": 2,
+    "explanation": "D’après l’AIEA et l’OCDE, les ressources en uranium exploitables à un coût inférieur à 100 USD par livre d’U₃O₈ couvrent environ 130 ans de fonctionnement des réacteurs actuels au rythme de consommation présent (pour un prix des contrats à long terme de 80 dollars en janvier 2025). La découverte de nouveaux gisements et le progrès des techniques d’extraction peuvent en outre accroître ces réserves.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q320_2",
+    "factSheetId": 320,
+    "question": "Dans quelle proportion le déploiement industriel de réacteurs à neutrons rapides (IVᵉ génération) permettrait-il de réduire la consommation d’uranium ?",
+    "choices": [
+      "D’un facteur 2, doublant tout au plus la durée des réserves",
+      "D’un facteur 5, grâce au remplacement total par du thorium",
+      "D’un facteur 10, sans modifier la conception des combustibles",
+      "D’un facteur 60, offrant des milliers d’années de ressources"
+    ],
+    "correctIndex": 3,
+    "explanation": "L’avènement industriel de réacteurs à neutrons rapides (IVᵉ génération) permettrait de réduire la consommation d’uranium d’un facteur 60, de sorte que les ressources actuelles suffiraient à alimenter un grand parc durant des milliers d’années. Le recours au thorium, plus abondant dans la croûte terrestre, constitue une autre voie explorée mais se heurte à une extraction plus coûteuse et complexe et à des propriétés atomiques différentes.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q323_1",
+    "factSheetId": 323,
+    "question": "Pourquoi les organismes de radioprotection utilisent-ils majoritairement le modèle « linéaire sans seuil » (LNT) pour les faibles doses de radioactivité ?",
+    "choices": [
+      "Parce que des études ont prouvé un risque élevé dès 0,1 mSv d’exposition",
+      "Parce qu’il s’agit d’un choix conservateur faute de consensus aux faibles doses",
+      "Parce que les effets biologiques décroissent quand la dose augmente",
+      "Parce que l’Académie de médecine l’impose même pour quelques millisieverts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les effets éventuels des faibles doses étant trop ténus pour être démontrés sans études épidémiologiques regroupant plusieurs centaines de milliers de personnes, les organismes de radioprotection adoptent le modèle linéaire sans seuil (LNT) par prudence volontairement conservatrice afin de protéger les populations. Il coexiste avec le modèle linéaire avec seuil, tandis que certains membres de l’Académie de médecine contestent l’usage du LNT sous quelques mSv.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q323_2",
+    "factSheetId": 323,
+    "question": "En dessous de quel niveau de dose les effets sanitaires des rayonnements ionisants ne font-ils plus l’objet d’un consensus scientifique, obligeant à recourir à des extrapolations ?",
+    "choices": [
+      "En dessous de 1 mSv",
+      "En dessous de 10 mSv",
+      "En dessous de 100 mSv",
+      "En dessous de 1 000 mSv"
+    ],
+    "correctIndex": 2,
+    "explanation": "Il n’existe pas de consensus scientifique concernant les effets sanitaires d’une exposition inférieure à 100 mSv. Le modèle LNT extrapole donc proportionnellement les effets biologiques à partir des doses plus élevées où un impact sanitaire a été détecté, un usage pour lequel l’IRSN a rendu un avis favorable en 2023 en radioprotection.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q324_1",
+    "factSheetId": 324,
+    "question": "Pourquoi les sous-traitants du nucléaire cumulent-ils plus des deux tiers de la dose collective des professionnels du secteur en France ?",
+    "choices": [
+      "Parce que leurs tâches les amènent en zones plus irradiantes, à règles égales",
+      "Parce qu’ils sont soumis à un plafond légal annuel deux fois supérieur à celui d’EDF",
+      "Parce qu’ils ne bénéficient ni de dosimètres ni des contrôles réguliers de l’ASNR",
+      "Parce que les directives européennes excluent la sous-traitance du calcul des doses"
+    ],
+    "correctIndex": 0,
+    "explanation": "Si plus des deux tiers de la dose collective professionnelle sont supportés par les sous-traitants, cela résulte de la différence de métiers et de tâches à effectuer dans des zones plus irradiantes, et non d’une différence de statut. Les salariés d’EDF et des entreprises sous-traitantes portent des dosimètres et des équipements de protection identiques, et sont inspectés par l’ASNR selon exactement la même réglementation.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q324_2",
+    "factSheetId": 324,
+    "question": "En France, quelles sont les limites réglementaires annuelles d’exposition aux rayonnements ionisants (hors médecine) fixées pour les travailleurs du nucléaire et pour le public ?",
+    "choices": [
+      "5 mSv par année glissante pour les travailleurs et 0,1 mSv par an pour le public",
+      "20 mSv par année glissante pour les travailleurs et 1 mSv par an pour le public",
+      "50 mSv par année glissante pour les travailleurs et 5 mSv par an pour le public",
+      "100 mSv par année glissante pour les travailleurs et 10 mSv par an pour le public"
+    ],
+    "correctIndex": 1,
+    "explanation": "Conformément aux recommandations de la Commission internationale de protection radiologique (CIPR) et aux directives de l’Union européenne, l’ASNR fixe les limites d’exposition aux sources contrôlables hors médecine à 20 mSv par année glissante pour les travailleurs du nucléaire et à 1 mSv par an pour le public. Les sous-traitants et les salariés d’EDF sont soumis à ces mêmes plafonds, portent des dosimètres et font l’objet d’inspections régulières de l’ASNR.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q325_1",
+    "factSheetId": 325,
+    "question": "À quoi les études scientifiques attribuent-elles principalement la hausse des diagnostics de cancers de la thyroïde observée en France ?",
+    "choices": [
+      "Aux retombées d’iode 131 de Tchernobyl dans l’Est de la France",
+      "À la présence de centrales nucléaires le long du littoral français",
+      "À une baisse généralisée des contrôles médicaux après 1986",
+      "À l’amélioration des techniques de dépistage et de diagnostic"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aucune étude sérieuse n’a établi de lien direct entre la hausse des cancers de la thyroïde en France et les retombées de Tchernobyl, où les doses reçues ont été bien moindres que près de la centrale. Cette augmentation s’explique avant tout par le perfectionnement du dépistage et du diagnostic (détectant des cancers de petite taille et de faible gravité), ainsi que par des facteurs comme l’âge, le sexe et les antécédents familiaux.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q325_2",
+    "factSheetId": 325,
+    "question": "Quel constat épidémiologique contredit l’hypothèse d’un « effet Tchernobyl » sur les cancers de la thyroïde en France ?",
+    "choices": [
+      "La hausse a débuté dès 1975 sans accélération après l’accident de 1986",
+      "Aucun cancer de la thyroïde n’a été recensé en France entre 1986 et 2000",
+      "Les retombées d’iode 131 de 1986 n’ont jamais atteint le territoire français",
+      "Les cas français présentent les mêmes spécificités que près de la centrale"
+    ],
+    "correctIndex": 0,
+    "explanation": "L’augmentation de l’incidence des cancers de la thyroïde en France et dans le monde a été constatée dès 1975, sans variation de rythme après l’accident de 1986, et les caractéristiques propres aux cancers observés dans les pays les plus touchés n’ont jamais été retrouvées en France. De plus, l’étude conjointe de l’IRSN (aujourd’hui ASNR) et de l’InVS (aujourd’hui Santé publique France) publiée en 2000 estimait que l’impact théorique de l’iode 131 chez les enfants de l’Est de la France restait dans la marge d’incertitude.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q326_1",
+    "factSheetId": 326,
+    "question": "Pourquoi l’étude GEOCAP de 2012 ne permet-elle pas de conclure que les rejets des centrales nucléaires françaises provoquent des leucémies infantiles ?",
+    "choices": [
+      "L’étude n’a observé aucun cas de leucémie à moins de 5 km des centrales françaises",
+      "Les auteurs ont attribué les 14 cas observés aux doses issues de l’imagerie médicale",
+      "L’excès disparaît sur de plus longues périodes et n’est pas lié aux rejets gazeux",
+      "L’étude portait exclusivement sur les sites étrangers de Sellafield et de Krümmel"
+    ],
+    "correctIndex": 2,
+    "explanation": "L’étude GEOCAP a certes observé 14 cas de leucémies au lieu de 7 théoriquement attendus entre 2002 et 2007 chez les enfants habitant à moins de 5 km des centrales françaises. Toutefois, ses auteurs soulignent que ce surplus n’est plus significatif sur des périodes plus longues ni lorsqu’on cherche à le corréler aux expositions aux rejets gazeux des centrales, alors que les doses reçues par les riverains (0,001 à 0,01 mSv/an) sont très inférieures à la moyenne due à l’imagerie médicale (1,5 mSv/an).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q326_2",
+    "factSheetId": 326,
+    "question": "Dans sa revue critique de 2008 sur les agrégats de leucémies observés près de certaines installations nucléaires, quelle hypothèse l’IRSN juge-t-il la plus étayée ?",
+    "choices": [
+      "Une contamination chronique de l’eau potable par les rejets des réacteurs",
+      "Un défaut de confinement généralisé des combustibles usés sur ces sites",
+      "Une exposition des riverains supérieure à celle de l’imagerie médicale",
+      "Une hypothèse infectieuse liée au brassage de population autour des sites"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bien que des agrégats statistiques de leucémies aient été relevés autour de certains sites nucléaires (notamment Sellafield et Dounreay en Grande-Bretagne et Krümmel en Allemagne), aucune relation causale n’a pu être démontrée avec la radioactivité. Dans sa revue critique de 2008, l’IRSN conclut que « l’hypothèse infectieuse liée au brassage de population autour des sites nucléaires semble la plus étayée ».",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q328_1",
+    "factSheetId": 328,
+    "question": "Dans quel objectif principal les pouvoirs publics et EDF ont-ils encouragé le chauffage électrique en France après 1973 ?",
+    "choices": [
+      "Pour compenser une surproduction imprévue des premiers réacteurs REP",
+      "Pour réduire la dépendance et les importations de produits pétroliers",
+      "Pour éviter d’avoir à isoler les logements neufs ou anciens en France",
+      "Pour remplacer le gaz naturel déjà majoritaire dans les foyers en 1973"
+    ],
+    "correctIndex": 1,
+    "explanation": "L’année suivant le choc pétrolier de 1973, le plan lancé par Pierre Messmer en 1974 visait avant tout à limiter les importations de pétrole, en combinant programme nucléaire, sobriété, isolation des bâtiments et transports en commun. Encourager le chauffage électrique a ainsi permis de réduire fortement la consommation de fioul domestique, encore très répandue à l’époque.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q328_2",
+    "factSheetId": 328,
+    "question": "Quelle particularité présentait la première réglementation thermique (RT) instaurée en France en 1974 vis-à-vis du chauffage électrique ?",
+    "choices": [
+      "Elle imposait des seuils de déperditions thermiques plus stricts qu’aux autres chauffages",
+      "Elle dispensait les logements tout-électriques de toute norme d’isolation des façades",
+      "Elle interdisait l’usage de convecteurs électriques dans les constructions neuves",
+      "Elle accordait une marge de déperdition double aux bâtiments chauffés à l’électricité"
+    ],
+    "correctIndex": 0,
+    "explanation": "Instaurée en 1974 pour encadrer la consommation énergétique des bâtiments neufs, la première réglementation thermique (RT) fixait des seuils de déperditions thermiques plus exigeants pour les logements dotés d’un chauffage électrique que pour ceux recourant à d’autres modes de chauffage. Cette exigence illustre la priorité accordée à la maîtrise des consommations et au recul du fioul.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q329_1",
+    "factSheetId": 329,
+    "question": "Quel est l’impact sanitaire des rejets liquides et gazeux radioactifs autorisés des centrales nucléaires françaises en fonctionnement normal ?",
+    "choices": [
+      "Équivalent à l’exposition annuelle à la radioactivité naturelle pour les riverains",
+      "Nul uniquement pour les gaz, les rejets liquides dépassant les limites sanitaires",
+      "Préoccupant jusqu’à plusieurs centaines de kilomètres en aval des installations",
+      "Négligeable pour le public, avec une dose de l’ordre de 1 µSv/an pour les plus exposés"
+    ],
+    "correctIndex": 3,
+    "explanation": "En fonctionnement normal, les réacteurs rejettent de très faibles quantités d’éléments radioactifs (principalement tritium, carbone 14 et gaz rares), dont l’influence éventuelle se limite à un rayon de quelques kilomètres. L’ASN souligne que « la santé publique n’est nulle part en France mise en jeu par les rejets autorisés » : une personne vivant près d’un site et consommant régulièrement eau et poisson en aval reçoit environ 1 µSv/an, soit plusieurs milliers de fois moins que la radioactivité naturelle.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q329_2",
+    "factSheetId": 329,
+    "question": "Concernant le tritium dans l’eau potable, quel seuil déclenche des investigations réglementaires en France, comparé à la limite de potabilité de l’OMS ?",
+    "choices": [
+      "10 Bq/L en France, contre 500 Bq/L pour l’OMS",
+      "100 Bq/L en France, contre 10 000 Bq/L pour l’OMS",
+      "1 000 Bq/L en France, contre 5 000 Bq/L pour l’OMS",
+      "10 000 Bq/L en France, contre 100 Bq/L pour l’OMS"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le tritium, isotope radioactif de l’hydrogène, fait partie des principaux effluents rejetés en fonctionnement normal. En France, la réglementation impose l’ouverture d’investigations dès le seuil de 100 Bq/L, soit cent fois en dessous de la limite de potabilité de l’OMS fixée à 10 000 Bq/L, et aucune mesure sur l’eau distribuée entre 2016 et 2023 n’a dépassé ce seuil de 100 Bq/L.",
+    "reviewStatus": "draft_ai"
+  }
+]

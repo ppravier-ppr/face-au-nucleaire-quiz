@@ -1,0 +1,590 @@
+[
+  {
+    "id": "q68_1",
+    "factSheetId": 68,
+    "question": "Pourquoi la vapeur d’eau rejetée par les tours aéroréfrigérantes des centrales nucléaires n’augmente-t-elle pas l’effet de serre ?",
+    "choices": [
+      "La vapeur d’eau issue du refroidissement nucléaire perd ses propriétés de gaz à effet de serre.",
+      "Les tours aéroréfrigérantes retiennent la quasi-totalité de la vapeur avant son rejet dans l’air.",
+      "L’air en basse atmosphère étant proche de la saturation, ce surplus se recondense vite en précipitations.",
+      "La vapeur d’eau n’est pas un gaz à effet de serre et reste sans impact sur le bilan climatique."
+    ],
+    "correctIndex": 2,
+    "explanation": "Bien que la vapeur d’eau soit un puissant gaz à effet de serre, la basse atmosphère est déjà proche de la saturation. Tout surplus rejeté par les centrales se recondense rapidement en précipitations, avec un temps de séjour moyen de deux semaines dans l’atmosphère. Ces émissions n’augmentent donc pas durablement la concentration atmosphérique de vapeur d’eau.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q68_2",
+    "factSheetId": 68,
+    "question": "Quelle différence explique que les rejets de vapeur d’eau de l’aviation contribuent au réchauffement climatique, contrairement à ceux des centrales nucléaires ?",
+    "choices": [
+      "En haute atmosphère, l’air n’est pas saturé en vapeur d’eau et les ajouts ne s’y condensent pas.",
+      "Les moteurs d’avion émettent une vapeur plus dense qui persiste un siècle dans la basse atmosphère.",
+      "Les tours des centrales refroidissent la vapeur avant rejet, supprimant son pouvoir de gaz à effet de serre.",
+      "En basse atmosphère, les molécules d’eau disparaissent en quelques heures par réaction chimique."
+    ],
+    "correctIndex": 0,
+    "explanation": "En haute atmosphère, l’air n’est pas saturé en vapeur d’eau, si bien que les ajouts émis par l’aviation ne s’y condensent pas comme près du sol. À l’inverse, en basse atmosphère, une molécule d’eau ne séjourne en moyenne que deux semaines avant de se recondenser. La vapeur d’eau contribue surtout au réchauffement par un mécanisme de rétroaction : lorsque la planète se réchauffe, l’air peut contenir davantage de vapeur d’eau, ce qui amplifie la hausse des températures.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q75_1",
+    "factSheetId": 75,
+    "question": "Pourquoi des matières nucléaires usagées étrangères sont-elles expédiées en France malgré l’interdiction d’y stocker des déchets étrangers ?",
+    "choices": [
+      "La loi autorise leur stockage définitif en France lorsque le pays expéditeur paie une redevance dédiée.",
+      "Il s’agit de combustibles usés envoyés pour être retraités, dont les déchets ultimes sont ensuite réexpédiés.",
+      "Ces matières sont reclassées en minerai naturel afin de contourner l’interdiction de stockage définitif.",
+      "La France achète définitivement ces déchets pour les consommer intégralement sans aucun résidu ultime."
+    ],
+    "correctIndex": 1,
+    "explanation": "La loi française interdit depuis 1991 aux pays étrangers, à l’exception de Monaco, de stocker leurs déchets nucléaires en France. Il ne faut pas confondre stockage définitif et retraitement : la France reçoit des combustibles usés étrangers pour en extraire les matières valorisables. Après séparation et conditionnement, les déchets ultimes sont systématiquement réexpédiés vers leur pays d’origine.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q75_2",
+    "factSheetId": 75,
+    "question": "Que prévoient les contrats de retraitement lorsque, pour des raisons de conditionnement, un pays étranger ne peut pas récupérer exactement les déchets issus de son propre combustible usé ?",
+    "choices": [
+      "Les déchets concernés demeurent stockés définitivement en France avec l’accord des autorités locales.",
+      "Les résidus radioactifs sont dilués dans les installations françaises pour perdre leur statut de déchet.",
+      "Le pays client ne récupère que les matières valorisables et laisse la totalité des déchets sur place.",
+      "La France réexpédie vers ce pays un ensemble de déchets équivalent en masse et en radioactivité."
+    ],
+    "correctIndex": 3,
+    "explanation": "Pour des raisons de conditionnement, certains contrats prévoient que la France réexpédie un ensemble de déchets équivalent en masse et en radioactivité, comme dans le cadre d’un accord conclu en novembre 2024 pour des déchets japonais. Les seuls déchets étrangers conservés en France proviennent de rares contrats des années 1970 antérieurs à la loi de 1991, portant au total sur 1 600 tML (contre environ 1 200 tML déchargés chaque année des réacteurs d’EDF), ainsi que de l’exception légale de Monaco.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q76_1",
+    "factSheetId": 76,
+    "question": "Quelle comparaison décrit fidèlement l’ampleur des déplacements de population liés aux différentes sources d’énergie ?",
+    "choices": [
+      "Les grands barrages hydroélectriques et les mines de charbon ont déplacé bien plus d’habitants que le nucléaire.",
+      "Les accidents de Tchernobyl et de Fukushima ont entraîné davantage de déplacements que tout barrage ou mine.",
+      "L’extraction minière de l’uranium déplace autant de populations que l’exploitation mondiale du charbon.",
+      "Aucune infrastructure électrique non nucléaire n’a jamais nécessité le déplacement de plus de 100 000 personnes."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les déplacements définitifs liés à Tchernobyl (environ 200 000 personnes selon l’AIEA) et à Fukushima (40 000 personnes) restent nettement inférieurs à ceux provoqués par d’autres filières. À titre de comparaison, le seul barrage des Trois Gorges en Chine (22,5 GW) a nécessité le déplacement d’au moins 1,3 million d’habitants. La très grande densité énergétique de l’uranium limite en effet l’empreinte au sol des mines et des centrales nucléaires.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q76_2",
+    "factSheetId": 76,
+    "question": "Parmi ces événements ou activités énergétiques, lequel a provoqué le plus grand nombre de déplacements de population ?",
+    "choices": [
+      "Les déplacements dus à la catastrophe de Tchernobyl",
+      "L’exploitation des mines de lignite en Allemagne",
+      "Les mines de charbon de la province du Shanxi en Chine",
+      "Les déplacements dus à l’accident de Fukushima-Daiichi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dans la seule province chinoise du Shanxi, qui compte 35 millions d’habitants, l’exploitation du charbon a entraîné le déplacement de 2,3 millions de personnes. À titre de comparaison, les déplacements définitifs sont estimés à environ 200 000 personnes selon l’AIEA pour Tchernobyl (entre 116 000 et 400 000 selon les organismes), à 120 000 personnes pour les mines de lignite en Allemagne (avec 300 villages détruits) et à 40 000 personnes pour Fukushima. En Inde, près de 1,7 million de personnes déplacées ont également été recensées dans le secteur minier entre 1950 et 1990.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q79_1",
+    "factSheetId": 79,
+    "question": "Quelle réalité nuance l’idée selon laquelle aucune commune française n’accepterait d’accueillir de nouveaux réacteurs nucléaires ?",
+    "choices": [
+      "La loi oblige toute commune située le long d’un grand fleuve à accepter l’implantation d’une centrale.",
+      "Un décret national impose l’emplacement des centrales sans jamais consulter les territoires riverains.",
+      "Les futurs réacteurs doivent être construits exclusivement en pleine mer sans lien avec les communes.",
+      "Plusieurs territoires déjà dotés d’installations nucléaires y sont favorables pour les emplois et retombées locales."
+    ],
+    "correctIndex": 3,
+    "explanation": "Si toutes les communes ne souhaitent pas accueillir une centrale, plusieurs territoires déjà nucléarisés se déclarent favorables à de nouveaux projets en raison des retombées économiques et des emplois jeunes, qualifiés et bien rémunérés qu’ils génèrent. EDF a d’ailleurs choisi ces zones déjà équipées pour implanter les six premiers réacteurs EPR2. Selon l’INSEE, les centrales normandes génèrent par exemple plus de 6 000 emplois.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q79_2",
+    "factSheetId": 79,
+    "question": "Selon un baromètre d’opinion réalisé par EDF et publié début 2025, quelle proportion des riverains de la centrale nucléaire de Chinon se déclare favorable au nucléaire ?",
+    "choices": [
+      "52 % des riverains interrogés",
+      "81 % des riverains interrogés",
+      "34 % des riverains interrogés",
+      "19 % des riverains interrogés"
+    ],
+    "correctIndex": 1,
+    "explanation": "Les habitants vivant à proximité des centrales nucléaires sont généralement favorables à l’industrie nucléaire, notamment parce qu’elle soutient l’économie locale et crée des emplois qualifiés. Publiés début 2025, les résultats du baromètre d’opinion réalisé par EDF autour de la centrale de Chinon montrent que 81 % des riverains se déclarent favorables au nucléaire. Cet attachement local s’illustre aussi dans d’autres territoires, comme la communauté de communes de Cattenom et Environs dont le blason fait référence à la centrale.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q84_1",
+    "factSheetId": 84,
+    "question": "Pourquoi les réacteurs nucléaires ne convertissent-ils qu’environ un tiers de l’énergie thermique produite en électricité ?",
+    "choices": [
+      "Les exploitants brident volontairement le rendement pour limiter l’usure des barres de combustible.",
+      "Cette limite découle des lois de la thermodynamique, communes à toutes les machines thermiques.",
+      "Une réglementation internationale plafonne le rendement électrique nucléaire à 35 % par sûreté.",
+      "La fission nucléaire libère surtout des rayonnements impossibles à transformer en chaleur utile."
+    ],
+    "correctIndex": 1,
+    "explanation": "Comme tout système reposant sur un cycle thermodynamique, une centrale nucléaire ne peut convertir qu’une fraction limitée de sa chaleur en électricité : environ 33 % pour les paliers historiques français et 36 % pour l’EPR. Ces lois physiques concernent aussi un moteur de voiture thermique (environ 40 %) et les centrales classiques au gaz ou au charbon, seules les centrales à gaz à cycle combiné avoisinant 60 %. La chaleur restante peut toutefois être exploitée par cogénération.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q84_2",
+    "factSheetId": 84,
+    "question": "Comment la chaleur non convertie en électricité par certains réacteurs nucléaires est-elle valorisée dans le monde grâce à la cogénération ?",
+    "choices": [
+      "Environ 70 réacteurs sur 430 alimentent des réseaux de chaleur urbains, des industries ou du dessalement.",
+      "Tous les réacteurs français chauffent déjà les réseaux urbains et les zones industrielles voisines.",
+      "La vapeur résiduelle est comprimée sur site pour produire directement du gaz naturel de synthèse.",
+      "Seuls trois réacteurs expérimentaux dans le monde récupèrent cette chaleur uniquement pour la recherche."
+    ],
+    "correctIndex": 0,
+    "explanation": "Bien que la cogénération nucléaire ne soit pas utilisée actuellement en France, environ 70 réacteurs dans le monde sur près de 430 fonctionnent selon ce principe. Ce procédé est notamment employé en Europe de l’Est et en Suisse pour alimenter des réseaux de chaleur urbains ou des installations industrielles. L’Inde et le Japon expérimentent également cette chaleur pour alimenter des usines de dessalement.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q86_1",
+    "factSheetId": 86,
+    "question": "Quel mécanisme constitue le principal facteur à l’origine des épisodes de prix négatifs sur les marchés de gros de l’électricité en Europe ?",
+    "choices": [
+      "L’impossibilité technique totale pour un réacteur nucléaire de moduler sa puissance électrique à la baisse.",
+      "Une taxe européenne imposant aux opérateurs nucléaires de payer les acheteurs lors des pics de vent.",
+      "Les contrats à tarif d’achat fixe pour les énergies renouvelables, qui n’incitent pas à réduire la production.",
+      "La saturation des réseaux domestiques causée par le déploiement rapide des compteurs communicants."
+    ],
+    "correctIndex": 2,
+    "explanation": "Selon la Commission de régulation de l’énergie (CRE), les contrats d’énergies renouvelables à tarif d’achat fixe — appelés contrats d’Obligation d’Achat (OA) en France — sont le principal contributeur aux prix négatifs. N’étant pas exposés au signal-prix, leurs exploitants n’ont aucune incitation à réduire leur production lorsque le prix de marché passe sous leur coût marginal nul. L’Allemagne figure d’ailleurs parmi les pays européens les plus touchés par les prix négatifs alors qu’elle ne dispose plus de centrales nucléaires.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q86_2",
+    "factSheetId": 86,
+    "question": "Pour quelle raison économique une centrale nucléaire ou thermique à flamme peut-elle choisir de maintenir sa production durant un épisode de prix négatifs ?",
+    "choices": [
+      "Parce que le coût du combustible double automatiquement à chaque baisse de puissance du réacteur.",
+      "Afin de percevoir une subvention publique automatique proportionnelle à la durée des prix négatifs.",
+      "Parce que les règles de sûreté interdisent de modifier la puissance plus d’une fois par année.",
+      "Pour rester capable de produire à pleine puissance dès le retour de prix positifs sur le marché."
+    ],
+    "correctIndex": 3,
+    "explanation": "Comme l’explique la CRE, des exploitants de centrales thermiques à flamme ou nucléaires maintiennent parfois leur production pour pouvoir fournir à pleine puissance dès le retour de prix positifs, ce qui peut aussi concerner les centrales thermiques à cogénération. Les réacteurs nucléaires disposent toutefois de capacités de modulation permettant de limiter la vente à prix négatifs. De manière générale, les prix négatifs traduisent un manque de flexibilité de l’offre comme de la demande sur le marché SPOT.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q87_1",
+    "factSheetId": 87,
+    "question": "Quelle affirmation décrit fidèlement l’exploitation de centrales nucléaires dans les régions au climat très chaud ou désertique ?",
+    "choices": [
+      "Des réacteurs de grande puissance y fonctionnent déjà grâce à des systèmes de refroidissement adaptés.",
+      "L’exploitation commerciale y est impossible car la fission s’interrompt dès que l’air dépasse 40 °C.",
+      "Aucune centrale n’a jamais été construite en zone désertique faute d’eau de rivière suffisante.",
+      "Les arrêts estivaux en France prouvent l’impossibilité technique d’opérer lors de fortes chaleurs."
+    ],
+    "correctIndex": 0,
+    "explanation": "Aucune impossibilité technique n’empêche de construire et d’exploiter des réacteurs nucléaires en climat désertique ou tropical, comme le montrent les centrales de Barakah aux Émirats arabes unis (eau de mer dessalinée), de Palo Verde en Arizona ou les EPR « tropicalisés » de Taishan en Chine. En France, les arrêts observés lors des canicules ne résultent pas d’une limite technique de fonctionnement, mais de contraintes réglementaires visant à limiter l’échauffement des cours d’eau.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q87_2",
+    "factSheetId": 87,
+    "question": "Comment est assuré le refroidissement de la centrale nucléaire de Palo Verde, située dans le désert de Sonora en Arizona ?",
+    "choices": [
+      "Par un canal artificiel relié à l’océan Pacifique",
+      "En utilisant les eaux usées de la ville de Phoenix",
+      "Exclusivement grâce à des échangeurs à air sans eau",
+      "En pompant l’eau d’un fleuve traversant le désert"
+    ],
+    "correctIndex": 1,
+    "explanation": "La centrale de Palo Verde, la plus grande des États-Unis, présente la particularité de n’être située à proximité ni d’un fleuve ni du littoral. Son refroidissement en plein désert de Sonora est assuré grâce aux eaux usées de la ville de Phoenix. Cet exemple, tout comme celui de Barakah sur le golfe Persique, montre l’adaptabilité des systèmes de refroidissement nucléaires aux climats arides.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q89_1",
+    "factSheetId": 89,
+    "question": "Dans quel cas les études scientifiques relèvent-elles une hausse du risque de conflit armé liée à l’extraction d’uranium en Afrique ?",
+    "choices": [
+      "Dans la majorité des pays africains producteurs, indépendamment des facteurs politiques et sociaux.",
+      "Principalement lorsque des sociétés étrangères exploitent des gisements proches des grandes villes.",
+      "Lorsque les recettes minières représentent moins de 5 % des exportations nationales d’un État africain.",
+      "Lorsque l’extraction coexiste sur un même territoire avec la présence d’un groupe ethnique défavorisé."
+    ],
+    "correctIndex": 3,
+    "explanation": "L’étude de Carlo Koos et Mathias Basedau montre que l’extraction d’uranium n’est pas, en tant que telle, un facteur significatif d’apparition de conflits armés en Afrique. Le risque de conflit est cependant majoré lorsque l’extraction s’ajoute à la présence d’un groupe ethnique défavorisé sur le même territoire. Sur cinq cas étudiés présentant cette conjonction, ce lien n’a toutefois pu être démontré que dans le cas du Niger.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q89_2",
+    "factSheetId": 89,
+    "question": "Quels facteurs expliquent que l’uranium soit devenu un enjeu de conflits dans le nord du Niger, notamment autour d’Arlit ?",
+    "choices": [
+      "Le déplacement forcé des habitants d’Arlit vers Niamey pour permettre l’exploitation des mines à ciel ouvert.",
+      "L’épuisement complet des gisements dès 2010 entraînant la fermeture brutale de toutes les mines.",
+      "Une ressource majeure (35 % des exportations) exploitée en zone touarègue avec peu de retombées perçues.",
+      "Une interdiction gouvernementale d’exporter l’uranium vers l’étranger pendant toute la décennie 2010."
+    ],
+    "correctIndex": 2,
+    "explanation": "Selon la Banque de France, l’uranium a représenté 35 % des exportations du Niger entre 2010 et 2019, constituant une ressource clé de l’économie nationale. Or les gisements se situent principalement dans des zones historiquement touarègues, notamment autour d’Arlit. Les populations locales ont estimé subir les principales externalités de cette exploitation sans bénéficier suffisamment de ses retombées économiques, alimentant les revendications lors des conflits de la région.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q92_1",
+    "factSheetId": 92,
+    "question": "Comment le financement futur du démantèlement des centrales et de la gestion des déchets nucléaires est-il garanti en France ?",
+    "choices": [
+      "Par un fonds alimenté uniquement après la fermeture des centrales grâce à des dotations budgétaires publiques.",
+      "Par des provisions obligatoires placées dans des actifs dédiés par les exploitants sous contrôle de l’État.",
+      "Par une cotisation facultative versée par les communes accueillant les installations nucléaires.",
+      "Par un emprunt européen contracté au moment de la mise à l’arrêt de chaque réacteur en fin de vie."
+    ],
+    "correctIndex": 1,
+    "explanation": "La loi française oblige les exploitants d’installations nucléaires à constituer des provisions financières placées dans des actifs dédiés, distincts de l’exploitation courante, afin de couvrir les coûts futurs du démantèlement et de la gestion des déchets. Ce mécanisme est contrôlé par la Direction générale de l’énergie et du climat (DGEC), avec l’appui technique de l’ASNR, et ses estimations sont régulièrement révisées avec des marges de sécurité. Ces coûts sont aussi systématiquement intégrés aux études économiques publiques de RTE ou de la Cour des comptes.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q92_2",
+    "factSheetId": 92,
+    "question": "En 2023, à combien s’élevait la couverture financière constituée par EDF pour ses obligations nucléaires de long terme (démantèlement et déchets) ?",
+    "choices": [
+      "Environ 37 milliards d’euros, soit 108,5 % du montant exigé",
+      "Environ 3,7 milliards d’euros, soit 15 % du montant exigé",
+      "Environ 12 milliards d’euros, soit 50 % du montant exigé",
+      "Environ 150 milliards d’euros, soit 400 % du montant exigé"
+    ],
+    "correctIndex": 0,
+    "explanation": "D’après les comptes consolidés d’EDF, les actifs dédiés aux obligations nucléaires de long terme atteignaient environ 37 milliards d’euros en 2023, soit 108,5 % du montant exigé par la réglementation. Ces fonds servent à garantir la disponibilité des ressources financières au moment où les dépenses de démantèlement et de gestion des déchets seront engagées. En janvier 2025, la commission des lois du Sénat a d’ailleurs proposé de supprimer la CNEF, créée en 2006, la jugeant redondante avec les contrôles déjà exercés par l’État.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q94_1",
+    "factSheetId": 94,
+    "question": "Que montrent les archives médiatiques et officielles françaises des jours suivant l’accident de Tchernobyl (avril-mai 1986) à propos du nuage radioactif ?",
+    "choices": [
+      "Les autorités et journaux télévisés français ont nié pendant plusieurs mois que le nuage avait atteint la France.",
+      "Le directeur du SCPRI a affirmé publiquement le 1er mai qu’un anticyclone avait bloqué tout rejet au Rhin.",
+      "Le passage du nuage au-dessus de la France a été annoncé dès le 1er mai 1986 à la télévision et par le SCPRI.",
+      "Aucun organisme français n’a relevé de hausse de radioactivité sur le territoire au printemps 1986."
+    ],
+    "correctIndex": 2,
+    "explanation": "La phrase selon laquelle « le nuage s’est arrêté à la frontière » a été forgée a posteriori et ne correspond pas aux déclarations faites au moment de l’accident. Dès le 1er mai 1986 à midi, soit trois jours après la détection de radioactivité anormale en Suède, le journal télévisé d’Antenne 2 annonçait la détection du nuage au-dessus de la France, en écho au communiqué transmis le même jour à l’AFP par le Professeur Pellerin, directeur du SCPRI. Les autorités indiquaient toutefois que ce passage ne présentait pas de risque pour la santé publique.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q94_2",
+    "factSheetId": 94,
+    "question": "À quoi correspondait le panneau « STOP » affiché sur la carte météorologique d’Antenne 2 le 30 avril 1986, souvent cité dans la controverse ?",
+    "choices": [
+      "À une annonce officielle du gouvernement certifiant que le nuage ne pénétrerait jamais en France.",
+      "À un avis du SCPRI interdisant l’importation de produits agricoles en provenance d’Allemagne.",
+      "À une consigne de confinement immédiat émise pour les habitants de l’est de la France.",
+      "À une prévision météo à trois jours évoquant un anticyclone susceptible de repousser le nuage."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le 30 avril 1986, la météorologiste d’Antenne 2 présentait une prévision à trois jours selon laquelle un anticyclone sur la France pouvait repousser le nuage, tout en précisant que la centrale de Tchernobyl pourrait continuer à émettre des radionucléides au-delà de ce délai. Les prévisions ayant évolué, l’arrivée du nuage sur le territoire était annoncée dès le lendemain 1er mai. C’est en revanche un communiqué contradictoire du ministère de l’Agriculture, le 6 mai, qui affirma d’abord que la France avait été « totalement épargnée » avant de mentionner « les hausses observées de radioactivité ».",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q96_1",
+    "factSheetId": 96,
+    "question": "Comment la sûreté du transport des matières radioactives les plus dangereuses est-elle assurée dans l’industrie nucléaire ?",
+    "choices": [
+      "Elles voyagent dans des colis normalisés conçus pour résister à des chutes, chocs, immersions et feux extrêmes.",
+      "Elles sont transportées uniquement par voie aérienne à haute altitude pour éviter toute proximité avec le public.",
+      "Elles sont mélangées à de l’eau ordinaire afin d’annuler temporairement leur radioactivité durant le trajet.",
+      "Chaque entreprise définit librement ses propres critères d’emballage sans cadre réglementaire international."
+    ],
+    "correctIndex": 0,
+    "explanation": "Les transports de matières radioactives obéissent à une réglementation très stricte élaborée à l’échelle mondiale sous l’égide de l’AIEA et appliquée par chaque autorité nationale. Les colis sont adaptés au niveau de risque de chaque matière (uranium naturel, enrichi, combustible usé), les déchets les plus radiotoxiques étant placés dans des colis de type C conçus pour résister aux agressions extrêmes. De plus, un grand nombre de transports de matières radioactives relèvent des secteurs médical et industriel.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q96_2",
+    "factSheetId": 96,
+    "question": "À quelles épreuves réglementaires de résistance extrême sont notamment soumis les colis de type C destinés aux déchets nucléaires les plus radiotoxiques ?",
+    "choices": [
+      "Une chute de 2 m, une immersion à 15 m et une exposition à 300 °C pendant 10 minutes",
+      "Un stockage sous vide pendant 10 ans sans aucun essai mécanique de chute ni d’incendie",
+      "Une chute de 9 m, une immersion à 200 m et un feu à plus de 800 °C pendant 30 minutes",
+      "Une simple épreuve d’étanchéité à la pluie complétée par un test de freinage sur route"
+    ],
+    "correctIndex": 2,
+    "explanation": "Selon l’IRSN, les colis de type C destinés aux matières présentant la radiotoxicité la plus élevée doivent résister à une chute de 9 m, à un choc à 48 km/h sur une cible indéformable, à une immersion sous 200 m d’eau ainsi qu’à un feu à plus de 800 °C pendant 30 minutes. Ces exigences visent à garantir le confinement des matières radioactives même lors d’accidents de transport sévères. Des essais de collision grandeur nature ont également été réalisés pour vérifier la tenue de ces emballages.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q98_1",
+    "factSheetId": 98,
+    "question": "Quel constat contredit l’affirmation selon laquelle on ne saurait pas démanteler de réacteur nucléaire ?",
+    "choices": [
+      "Plus de cinquante réacteurs de grande puissance ont déjà été intégralement démantelés en France depuis 1980.",
+      "Les anciens réacteurs UNGG français ont tous été déconstruits en moins de trois ans sans difficulté technique.",
+      "Aucun réacteur civil n’a encore été démantelé, mais des simulations numériques en prouvent la faisabilité.",
+      "Six réacteurs américains de technologie proche du parc français ont déjà été démantelés en moins de 15 ans."
+    ],
+    "correctIndex": 3,
+    "explanation": "Plusieurs réacteurs nucléaires ont déjà été démantelés en Europe et aux États-Unis, avec des sites réhabilités comme Maine Yankee (1997-2005) aux États-Unis ou Niederaichbach (1974-1995) en Allemagne. Aux États-Unis, six réacteurs de technologie comparable aux réacteurs à eau pressurisée (REP) exploités en France ont été démantelés chacun en moins de 15 ans. En France, le démantèlement du REP de Chooz A, démarré en 2007, a franchi une étape majeure en mars 2025 avec le retrait réussi de la cuve.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q98_2",
+    "factSheetId": 98,
+    "question": "Pourquoi l’IRSN met-il en garde contre l’extrapolation des coûts et des délais de démantèlement des anciens réacteurs UNGG au parc français actuel ?",
+    "choices": [
+      "Les réacteurs UNGG utilisaient une technologie identique aux REP actuels, mais étaient dix fois plus puissants.",
+      "Le démantèlement des réacteurs UNGG des années 1960 est bien plus complexe que celui des réacteurs à eau pressurisée (REP).",
+      "La réglementation actuelle interdit désormais le démantèlement complet des réacteurs REP au profit d’un confinement définitif.",
+      "Les réacteurs UNGG fonctionnaient comme des réacteurs à eau pressurisée (REP) mais avec une durée de vie moitié moindre."
+    ],
+    "correctIndex": 1,
+    "explanation": "La difficulté d’un démantèlement dépend fortement de la technologie du réacteur : celui de la filière UNGG, développée en France dans les années 1960, est nettement plus complexe que celui des réacteurs à eau pressurisée (REP) qui équipent le parc français actuel. Selon l’IRSN, il est donc trompeur d’extrapoler les coûts et délais des réacteurs UNGG aux REP. Les prochains démantèlements français bénéficieront par ailleurs du retour d’expérience du chantier de Chooz A.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q100_1",
+    "factSheetId": 100,
+    "question": "Quel impact le réchauffement des fleuves et la baisse de leur débit peuvent-ils avoir sur les centrales nucléaires françaises ?",
+    "choices": [
+      "Un risque inévitable de fusion du cœur dès que la température d’un fleuve dépasse le seuil de 28 °C.",
+      "Une baisse temporaire de production pour respecter les seuils environnementaux, sans menace pour la sûreté.",
+      "L’impossibilité physique de refroidir les circuits primaires, imposant l’arrêt définitif de chaque site.",
+      "Une augmentation incontrôlée de la réaction nucléaire nécessitant de doubler les prélèvements en rivière."
+    ],
+    "correctIndex": 1,
+    "explanation": "Les arrêts ou baisses de puissance observés lors des canicules résultent de contraintes réglementaires environnementales limitant la température des rejets dans les cours d’eau, et non d’un danger pour la sûreté des réacteurs. Si le changement climatique peut réduire ponctuellement la production électrique, des solutions d’adaptation existent. À l’été 2022, l’ASN a ainsi autorisé une hausse temporaire des seuils de température des rejets thermiques pour cinq centrales françaises.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q100_2",
+    "factSheetId": 100,
+    "question": "Dans quelle proportion le passage d’un refroidissement en circuit ouvert à un circuit fermé avec tours aéroréfrigérantes permet-il de réduire les prélèvements d’eau dans les cours d’eau ?",
+    "choices": [
+      "D’un facteur 2, tout en gardant exactement la même consommation par évaporation",
+      "De 100 %, en supprimant intégralement tout besoin d’apport d’eau extérieure",
+      "D’un facteur 5 seulement, mais sans aucune perte d’eau par évaporation",
+      "D’un facteur 30, moyennant une légère consommation liée à l’évaporation"
+    ],
+    "correctIndex": 3,
+    "explanation": "En circuit ouvert, l’eau prélevée dans une rivière, un lac ou l’océan refroidit la vapeur en sortie de turbine puis est rejetée dans sa source d’origine. En circuit fermé, l’eau est recyclée dans des tours de refroidissement, ce qui réduit d’un facteur 30 les prélèvements dans les cours d’eau tout en impliquant une légère consommation pour compenser l’évaporation. Il est aussi possible d’utiliser des ressources alternatives, comme les eaux usées de Phoenix qui refroidissent la centrale de Palo Verde (4 GW).",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q149_1",
+    "factSheetId": 149,
+    "question": "Quel progrès majeur caractérise la sûreté des réacteurs de génération III tels que l’EPR par rapport aux réacteurs de génération II ?",
+    "choices": [
+      "Une élimination totale des matières radioactives dans le cœur permettant d’éviter toute enceinte de confinement.",
+      "Une sûreté identique sur le plan physique, seule l’automatisation informatique des salles de commande ayant évolué.",
+      "Une probabilité de fusion du cœur réduite d’un facteur 10 et des dommages extérieurs fortement limités en cas d’accident.",
+      "Une probabilité de fusion du cœur divisée par mille grâce au remplacement complet de l’eau par du graphite."
+    ],
+    "correctIndex": 2,
+    "explanation": "Les réacteurs EPR intègrent dès leur conception les retours d’expérience d’accidents passés tels que Three Mile Island et Tchernobyl. Leur probabilité de fusion du cœur atteint l’ordre de 10⁻⁶ par réacteur et par an, soit dix fois moins que les paliers précédents. De plus, leur conception réduit fortement le risque de dommages à l’extérieur de la centrale en cas d’accident grave avec fusion du cœur.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q149_2",
+    "factSheetId": 149,
+    "question": "Quelles avancées méthodologiques et techniques ont complété l’approche déterministe pour améliorer la sûreté des réacteurs nucléaires ?",
+    "choices": [
+      "Les études probabilistes dès 1975, les systèmes passifs de sécurité et la culture de sûreté après Three Mile Island.",
+      "L’abandon complet des enceintes en béton armé au profit de cuves ouvertes refroidies uniquement par l’air ambiant.",
+      "La suppression des vérifications humaines afin de confier l’intégralité des arrêts d’urgence à des algorithmes isolés.",
+      "L’adoption généralisée du coefficient de réactivité positif inspiré des réacteurs soviétiques de type RBMK."
+    ],
+    "correctIndex": 0,
+    "explanation": "L’amélioration de la sûreté nucléaire s’appuie notamment sur l’introduction en 1975 des études probabilistes de sûreté en complément de l’approche déterministe, le développement de systèmes passifs de sécurité et l’essor d’une véritable culture de sûreté après l’accident de Three Mile Island. Ces enseignements ont également permis d’écarter des défauts majeurs de conception, tels que le coefficient positif de réactivité des réacteurs RBMK de Tchernobyl.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q151_1",
+    "factSheetId": 151,
+    "question": "Quelle tendance générale les scientifiques observent-ils à long terme sur la faune des zones d’évacuation de Tchernobyl et de Fukushima ?",
+    "choices": [
+      "Un réensauvagement notable, le retrait humain allégeant souvent davantage la pression que les radiations ne nuisent.",
+      "Une disparition définitive de tous les grands mammifères et oiseaux sur plusieurs centaines de kilomètres carrés.",
+      "Une prolifération exclusive d’espèces mutantes stériles incapables de survivre au-delà d’une génération.",
+      "Un écosystème resté totalement figé et stérile pendant des décennies sans aucune reprise végétale."
+    ],
+    "correctIndex": 0,
+    "explanation": "Si Tchernobyl a provoqué des dégâts aigus immédiats — tuant 90 % des pins sur 6 km² autour de la centrale —, les zones évacuées de Tchernobyl et de Fukushima connaissent à long terme un réensauvagement marqué. Le programme TREE a détecté à Tchernobyl des ours bruns et des bisons européens, aux côtés de loups et de chevaux sauvages, tandis que les mammifères et gallinacés investissent la zone évacuée de Fukushima. Pour beaucoup d’espèces, la pression liée à la présence humaine s’avère plus forte que celle des niveaux actuels de radioactivité.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q151_2",
+    "factSheetId": 151,
+    "question": "Comment les recherches scientifiques décrivent-elles les effets différenciés des radiations sur les espèces à Tchernobyl et à Fukushima ?",
+    "choices": [
+      "Toutes les espèces animales présentent exactement la même sensibilité biologique aux rayonnements ionisants.",
+      "Certaines populations comme les oiseaux à Fukushima diminuent, tandis que d’autres s’adaptent, comme des grenouilles plus foncées.",
+      "À Fukushima, 90 % des forêts de conifères entourant la centrale sont mortes dès les premiers jours suivant l’accident.",
+      "Aucune anomalie individuelle ni modification génétique n’a jamais été mesurée chez les animaux des deux zones."
+    ],
+    "correctIndex": 1,
+    "explanation": "L’impact des rayonnements varie selon la sensibilité des espèces : à Fukushima, si aucun effet visible à court terme n’a touché la faune et la flore, un recul des populations d’oiseaux et des anomalies individuelles ont été observés sans menacer la viabilité des espèces, tandis que des grenouilles deviennent plus foncées dans les zones fortement contaminées. À Tchernobyl, la faune présente des modifications génétiques dont certaines sont nocives et d’autres traduisent l’adaptation et la sélection. L’occupation militaire russe de 2022 a toutefois remis des particules radioactives en circulation, créant de nouvelles incertitudes.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q161_1",
+    "factSheetId": 161,
+    "question": "Quelle différence fondamentale distingue l’origine de l’accident de Tchernobyl (1986) de celle de Fukushima-Daiichi (2011) ?",
+    "choices": [
+      "Tchernobyl a été causé par l’inondation de ses diesels, Fukushima par un essai électrique provoquant une explosion nucléaire.",
+      "Les deux catastrophes sont dues à un même défaut de modérateur en graphite ayant entraîné une hausse brutale de puissance.",
+      "Dans les deux centrales, les barres de contrôle sont restées bloquées durant un séisme empêchant l’arrêt en chaîne.",
+      "Tchernobyl résulte d’une excursion de puissance d’un RBMK instable, Fukushima d’une perte de refroidissement après un tsunami."
+    ],
+    "correctIndex": 3,
+    "explanation": "À Tchernobyl, le réacteur RBMK (combustible en canal refroidi par eau bouillante dans un bloc de graphite) présentait un coefficient de réactivité positif qui l’a conduit, lors d’un test mal préparé, à une excursion de puissance brutale et incontrôlée. À Fukushima-Daiichi, les réacteurs à eau bouillante (BWR) se sont arrêtés automatiquement lors du séisme grâce aux barres de contrôle. C’est le tsunami qui a noyé les générateurs diesel de secours et leurs réserves de fuel, provoquant une perte de refroidissement, la fusion des cœurs et des explosions d’hydrogène.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q161_2",
+    "factSheetId": 161,
+    "question": "Pourquoi les conséquences sanitaires d’un rejet radioactif accidentel ne sont-elles pas directement proportionnelles à la quantité totale de radioactivité émise ?",
+    "choices": [
+      "Tous les radionucléides ont exactement la même toxicité biologique, mais ils disparaissent tous au bout de quelques heures.",
+      "Le Xénon 133 présente une dangerosité nettement supérieure à celle de l’Iode 131 pour la thyroïde humaine.",
+      "Elles dépendent fortement de la nature des radionucléides rejetés et de l’efficacité des mesures de protection.",
+      "La radioactivité rejetée dans l’air ne retombe jamais sur les sols agricoles ni dans la chaîne alimentaire."
+    ],
+    "correctIndex": 2,
+    "explanation": "Les effets sanitaires varient fortement selon les radionucléides en jeu : le Xénon 133 est par exemple bien moins dangereux que l’Iode 131. Ils dépendent également beaucoup des mesures de protection mises en œuvre par les pouvoirs publics pour limiter l’exposition des populations. À cet égard, la gestion japonaise de la crise de Fukushima s’est avérée nettement plus efficace que celle des autorités soviétiques lors de l’accident de Tchernobyl.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q178_1",
+    "factSheetId": 178,
+    "question": "Que peut-on affirmer sur la résistance de l’enceinte du réacteur EPR face à la chute d’un avion de ligne ?",
+    "choices": [
+      "Elle s’effondrerait immédiatement sous l’impact mécanique de n’importe quel avion de transport commercial.",
+      "Elle est conçue pour résister au choc mécanique, mais l’effet de l’incendie du carburant reste incertain.",
+      "Elle garantit un risque absolument nul tant pour le choc mécanique que pour l’incendie du carburant.",
+      "Sa protection se limite strictement aux petits aéronefs de loisir et exclut les avions militaires ou gros porteurs."
+    ],
+    "correctIndex": 1,
+    "explanation": "L’enceinte de l’EPR a été conçue pour résister à l’impact mécanique d’un avion militaire comme à celui d’un avion commercial de grande capacité, ce qu’a confirmé Philippe Jamet, alors commissaire de l’ASN, devant le Parlement. Une incertitude subsiste toutefois quant aux conséquences de l’embrasement des dizaines de tonnes de carburant contenues dans un avion de très grande capacité. Lors de la même commission d’enquête, Jacques Repussard, directeur général de l’IRSN, a rappelé que le risque zéro n’existe pas face à un tel incendie.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q178_2",
+    "factSheetId": 178,
+    "question": "Quelle conclusion l’autorité de sûreté américaine (NRC) a-t-elle rendue au sujet de la protection de l’EPR face à la chute d’un avion gros porteur ?",
+    "choices": [
+      "Elle a validé la pleine conformité du réacteur aux exigences fédérales américaines sur ce risque.",
+      "Elle a interdit la commercialisation du modèle aux États-Unis en raison d’une enceinte trop fine.",
+      "Elle a exigé le doublement de l’épaisseur du dôme avant tout examen technique du dossier.",
+      "Elle a conclu que seul un enfouissement complet du bâtiment réacteur pouvait satisfaire ses règles."
+    ],
+    "correctIndex": 0,
+    "explanation": "Dans le contexte international, la NRC (Commission de réglementation nucléaire des États-Unis) a conclu à la pleine conformité de l’EPR vis-à-vis des exigences fédérales relatives à la chute d’un avion gros porteur. Cette évaluation rejoint les constats sur la résistance mécanique de l’enceinte face à l’impact d’un aéronef. En France, le débat porte principalement sur la maîtrise éventuelle de l’incendie provoqué par de très grandes quantités de carburant.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q179_1",
+    "factSheetId": 179,
+    "question": "Quel bilan sanitaire les agences des Nations unies (OMS, UNSCEAR) estiment-elles pour les expositions aux radiations dues aux accidents de Tchernobyl et de Fukushima ?",
+    "choices": [
+      "Environ un million de décès pour Tchernobyl et plus de cent mille décès par irradiation à Fukushima.",
+      "Une trentaine de décès uniquement à Tchernobyl sans aucune projection possible sur les cancers de la thyroïde.",
+      "Environ 8 000 décès potentiels à terme pour Tchernobyl et aucun excès détectable dû aux radiations à Fukushima.",
+      "Environ 50 000 décès immédiats à Tchernobyl et 20 000 cancers mortels déjà confirmés autour de Fukushima."
+    ],
+    "correctIndex": 2,
+    "explanation": "L’OMS a estimé à environ 8 000 le nombre de décès potentiels dus aux radiations de Tchernobyl, le Forum Tchernobyl projetant jusqu’à 4 000 décès par cancer parmi les quelque 600 000 personnes les plus exposées et un nombre similaire dans les zones contaminées à plus de 37 kBq/m². Par ailleurs, l’UNSCEAR rapporte 31 décès directs ou tardifs chez les travailleurs et pompiers (et 15 décès par cancer de la thyroïde attribués jusqu’en 2005 sur environ 5 000 cas radio-induits). Pour Fukushima, l’UNSCEAR a conclu dès 2013 qu’en raison des faibles doses reçues, aucune hausse détectable de cancers ou de mortalité due aux rayonnements n’est attendue.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q179_2",
+    "factSheetId": 179,
+    "question": "À Fukushima, à quoi sont attribués les quelque 2 300 décès recensés par les autorités japonaises en marge de l’accident nucléaire ?",
+    "choices": [
+      "À des syndromes aigus d’irradiation survenus chez les habitants restés près de la centrale.",
+      "À une épidémie de cancers de la thyroïde apparue chez les enfants dès les premiers mois.",
+      "Aux explosions d’hydrogène ayant directement touché les quartiers résidentiels voisins.",
+      "Aux effets de l’évacuation (stress et conditions de vie en abris), touchant à 90 % des plus de 66 ans."
+    ],
+    "correctIndex": 3,
+    "explanation": "Le gouvernement japonais recense 2 décès directs liés à des blessures parmi les travailleurs de Fukushima, et l’UNSCEAR n’attend aucune surmortalité détectable due aux radiations. En revanche, environ 2 300 décès sont attribués aux effets de l’évacuation elle-même, principalement liés au stress et aux complications de santé dus au déplacement et aux conditions de vie en abris temporaires. Parmi ces victimes indirectes, 90 % étaient des personnes âgées de plus de 66 ans.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q180_1",
+    "factSheetId": 180,
+    "question": "Comment s’est soldée l’inondation de la centrale nucléaire du Blayais provoquée par la tempête Martin en décembre 1999 ?",
+    "choices": [
+      "Classée au niveau 2 de l’échelle INES, elle a été maîtrisée grâce à plusieurs lignes de défense sans impact sur l’environnement.",
+      "Elle a entraîné la fusion partielle d’un cœur et un classement au niveau 5 sur l’échelle INES suite à l’arrêt de tous les secours.",
+      "Elle a provoqué des rejets radioactifs importants dans l’estuaire de la Gironde nécessitant l’évacuation de la région bordelaise.",
+      "L’eau n’a jamais pénétré dans aucun local technique, rendant toute procédure d’urgence inutile durant la tempête."
+    ],
+    "correctIndex": 0,
+    "explanation": "Le 27 décembre 1999, la submersion des digues par la tempête Martin a inondé les locaux techniques des réacteurs 1 et 2 du Blayais, entraînant la perte des sources électriques externes et de certaines pompes de refroidissement. Grâce à la mobilisation des équipes et aux systèmes de secours restés disponibles, les réacteurs ont été arrêtés et refroidis progressivement sans aucun dommage pour la population ni l’environnement. L’ASN a classé cet incident au niveau 2/7 sur l’échelle INES, précisant le 5 janvier 2000 que le niveau de sûreté avait été affecté mais que la situation n’avait à aucun moment été menaçante.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q180_2",
+    "factSheetId": 180,
+    "question": "Quelles mesures concrètes ont été tirées du retour d’expérience de l’inondation du Blayais pour les centrales nucléaires françaises ?",
+    "choices": [
+      "La fermeture définitive de l’ensemble des centrales situées à proximité d’un estuaire ou du littoral.",
+      "Le remplacement de toutes les pompes électriques par des systèmes manuels dans les locaux souterrains.",
+      "L’amélioration des digues et des systèmes de drainage ainsi que le renforcement des procédures d’urgence.",
+      "L’arrêt systématique de tout le parc nucléaire national dès l’annonce d’une vigilance météorologique."
+    ],
+    "correctIndex": 2,
+    "explanation": "Le retour d’expérience de l’inondation du Blayais a permis d’engager des travaux destinés à accroître la résilience des installations nucléaires françaises face aux inondations et aux aléas climatiques extrêmes. Les mesures correctives ont notamment porté sur l’amélioration des digues et des systèmes de drainage, ainsi que sur le renforcement des procédures d’urgence.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q184_1",
+    "factSheetId": 184,
+    "question": "Quel dispositif garantit la transparence sur les incidents et accidents nucléaires survenant en France ?",
+    "choices": [
+      "La publication confidentielle d’un bilan interne réservé uniquement aux exploitants et au ministère de la Défense.",
+      "Une obligation de communication publique déclenchée uniquement pour les accidents majeurs de niveau 6 ou 7.",
+      "Un moratoire de dix ans avant toute diffusion d’information sur les incidents afin d’éviter les mouvements de panique.",
+      "Le signalement obligatoire à l’ASNR et la publication des événements classés sur l’échelle INES dès le niveau 1."
+    ],
+    "correctIndex": 3,
+    "explanation": "L’industrie nucléaire française est soumise à de strictes obligations réglementaires de transparence : les exploitants doivent déclarer tous les incidents et accidents à l’Autorité de sûreté nucléaire et de radioprotection (ASNR). Évalués selon l’échelle internationale INES graduée de 0 (écart sans conséquence) à 7 (accident majeur), ces événements sont rendus publics dès le niveau 1. L’ASNR publie en outre chaque année des rapports détaillant la sûreté des installations.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q184_2",
+    "factSheetId": 184,
+    "question": "Au-delà des déclarations des exploitants à l’ASNR, pourquoi un rejet radioactif anormal serait-il particulièrement difficile à dissimuler en France ?",
+    "choices": [
+      "Tout rejet anormal provoque automatiquement un changement de couleur visible des panaches des tours.",
+      "Des associations indépendantes mesurent régulièrement la radioactivité et les isotopes artificiels autour des centrales.",
+      "Les centrales françaises sont toutes équipées de capteurs gérés directement par les autorités russes et américaines.",
+      "Chaque riverain reçoit légalement un compteur individuel relié en temps réel aux tribunaux administratifs."
+    ],
+    "correctIndex": 1,
+    "explanation": "En France, le contrôle assuré par l’ASNR s’ajoute à l’action du Haut Comité pour la transparence et l’information sur la sécurité nucléaire (HCTISN) et au contrôle parlementaire. Par ailleurs, des associations indépendantes effectuent régulièrement des mesures de radioactivité à proximité des centrales et recherchent la présence d’isotopes artificiels dans l’environnement. Un rejet anormal, même faible, serait donc très difficile à dissimuler, et des visites régulières de sites sont également organisées pour les élus locaux et les citoyens.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q186_1",
+    "factSheetId": 186,
+    "question": "Quelle était la nature exacte de l’anomalie détectée sur le fond et le couvercle de la cuve de l’EPR de Flamanville ?",
+    "choices": [
+      "Une porosité microscopique de l’acier laissant échapper en continu des rayonnements ionisants.",
+      "Une fissure traversante déjà ouverte sur toute la hauteur de la paroi principale de la cuve.",
+      "Une concentration excessive en carbone dans l’acier liée à un refroidissement mal maîtrisé du lingot.",
+      "Une erreur d’épaisseur divisant par deux les parois métalliques par rapport aux plans initiaux."
+    ],
+    "correctIndex": 2,
+    "explanation": "L’anomalie de la cuve de l’EPR de Flamanville concernait une concentration en carbone trop élevée dans certaines zones de la calotte supérieure et du fond de cuve, due à un contrôle insuffisant du refroidissement lors de la fabrication du lingot d’acier. Un excès de carbone peut réduire la résistance mécanique et la ductilité de l’acier, c’est-à-dire sa capacité à limiter la propagation de fissures. Il ne s’agissait en aucun cas d’une fuite de rayonnements.",
+    "reviewStatus": "draft_ai"
+  },
+  {
+    "id": "q186_2",
+    "factSheetId": 186,
+    "question": "À quelles conditions l’ASN a-t-elle autorisé la mise en service de la cuve de l’EPR de Flamanville après expertise ?",
+    "choices": [
+      "Des contrôles réguliers du fond de cuve en service et le remplacement du couvercle au premier arrêt programmé.",
+      "Le fonctionnement limité définitivement à 30 % de puissance nominale sans aucun remplacement de pièce.",
+      "Le remplacement complet de l’ensemble de la cuve et de son fond avant tout chargement de combustible.",
+      "L’ajout d’une enceinte supplémentaire en plomb autour du couvercle pour stopper les fuites radioactives."
+    ],
+    "correctIndex": 0,
+    "explanation": "Après un programme approfondi d’essais mécaniques, d’examens non destructifs et de simulations numériques, l’ASN a estimé que les caractéristiques mécaniques de la cuve étaient suffisantes, y compris en cas d’accident. Elle a autorisé sa mise en service sous réserve de contrôles réguliers et renforcés du fond de cuve une fois en exploitation, ainsi que du remplacement du couvercle lors du premier arrêt programmé du réacteur. L’ensemble des documents liés à cette décision est accessible en toute transparence.",
+    "reviewStatus": "draft_ai"
+  }
+]

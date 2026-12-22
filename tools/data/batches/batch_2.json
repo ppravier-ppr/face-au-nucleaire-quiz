@@ -1,0 +1,399 @@
+[
+  {
+    "id": 188,
+    "slug": "il-y-a-des-milliers-dincidents-par-an-dans-les-centrales-nucleaires",
+    "title": "Il y a des milliers d’incidents par an dans les centrales nucléaires",
+    "verdict": "Incomplet",
+    "categories": [
+      "Accidents"
+    ],
+    "summaryShort": "Il y a des incidents chaque année dans le nucléaire français, mais l’immense majorité sont mineurs et classés aux niveaux les plus bas de l'échelle INES. Les incidents graves sont heureusement très rares et les installations nucléaires sont surveillées de près pour garantir la sûreté.",
+    "detailText": "Il est important de mettre ce chiffre en perspective pour bien comprendre de quoi il retourne. Les incidents sont classés sur l'échelle INES (International Nuclear Event Scale), qui va de 0 (déviation mineure sans impact pour la sûreté) à 7 (accident majeur) [1].\n\nEchelle INES - Source : Silver Spoon\n\nL’immense majorité des incidents répertoriés se situent aux niveaux 0 et 1, qui représentent des événements sans conséquence sur la sûreté des installations ou sur l'environnement. Chaque année en France plusieurs centaines d’écarts classés au niveau 0 sont signalés à l’autorité de sûreté et une centaine d’anomalies de niveau 1 sont portées à sa connaissance [2]. Les incidents sont suivis et analysés pour améliorer continuellement la sûreté et minimiser les risques, tous les rapports des incidents de niveau 1 ou plus sont publiés par l’ASNR [3].\n\nDe rares incidents de niveau 2\n\nLes incidents de niveau 2 et plus, qui présentent un risque légèrement plus important, représentent au plus quelques événements par an en France. Les installations nucléaires françaises sont étroitement surveillées et contrôlées par l'ASNR, qui s'assure que les exploitants respectent les normes de sûreté les plus strictes. Les incidents sont suivis et analysés pour améliorer continuellement la sûreté et minimiser les risques, tous les rapports des incidents de niveau 1 ou plus sont de plus publiés par l’ASNR [3].",
+    "sources": [
+      "[1] Echelle INES, IRSN,https://www.irsn.fr/savoir-comprendre/surete/criteres-classement",
+      "[2] Nombre de signalements annuels, ASN,https://www.asn.fr/Media/Files/echelle-ines-pour-le-classement-des-incidents-et-accidents-nucleaires",
+      "[3] Avis d’incident des installations nucléaires, ASN,https://www.asn.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/il-y-a-des-milliers-dincidents-par-an-dans-les-centrales-nucleaires/",
+    "modifiedAt": "2025-06-26T12:51:56"
+  },
+  {
+    "id": 192,
+    "slug": "il-faut-plus-de-15-ans-pour-construire-un-reacteur-cest-trop-lent-pour-lutter-contre-le-changement-climatique",
+    "title": "Il faut plus de 15 ans pour construire un réacteur, c’est trop lent pour lutter contre le changement climatique",
+    "verdict": "Faux",
+    "categories": [
+      "Climat"
+    ],
+    "summaryShort": "Entre 2015 et 2025, la durée médiane de construction d’un réacteur nucléaire dans le monde était de 7 ans et 6 mois.",
+    "detailText": "EPR Finlandais de Olkiluoto - Source : TVO\n\nUne des critiques les plus courantes à propos de l’énergie nucléaire demeure le temps de construction. Et quoi de plus normal lorsque l’on constate que la construction de l’EPR de Flamanville a nécessité près de 17 ans, à peine moins pour l’EPR d’Olkiluoto en Finlande [1].\n\nCombien de temps faut-il pour construire une centrale nucléaire ?\n\nPourtant, en analysant les données récentes de construction, on constate que ces chiffres constituent en réalité bien plus une exception qu’une norme. En effet, la durée médiane de construction d’un réacteur nucléaire était, au cours de la décennie 2015-2025, de 7 ans et 6 mois. Durant la décennie 2005-2015, ce chiffre était même descendu à 6 ans [2]. D’aucuns diront que ce chiffre est grandement tiré vers le bas par la Chine, qui enchaîne les inaugurations de réacteurs souvent construits en temps record. Les Occidentaux, quant à eux, ne seraient plus capables de construire des réacteurs aussi rapidement.\n\nS’il est indéniable que la Chine est en tête du classement du nombre de réacteurs construits chaque année et que les vitesses de construction chinoises forcent l’admiration [3], certains pays occidentaux sont parvenus à construire des réacteurs de génération III+ bien plus rapidement que les 17 ans de l’EPR de Flamanville. Les États-Unis ont réussi à construire deux réacteurs AP1000 à Vogtle en dix ans [4], tandis que, de leur côté, les Émirats arabes unis ont mis en service quatre réacteurs coréens APR-1400 à Barakah, le temps de construction de chacun d’entre eux ayant été inférieur à 10 ans [5].\n\nCette fiche a été sélectionnée pour apporter un éclairage sur la vision du nucléaire présentée dans le film Rembrandt.",
+    "sources": [
+      "[1] Raccordement au réseau EPR Flamanville, Connaissance des énergies,https://www.connaissancedesenergies.org/afp/lepr-de-flamanville-raccorde-au-reseau-electrique-une-premiere-en-france-depuis-25-ans-241221",
+      "[2] Durée de construction d’un réacteur nucléaire, Boston University,https://visualizingenergy.org/global-nuclear-reactor-construction-starts-and-duration-1949-2023/",
+      "[3] Chinese nuclear innovation, Information technology & Innovation foundation,https://www2.itif.org/2024-chinese-nuclear-innovation.pdf",
+      "[4] Vogtle 3, WNA,https://world-nuclear.org/nuclear-reactor-database/details/vogtle-3",
+      "[5] Barakah 1, WNA,https://world-nuclear.org/nuclear-reactor-database/details/Barakah-1"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/il-faut-plus-de-15-ans-pour-construire-un-reacteur-cest-trop-lent-pour-lutter-contre-le-changement-climatique/",
+    "modifiedAt": "2026-09-28T21:10:43"
+  },
+  {
+    "id": 193,
+    "slug": "larret-du-nucleaire-en-allemagne-na-pas-augmente-les-emissions-de-co%e2%82%82",
+    "title": "L’arrêt du nucléaire en Allemagne n’a pas augmenté les émissions de CO₂",
+    "verdict": "Trompeur",
+    "categories": [
+      "Climat"
+    ],
+    "summaryShort": "Les études les plus complètes sur le sujet sont formelles, la poursuite de l’exploitation des centrales nucléaires aurait permis de réduire les émissions de CO₂ allemandes de plusieurs dizaines de millions de tonnes chaque année. En gardant en tête que l’empreinte carbone, pour un passager, d’un vol Paris-New York est d’environ 1,5 tonnes de CO₂.",
+    "detailText": "Une sortie accélérée après l’accident de Fukushima\n\nAprès l’accident de Fukushima-Daiichi, l’Allemagne a décidé d’accélérer sa sortie du nucléaire. La capacité nucléaire installée dans le pays est ainsi passée de 21,5 GW en 2010 à zéro, 15 ans plus tard [1].\n\nCarte des centrales nucléaires allemandes avec leur année de fermeture\n\nGrâce au déploiement massif d’énergies renouvelables et à la transition d’un rôle historique d’exportateur net d’électricité vers une situation structurelle d’importateur, l’Allemagne est néanmoins parvenue à réduire dans le même temps les émissions de CO₂ de son secteur électrique [2]. L’Allemagne demeure toutefois l’un des pays ayant le facteur d’émission (nombre de grammes de CO₂ émis par kWh produit) le plus élevé d’Europe [3].\n\nEt si l’Allemagne avait conservé ses centrales nucléaires ?\n\nLa véritable question est donc la suivante : quelle quantité totale d’émissions de CO₂ aurait pu être évitée si l’Allemagne avait prolongé l’exploitation de ses centrales nucléaires ? La plupart des études s’accordent à dire que cela représente plusieurs dizaines de millions de tonnes de CO₂ évitées chaque année. Une étude économique, portant sur la période 2012-2019 et publiée dans un journal à comité de lecture, estime par exemple que la fermeture des centrales nucléaires a généré 26 MtCO₂ d’émissions supplémentaires par an, soit l’équivalent de 15 millions de vols aller-retour Paris – New York [4].\n\nEn outre, la combustion des énergies fossiles a un impact significatif sur la qualité de l’air. La même étude estime que la décision de sortie du nucléaire en Allemagne a causé près de 800 décès supplémentaires chaque année entre 2012 et 2019 par rapport au scénario contrefactuel de maintien des capacités nucléaires [4].\n\nEn conclusion, si l’Allemagne demeure l’un des pays d’Europe émettant le plus de CO2 par kWh produit, l’intégration rapide d’énergies renouvelables au mix électrique a permis de faire décroitre les émissions du secteur électrique allemand. Cependant, un scénario où le nucléaire aurait été maintenu aurait conduit à une baisse encore plus rapide et permis une sortie bien plus précoce du charbon.",
+    "sources": [
+      "[1] Puissance nucléaire installée en Allemagne en 2010, Energy-charts / Fraunhofer Institute,https://energy-charts.info/charts/installed_power/chart.htm?l=fr&c=DE&year=2010&legendItems=dy5",
+      "[2] Emissions de CO₂ du secteur électrique allemand 1990-2024, Energy-charts / Fraunhofer Institute, https://energy-charts.info/charts/co2_emissions/chart.htm?l=fr&c=DE",
+      "[3] Facteurs d’émissions par pays, Our World in Data,https://ourworldindata.org/grapher/carbon-intensity-electricity?time=2023",
+      "[4] The Private and External Costs of Germany’s Nuclear Phase-Out, Journal of the European Economic Association,https://eprints.lse.ac.uk/113634/1/The_Private_and_External_Costs.pdf (p.40)"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/larret-du-nucleaire-en-allemagne-na-pas-augmente-les-emissions-de-co%e2%82%82/",
+    "modifiedAt": "2025-06-30T21:04:45"
+  },
+  {
+    "id": 194,
+    "slug": "le-nucleaire-nest-pas-une-energie-bas-carbone",
+    "title": "Le nucléaire n’est pas une énergie bas carbone",
+    "verdict": "Faux",
+    "categories": [
+      "Climat"
+    ],
+    "summaryShort": "Le nucléaire est une énergie bas carbone. En comparaison avec les énergies fossiles, les émissions de CO₂ liées au nucléaire sont très faibles, similaires à celles des énergies renouvelables comme l’éolien et le solaire.",
+    "detailText": "Le nucléaire est bien une énergie bas carbone, car les émissions de gaz à effet de serre associées à la production d'électricité nucléaire sont très faibles. Les émissions de CO₂ du nucléaire proviennent principalement des étapes de construction des centrales, d’extraction et d’enrichissement de l'uranium [1], mais elles restent inférieures de plusieurs ordres de grandeur à celles des énergies fossiles (charbon, gaz, pétrole) et comparables à celles des énergies renouvelables.\n\nLe nucléaire français: référence mondiale en terme d’émission\n\nLe 5ᵉ rapport du Groupe d'experts intergouvernemental sur l'évolution du climat (GIEC) évalue le facteur d’émission médian du nucléaire à 12 g CO₂/kWh [2]. En France, l’ADEME utilise le facteur d’émission de 3,7 g CO₂/kWh, chiffre déterminé par EDF grâce à une analyse du cycle de vie du parc nucléaire français [1]. Ce chiffre particulièrement bas s’explique par l’utilisation d’électricité décarbonée lors des étapes de traitement et d’enrichissement de l’uranium.\n\nQuelques ordres de grandeur\n\nÀ titre de comparaison, les facteurs médians d’émission du solaire photovoltaïque et de l’éolien sont respectivement égaux à 44 g CO₂/kWh et 14 g CO₂/kWh. A mettre en perspective avec ceux de la production électrique issue de gaz naturel et ou de charbon, respectivement de 418 et 1060 g CO₂/kWh [3].\n\nSource : ADEME base empreinte V23.5",
+    "sources": [
+      "[1] Synthèse analyse cycle de vie, EDF,https://www.edf.fr/sites/groupe/files/2022-08/edfgroup_acv-4_synthese-etude_20220823.pdf p.28",
+      "[2] Annexe III Technology-specific Cost and Performance Parameters, GIEC,https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf p.7",
+      "[3] Base Empreinte, ADEME,https://base-empreinte.ademe.fr/donnees/jeu-donnees"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/le-nucleaire-nest-pas-une-energie-bas-carbone/",
+    "modifiedAt": "2025-06-30T21:03:15"
+  },
+  {
+    "id": 206,
+    "slug": "le-chauffage-electrique-conduit-a-des-emissions-de-co%e2%82%82-plus-importantes-que-le-chauffage-au-gaz",
+    "title": "Le chauffage électrique conduit à des émissions de CO₂ plus importantes que le chauffage au gaz",
+    "verdict": "Faux",
+    "categories": [
+      "Climat"
+    ],
+    "summaryShort": "L’électrification du chauffage, bien que controversée, présente en France des facteurs d’émission de CO2 nettement inférieurs à ceux du chauffage au gaz, environ 80 gCO2e/kWh selon les méthodes de calculs recommandées par l’ADEME, contre 180 à 210 gCO2e/kWh pour le gaz.",
+    "detailText": "Différentes méthodes de calculs\n\nLa pertinence de l’électrification du chauffage est régulièrement un sujet de controverse, notamment lors de l’élaboration des réglementations pour la construction de bâtiments neufs. Plusieurs méthodes de calcul coexistent concernant le calcul du facteur d’émission du chauffage : saisonnalisée ou mensualisée par usage, incrémentale, marginale... Chacune ne fournissant pas forcément les mêmes informations et ne répondant pas aux mêmes objectifs [1].\n\nAujourd’hui, l’ADEME recommande l’usage de la méthode mensualisée par usage lors de l’élaboration de bilans carbone et la méthode incrémentale pour le pilotage des politiques publiques. Dans une note publiée par l’ADEME en 2020, l’agence évalue à 79 gCO2e/kWh le facteur d’émission du chauffage électrique en utilisant la méthode mensualisée par usage, soit un facteur d’émission bien inférieur à celui du kWh de gaz brûlé dans une chaudière (de 180 gCO2e/kWh à 210 gCO2e/kWh) [1]. Le facteur d’émission par méthode incrémentale a, quant à lui, été quantifié par une étude conjointe de RTE et de l’ADEME à 80 gCO2e/kWh. L’étude souligne toutefois la grande incertitude entourant ce chiffre en raison des hypothèses nécessaires pour le calculer [1].\n\nUn usage fautif de la méthode marginale\n\nLes facteurs d’émission élevés parfois évoqués par certaines associations ou dans la presse reposent sur une application douteuse de la méthode marginale. La méthode marginale consiste à calculer le facteur d’émission à partir de la dernière centrale appelée sur le réseau (c’est-à-dire celle aux coûts variables les plus élevés). L’erreur consiste alors à penser que la centrale marginale lors de l’utilisation du chauffage électrique est systématiquement une centrale thermique fossile. En réalité, une étude du cabinet Carbone 4 sur les années 2018-2019 souligne : « Contrairement aux idées reçues, le charbon, gaz et fioul réunis atteignent difficilement les 15 % de marginalité. » Elle aboutit ainsi à un facteur d’émission de 150 gCO2e/kWh, bien loin des 500 gCO2e/kWh parfois évoqué [2]. On notera également que l’utilisation de cette méthode n’est pas recommandée par l’ADEME pour évaluer l’impact climatique du chauffage électrique.",
+    "sources": [
+      "[1] Positionnement de l’ADEME sur le calcul du contenu CO2 de l’électricité, cas du chauffage électrique, ADEME,https://librairie.ademe.fr/ged/84/fiche-technique-ademe-contenu-co2-electricite-2020-v2.pdf",
+      "[2] CHAUFFAGE ÉLECTRIQUE EN FRANCE : Une bonne idée pour le climat ?, Carbone 4, https://www.carbone4.com/publication-chauffage-electrique-climat"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/le-chauffage-electrique-conduit-a-des-emissions-de-co%e2%82%82-plus-importantes-que-le-chauffage-au-gaz/",
+    "modifiedAt": "2026-03-26T12:51:05"
+  },
+  {
+    "id": 270,
+    "slug": "le-giec-a-montre-que-leolien-et-le-photovoltaique-ont-un-potentiel-bien-superieur-au-nucleaire-sur-la-baisse-demissions-de-co2",
+    "title": "Le GIEC a montré que l’éolien et le photovoltaïque ont un potentiel bien supérieur au nucléaire sur la baisse d’émissions de CO2",
+    "verdict": "Trompeur",
+    "categories": [
+      "Climat"
+    ],
+    "summaryShort": "Les évaluations du GIEC montrent que la réduction des émissions repose davantage sur les énergies renouvelables que sur le nucléaire. Toutefois, la plupart des scénarios compilés par le GIEC font l’hypothèse d’un important accroissement de la production nucléaire d’ici 2050.",
+    "detailText": "Renouvelables et nucléaires : des énergies décarbonées\n\nBien qu’il soit à la mode d’opposer les énergies renouvelables et le nucléaire, ces sources de production électrique partagent un point commun essentiel : elles sont bas-carbone. Le GIEC évalue, pour chacune d’elles, un facteur d’émission médian [1] :\n\n- Nucléaire : 12 g CO₂eq/kWh\n\n- Éolien terrestre : 11 g CO₂eq/kWh\n\n- Éolien en mer : 12 g CO₂eq/kWh\n\n- Photovoltaïque : 41-48 g CO₂eq/kWh\n\nNéanmoins, toutes ces sources d’énergie n’ont pas le même potentiel de déploiement, que ce soit pour des raisons économiques, géographiques ou politiques. Le GIEC fournit dans son rapport Global Warming of 1.5°C [2] une estimation du potentiel de réduction des émissions de CO₂ pour chacune d’elles entre 2019 et 2030.\n\nestimation du potentiel de réduction des émissions de CO₂ - Giec Global Warming of 1.5°C\n\nLa lecture de cette infographie doit être faite en gardant à l’esprit qu’il s’agit d’une projection à l’échelle mondiale, alors que les réalités locales peuvent être très différentes. De plus, cette projection s’étend sur une période relativement courte (10 ans), ce qui peut être insuffisant pour le développement de certaines infrastructures, notamment les centrales nucléaires ou les barrages hydroélectriques, qui nécessitent souvent plus de dix ans entre la prise de décision de construction et le début du fonctionnement commercial.\n\nExpansion du nucléaire dans la plupart des scénarios\n\nLe fait que le GIEC lui attribue un potentiel plus faible à court terme ne signifie pas que la production nucléaire est vouée à disparaître: en effet, les scénarios du GIEC indiquent en moyenne un doublement de la production d’électricité d’origine nucléaire d’ici 2050 [4].\n\nEn résumé, le GIEC reconnaît effectivement le grand potentiel des énergies renouvelables quant à la décarbonation de nos sociétés. Il serait cependant réducteur d’ignorer que ce même rapport souligne également la capacité du nucléaire à produire de l’électricité bas-carbone tout en ayant une faible emprise au sol et un impact sur les vies humaines comparable à celui des énergies renouvelables [5].",
+    "sources": [
+      "[1] Annexe III: Technology-specific Cost and Performance Parameters, GIEC,https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf (Table A.III.2)",
+      "[2] Climate Change 2023: Synthesis Report, GIEC,https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_LongerReport.pdf (p.69)",
+      "[3] Global Warming of 1.5°C IPCC Special Report, GIEC,https://www.ipcc.ch/site/assets/uploads/sites/2/2022/06/SR15_Full_Report_LR.pdf (Table 2.6)",
+      "[4] Sixth Assessment Report : Working group III Chapter 6 : Energy system, GIEC,https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter06.pdf (p.639-640)",
+      "[5] Sixth Assessment Report : Working group III Chapter 6 : Energy system, GIEC,https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter06.pdf (p.640-641)"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/le-giec-a-montre-que-leolien-et-le-photovoltaique-ont-un-potentiel-bien-superieur-au-nucleaire-sur-la-baisse-demissions-de-co2/",
+    "modifiedAt": "2025-06-30T20:56:56"
+  },
+  {
+    "id": 271,
+    "slug": "edf-a-une-dette-colossale-et-ne-pourra-jamais-financer-la-construction-dun-nouveau-parc-nucleaire",
+    "title": "EDF a une dette colossale et ne pourra jamais financer la construction d’un nouveau parc nucléaire",
+    "verdict": "Incomplet",
+    "categories": [
+      "Coûts et financement"
+    ],
+    "summaryShort": "Il est vrai qu’en l’état de la situation financière d’EDF, il est peu probable que le nouveau parc nucléaire puisse reposer uniquement sur les finances de l’entreprise. Néanmoins, l’usage de schémas de financements déjà utilisés dans d’autres pays européens pourrait permettre la construction d’un nouveau parc nucléaire.",
+    "detailText": "EDF est effectivement confrontée à une dette importante, estimée à environ 54 milliards d'euros en juillet 2024 [1]. Cependant, cela ne signifie absolument pas qu’il lui soit impossible de construire un nouveau parc nucléaire.\n\nDe nouveaux mécanismes de financement\n\nLa construction de nouvelles centrales nucléaires pourrait être financée à travers différents mécanismes : CfD (contract for difference), prêt à taux zéro ou extension de modèles utilisés pour d’autres types d’infrastructures publiques. La prise de participations par des énergéticiens de pays frontaliers pourrait également constituer une option, ce schéma ayant déjà été utilisé lors de la construction du parc historique [2]. Outre le fait que ces schémas de financement permettent de réduire le risque de construction pour l’entreprise porteuse du projet, ce nouveau partage des risques peut également permettre un abaissement du coût final payé par les consommateurs d’électricité.\n\nChantier d’Hinkley Point C au Royaume-Uni, qui a fait l’objet d’un accord de CfD - Source : EDF\n\nC’est notamment cela qui a poussé le Royaume-Uni à transposer le modèle « Base actifs régulés », déjà utilisé pour le financement de certaines grandes infrastructures, au projet d’EPR de Sizewell C. Enfin, la construction d'un nouveau parc nucléaire s’étendra sur au moins 15 ans, ce qui permet d'étaler les besoins d’investissement dans le temps [2].\n\nAvec le soutien de l'État français et l’usage de schémas de financement déjà éprouvés ou innovants, la construction d’un nouveau parc est donc tout à fait envisageable.",
+    "sources": [
+      "[1] Résultats financiers semestriels juil.2024, EDF,https://www.edf.fr/sites/groupe/files/2024-07/2024-07-26-resultats-semestriels-cp.pdf",
+      "[2] Etude Financement du nouveau parc, SFEN,https://www.sfen.org/app/uploads/2022/10/Etude-financement-Sfen-MAJ-oct-2022.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/edf-a-une-dette-colossale-et-ne-pourra-jamais-financer-la-construction-dun-nouveau-parc-nucleaire/",
+    "modifiedAt": "2025-06-30T20:54:03"
+  },
+  {
+    "id": 276,
+    "slug": "le-nucleaire-est-desormais-beaucoup-plus-cher-que-le-solaire-et-leolien",
+    "title": "Le nucléaire est désormais beaucoup plus cher que le solaire et l’éolien",
+    "verdict": "Trompeur",
+    "categories": [
+      "Coûts et financement"
+    ],
+    "summaryShort": "Si les coûts de production de l'éolien et du solaire ont effectivement beaucoup baissé, il faut néanmoins également prendre en compte les coûts d’intégration de ces sources électriques dans le réseau. Les études menées par RTE tendent à montrer qu’un mix de production comportant du nucléaire demeure moins coûteux dans le contexte français.",
+    "detailText": "Les coûts des énergies solaire et éolienne ont considérablement diminué au cours des dernières années, principalement en raison des progrès techniques et de l'augmentation de la production à grande échelle. En sortie du parc de production, ils se comparent donc favorablement à ceux du nouveau nucléaire [1]. Par exemple, entre 2010 et 2020, le coût de l'énergie solaire photovoltaïque a diminué de près de 90 % et celui de l'éolien terrestre de 56 %, selon l’Agence internationale pour les énergies renouvelables [2].\n\nUne comparaison souvent incomplète\n\nPlusieurs facteurs doivent être pris en compte lors de la comparaison des coûts entre ces sources d'énergie et l'électricité nucléaire. Premièrement, le nucléaire présente l'avantage d'avoir une production d'électricité constante, contrairement à l'éolien et au solaire, qui dépendent des conditions météorologiques. Cela signifie que le nucléaire peut fournir une base stable et fiable pour le réseau électrique. De plus, même si le coût de construction des nouvelles centrales nucléaires a augmenté, notamment en raison des réglementations de sécurité plus strictes et des retards de construction (comme dans le cas de l'EPR de Flamanville), les coûts de fonctionnement et de maintenance des centrales nucléaires existantes restent compétitifs par rapport aux autres sources d'énergie électrique [3].\n\nRenouvelables et réseaux électriques\n\nFinalement, les différentes technologies de production d’électricité conduisent à des besoins de flexibilité et d’investissement dans les infrastructures de réseaux très différents. Cela explique pourquoi il n’est pas forcément pertinent de comparer les coûts bruts en sortie d’éolienne ou de centrale nucléaire pour avoir une idée du coût final pour le consommateur. Aujourd’hui, les études cherchent à évaluer le coût des différentes solutions en incluant le « coût système », car c’est celui-ci qui sera à terme répercuté sur le consommateur [4]. Une étude de l’Agence de l’Energie Nucléaire de l’OCDE a trouvé qu’au-delà d’un taux de pénétration d’environ 30%, les énergies dites intermittentes (solaire, éolienne) augmentent les coûts système, avec en plus un impact négatif sur la stabilité du marché d’électricité [5].",
+    "sources": [
+      "[1] LCOE + Report v.16 (US), Lazard,https://www.lazard.com/media/typdgxmm/lazards-lcoeplus-april-2023.pdf",
+      "[2] Les coûts de production de l’électricité de sources renouvelables en 2020, IRENA,https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2021/Jun/IRENA_Power_Generation_Costs_2020_Summary_FR.pdf",
+      "[3] LCOE comparaison, IAEA,https://iea.blob.core.windows.net/assets/ae17da3d-e8a5-4163-a3ec-2e6fb0b5677d/Projected-Costs-of-Generating-Electricity-2020.pdf (p.46)",
+      "[4] Futurs énergétiques 2050 : Analyse économique, RTE,https://assets.rte-france.com/prod/public/2022-06/FE2050%20_Rapport%20complet_11.pdf (p.1-2)",
+      "[5] The Costs of Decarbonisation: System Costs with High Shares of Nuclear and Renewables\n\nhttps://www.oecd-nea.org/jcms/pl_15000/the-costs-of-decarbonisation-system-costs-with-high-shares-of-nuclear-and-renewables"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/le-nucleaire-est-desormais-beaucoup-plus-cher-que-le-solaire-et-leolien/",
+    "modifiedAt": "2025-06-30T20:51:31"
+  },
+  {
+    "id": 277,
+    "slug": "le-cout-de-lepr-de-flamanville-est-passe-de-3-a-20-milliards-deuros",
+    "title": "Le coût de l’EPR de Flamanville est passé de 3 à 20 milliards d’euros",
+    "verdict": "Vrai",
+    "categories": [
+      "Coûts et financement"
+    ],
+    "summaryShort": "L’EPR a en effet coûté considérablement plus que ce qui était initialement prévu par EDF. Cela s’explique par des estimations initiales peu réalistes et la perte d’expérience de l’ensemble de la filière, après plus de vingt ans de “stop and go” politiques sans construction neuve. C’est également dû à la complexification de la réglementation nucléaire et environnementale, ainsi qu’à son évolution au cours du chantier. D’un point de vue financier, l’ensemble de ces raisons a entraîné des retards importants, augmentant le coût de la dette et les intérêts intercalaires.",
+    "detailText": "Le coût de construction de l’EPR de Flamanville était initialement évalué à 3,3 milliards d’euros (de 2015), et les dernières publications d’EDF tendent à montrer que le coût de construction se situe autour de 13,2 milliards d’euros (de 2015) [1].\n\nEPR de Flamanville (au premier plan) - Source : EDF\n\nSi l’on considère le coût total de l’EPR en incluant les coûts financiers et les coûts de maîtrise d’ouvrage, on atteint un montant total de 20,4 milliards d’euros de 2015, soit 23,7 milliards en 2023 [1]. Diverses raisons expliquent cette envolée des coûts [2] :\n\n- Retards : La construction de l'EPR a pris beaucoup plus de temps que prévu en raison de la perte d’expérience de l’ensemble de la filière nucléaire, après plus de 20 ans sans construction neuve, une conception et une fabrication plus complexes pour répondre aux évolutions de la réglementation nucléaire et environnementale, y compris en cours de chantier, et diverses difficultés techniques classiques pour un prototype. Le rapport Folz [3] considère également que les hypothèses de coûts et de délais d’EDF étaient irréalistes et l’organisation industrielle inadaptée et insuffisamment préparée. Ces retards ont entraîné des coûts supplémentaires liés à la gestion du chantier, au maintien des équipes sur place, et aux reprises de travaux rendues nécessaires par les difficultés rencontrées (génie civil, problématique des soudures du circuit secondaire principal, équipements à modifier…) .\n\n- Modifications de conception : Au cours de la construction, certaines modifications ont été nécessaires pour répondre aux nouvelles exigences de sûreté et de régulation, ou du fait de problèmes rencontrés lors de la fabrication d’équipements et en construction, entraînant des délais et des coûts supplémentaires.\n\n- Frais financiers : Comme pour tout projet de grande envergure, les retards ont engendré des coûts financiers. En effet, l’investissement réalisé par EDF étant financé principalement par des emprunts, les intérêts accumulés sur ces derniers augmentent le coût total du projet de manière très significative. Les 23,7 milliards d'euros (base 2023) évoqués incluent entre 4 et 5 milliards d’euros de frais financiers [1].\n\nL’augmentation des coûts de l'EPR de Flamanville est en partie due à des circonstances spécifiques. Les nombreuses leçons tirées de ce projet permettront sans doute d'améliorer la gestion et la réalisation de futurs projets nucléaires.",
+    "sources": [
+      "[1] La filière EPR : une dynamique nouvelle, des risques persistants, Cour des comptes,https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants_0.pdf p.27",
+      "[2] Comment expliquer le retard et le surcoût de l’EPR de Flamanville, Connaissance des énergies,https://www.connaissancedesenergies.org/questions-et-reponses-energies/comment-expliquer-le-retard-et-le-surcout-de-lepr-de-flamanville",
+      "[3] Rapport Folz, Jean-Martin Folz,https://minefi.hosting.augure.com/Augure_Minefi/r/ContenuEnLigne/Download?id=104AF2DA-FA4D-4BED-B666-4D582E2C7A8A&filename=1505%20-Rapport%20Flamanville%20pdf.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/le-cout-de-lepr-de-flamanville-est-passe-de-3-a-20-milliards-deuros/",
+    "modifiedAt": "2025-08-09T17:08:24"
+  },
+  {
+    "id": 278,
+    "slug": "la-poursuite-du-programme-nucleaire-est-uniquement-le-fruit-dinterets-economiques",
+    "title": "La poursuite du programme nucléaire est uniquement le fruit d’intérêts économiques",
+    "verdict": "Biaisé",
+    "categories": [
+      "Coûts et financement"
+    ],
+    "summaryShort": "La filière nucléaire française génère des centaines de milliers d’emplois et mobilise plusieurs milliers d’entreprises, représentant ainsi un enjeu économique majeur. Sa relance ne repose toutefois pas uniquement sur cet aspect, mais aussi sur ses nombreux atouts : faible empreinte carbone, souveraineté énergétique, emprise au sol limitée …",
+    "detailText": "Il est tout à fait légitime de s'interroger sur le bien-fondé du programme de relance du nucléaire en France. S'agit-il véritablement d'un projet allant dans le sens du bien commun ou seulement du fruit de quelques intérêts privés ?\n\nUn enjeu économique majeur pour la France\n\nLa filière nucléaire représente un enjeu économique majeur pour la France. Les chiffres du secteur sont d’ailleurs assez éloquents : 220 000 emplois directs et indirects, plus de 3 000 entreprises mobilisées et un chiffre d’affaires de plus de 47,5 milliards d’euros [1]. Il faut toutefois reconnaître que les plus grandes entreprises ou organismes du secteur, tels qu’EDF, Orano ou le Commissariat aux énergies alternatives et à l’énergie atomique (CEA), sont publics, ce qui constitue une exception dans le paysage industriel français.\n\nDe nombreux autres atouts\n\nCependant, les motivations pour poursuivre le programme nucléaire ne se limitent pas aux seuls enjeux économiques. Le nucléaire présente plusieurs avantages en matière de production d'énergie. Tout d’abord, l’énergie nucléaire est bas carbone : le GIEC estime son facteur d’émission à 12 gCO₂/kWh [2], un chiffre descendant même à 3,7 gCO₂/kWh en France [3]. De plus, les réacteurs nucléaires permettent une production d’électricité stable et prévisible, contrairement aux énergies renouvelables intermittentes comme l'éolien et le solaire. Enfin, l’utilisation de l’énergie nucléaire permet de réduire la dépendance aux importations d’énergies fossiles, contribuant ainsi à la sécurité énergétique et à la diversification du mix énergétique.\n\nEn somme, si les intérêts économiques constituent un facteur dans la poursuite du programme nucléaire, ils ne sont pas les seuls. Les considérations environnementales et énergétiques jouent également un rôle clé dans la décision de maintenir et développer cette filière.",
+    "sources": [
+      "[1] Chiffres économiques de la filière nucléaire, Direction générale des entreprises,https://www.entreprises.gouv.fr/secteurs-dactivite/industrie/les-comites-strategiques-de-filiere/la-filiere-nucleaire",
+      "[2] Contribution of Working Group III to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change, GIEC,https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_full.pdf (p.1335)",
+      "[3] Base empreinte, ADEME,https://base-empreinte.ademe.fr/"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/la-poursuite-du-programme-nucleaire-est-uniquement-le-fruit-dinterets-economiques/",
+    "modifiedAt": "2025-07-17T18:16:37"
+  },
+  {
+    "id": 279,
+    "slug": "le-prive-ne-veut-plus-investir-dans-le-nucleaire",
+    "title": "Le privé ne veut plus investir dans le nucléaire",
+    "verdict": "Incomplet",
+    "categories": [
+      "Coûts et financement"
+    ],
+    "summaryShort": "Si peu d’entreprises privées ont investi dans la construction de nouveaux réacteurs ces dernières années, ces dernières sont néanmoins restées très actives dans l’exploitation de réacteurs existants. On assiste néanmoins à un nouvel engagement des acteurs privés ces dernières années, notamment dans le secteur des Small Modular Reactors (SMR).",
+    "detailText": "On ne peut pas nier que rares ont été les entreprises privées à se lancer dans la construction de nouvelles centrales nucléaires durant les deux dernières décennies. La construction des réacteurs Vogtle 3 & 4 demeure le projet entièrement privé le plus important de la dernière décennie [1]. Que ce soit en Europe ou aux États-Unis, il serait néanmoins faux de dire que les entreprises privées se sont retirées de l’industrie électronucléaire.\n\nDes entreprises privées toujours très actives dans l’exploitation de centrales\n\nCentrale nucléaire de Tihange en Belgique opérée par Engie - Source : Electrabel\n\nEn effet, si elles ont boudé l’investissement dans la construction de nouveaux réacteurs, de nombreuses entreprises continuent d’exploiter des centrales nucléaires à travers le monde. La plupart des centrales nucléaires américaines sont, par exemple, exploitées par des entreprises privées. Plus près de nous, Engie, dont le capital est majoritairement privé, exploite plusieurs réacteurs nucléaires en Belgique, et ce, au moins jusqu’en 2035 [2].\n\nUn retournement de situation en cours ?\n\nL’opinion des investisseurs privés concernant l’énergie nucléaire semble néanmoins être en train de changer, et ce, pour au moins trois raisons. Premièrement, les entreprises de Small Modular Reactor promettent de réduire drastiquement l’investissement initial nécessaire à la construction de réacteurs nucléaires, ouvrant ainsi la porte à de nouveaux investisseurs. L’investissement des GAFAM dans de nouveaux projets électronucléaires constitue également un changement majeur, que ce soit pour la construction de SMR ou bien la réouverture de réacteurs nucléaires qui avaient été arrêtés [3].\n\nCentrale nucléaire de Three Mile Island dont le réacteur n°1 a fait l’objet d’un accord en vue de sa réouverture entre Constellation et Microsoft\n\nVers de nouveaux mécanismes de financement ?\n\nFinalement, les banques semblent aujourd’hui plus enclines à financer le secteur nucléaire, comme en témoigne la déclaration conjointe de quatorze grandes banques s’engageant à renforcer leur soutien à la filière électronucléaire [4]. Néanmoins, cette réticence des investisseurs privés à l’égard de l’énergie nucléaire doit nous interroger. Comment attirer des capitaux privés afin de financer la construction de nouvelles centrales nucléaires ?\n\nAujourd’hui, de plus en plus d’États réfléchissent à de nouveaux mécanismes de partage des risques limitant le risque porté par l’investisseur lors de la construction. Cela pourrait permettre de réduire le coût final assumé par le consommateur tout en favorisant l’investissement privé [5].",
+    "sources": [
+      "[1] Vogtle 3 & 4, Georgia Power,https://www.georgiapower.com/about/energy/plants/plant-vogtle/units-3-4.html",
+      "[2] Electrabel centrales nucléaires belges, Engie,https://nuclear.engie-electrabel.be/fr/les-centrales-nucleaires-en-belgique",
+      "[3]Google investment in SMR, Reuters,https://www.reuters.com/technology/artificial-intelligence/google-buy-power-small-modular-nuclear-reactor-company-kairos-ai-needs-2024-10-14/",
+      "[4] 14 major global banks express support to triple nuclear energy, WNA,https://world-nuclear.org/news-and-media/press-statements/14-major-global-banks-and-financial-institutions-express-support-to-triple-nuclear-energy-by-2050-23-september-2024",
+      "[5] Comment financer le renouvellement du parc nucléaire ?, SFEN,https://www.sfen.org/app/uploads/2022/10/Etude-financement-Sfen-MAJ-oct-2022.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/le-prive-ne-veut-plus-investir-dans-le-nucleaire/",
+    "modifiedAt": "2025-06-30T20:43:38"
+  },
+  {
+    "id": 313,
+    "slug": "il-nexiste-pas-de-solution-pour-les-dechets-nucleaires",
+    "title": "Il n’existe pas de solution pour les déchets nucléaires",
+    "verdict": "Trompeur",
+    "categories": [
+      "Déchets"
+    ],
+    "summaryShort": "Parmi les six catégories de déchets nucléaires, trois disposent déjà d’une filière de gestion opérationnelle, et le projet CIGEO, actuellement en phase d’autorisation, permettrait de stocker les déchets des deux catégories les plus dangereuses. Des incertitudes demeurent néanmoins quant aux solutions de stockage à adopter pour certaines catégories spécifiques.",
+    "detailText": "Une dangerosité qui décroît avec le temps\n\nLe stockage des déchets radioactifs s’appuie sur un phénomène physique propre aux matières radioactives : la radioactivité de ces matières tend à décroitre au cours du temps. On peut alors classer les déchets en fonction de leur niveau de radioactivité initiale et la vitesse à laquelle ce niveau de radioactivité décroît (on parle de période ou de « demi-vie »). L’Agence nationale pour la gestion des déchets radioactifs (ANDRA) classent les déchets radioactifs en 6 catégories.\n\nDes solutions déjà opérationnelles pour trois catégories de déchets\n\nl’heure actuelle, 3 catégories de déchets possèdent déjà une filière de gestion opérationnelle : les déchets à vie très courte (VTC), les déchets de très faible activité (TFA) et les déchets à faible et moyenne activité à vie très courte (FMA-VC).\n\nLes déchets VTC, principalement issus de la filière médicale, sont gérés par décroissance radioactive sur le site de production, ils sont entreposés sur place de quelques jours à quelques mois jusqu’à ce qu’il puissent rejoindre la filière traditionnelle de gestion des déchets. [2]\n\nLes déchets TFA représenteront le plus grand volume à terme, d’après les scénarios de l’ANDRA. Ces déchets à la radioactivité très faible (en général inférieur à 100 Bq/g) sont stockés en surface dans le Centre industriel de regroupement, d'entreposage et de stockage (Cires), dans l’Aube. Du fait de la saturation du site dans les années à venir et de la grande production de déchets TFA à venir du fait du démantèlement de certaines centrales nucléaires, l’ANDRA étudie désormais le stockage sur les sites de production de ces déchets, mais aussi la revalorisation d’une partie d’entre eux dans les filières conventionnelles. [2]\n\nLes déchets FMA-VC sont stockés en surface dans le Centre de Stockage de la Manche (arrivé à saturation en 1994) et dans le Centre de stockage de l’Aube. Ces déchets sont surveillés jusqu’à ce que leur radioactivité devient négligeable par rapport à la radioactivité naturelle. Sur les sites de stockage de l’Andra, on considère en général que ce niveau est atteint en 300 ans. [2]\n\nUne solution en cours de validation pour les déchets les plus dangereux\n\nLes déchets de HA et de MA-VL concentrent actuellement plus de 99,5 % de la radioactivité des déchets radioactifs inclus dans l’inventaire national de l’ANDRA, mais seulement 2,5 % du volume total [3]. Ces derniers ont vocation à rejoindre après conditionnement un centre de stockage géologique profond creusé dans l’argilite, nommé CIGEO, à la limite entre la Meuse et la Haute-Marne. Les propriétés des matériaux de conditionnement et de l’argilite permettent de s’assurer que même à très long terme, les doses auxquelles seront soumises les populations en surface demeurent négligeables. [2] [4]\n\nCertaines incertitudes demeurent\n\nLes déchets FA-VL constituent une catégorie assez hétérogène regroupant des déchets de la filière électronucléaire et certains déchets industriels. Le stockage à faible profondeur est actuellement étudié par l’ANDRA pour cette catégorie de déchets, qui représente actuellement 5,9 % du volume total de déchets radioactifs de l’inventaire national de l’ANDRA [2] [3].\n\nDes incertitudes demeurent quant à la gestion de certains déchets MA-VL dit “bituminés” dont le conditionnement rend difficile le stockage [5]. Par ailleurs la gestion à long terme du stock d’uranium appauvri, aujourd’hui considéré comme une matière radioactive valorisable et non comme un déchet, est également source de controverse.",
+    "sources": [
+      "[1] Déchets nucléaires, ANDRA,https://www.andra.fr/dechets-radioactifs-fini-les-idees-recues",
+      "[2] Classification des déchets et filières de gestion, ANDRA, https://inventaire.andra.fr/les-matieres-et-dechets-radioactifs/classification-des-dechets-radioactifs-et-filieres-de-gestion",
+      "[3] Essentiel Inventaire National 2024, ANDRA, https://www.andra.fr/sites/default/files/2024-03/ANDRA_Inventaire%20national_Essentiel%202024_V13.pdf",
+      "[4] Plaquette CIGEO 2024, ANDRA, https://www.andra.fr/sites/default/files/2024-01/Andra_Plaquette_Cigeo_MAJ_JANV%202024_V3.pdf (p.11)",
+      "[5] Revue externe sur la gestion des déchets bitumés, PNGMDR, https://www.asn.fr/Media/Files/00-Publications/Rapport-final-revue-dechets-bitumes"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/il-nexiste-pas-de-solution-pour-les-dechets-nucleaires/",
+    "modifiedAt": "2025-07-17T18:13:30"
+  },
+  {
+    "id": 314,
+    "slug": "le-projet-cigeo-nest-pas-correctement-dimensionne",
+    "title": "Le projet CIGEO n’est pas correctement dimensionné",
+    "verdict": "Faux",
+    "categories": [
+      "Déchets"
+    ],
+    "summaryShort": "L’ouvrage nécessaire au stockage des déchets de l’inventaire français de référence occupe une surface de 29 km², alors même que la faisabilité géologique du stockage a été démontrée sur une zone de 250 km². Une hausse de la quantité de déchets à stocker ne met pas en péril la faisabilité du projet.",
+    "detailText": "Le projet CIGEO en bref\n\nLe projet CIGEO vise à créer un site de stockage géologique profond des déchets nucléaires français. Développé par l’Agence nationale pour la gestion des déchets radioactifs (ANDRA), il sera (s’il reçoit l’aval de l’autorité de sûreté nucléaire) situé à cheval sur les départements de la Meuse et de la Haute-Marne. Y seront stockés les déchets de haute activité (HA) et de moyenne activité à vie longue (MA-VL), dans une couche d’argilite dont les caractéristiques géologiques assurent que l’exposition des populations en surface reste négligeable à toutes les échelles de temps. [1]\n\nLe dimensionnement du site\n\nUn des enjeux principaux de ce projet est le dimensionnement du site. Étant donné les incertitudes inévitables concernant la quantité de déchets à stocker, deux inventaires des déchets concernés sont réalisés par l’ANDRA : un inventaire de référence et un inventaire de réserve.\n\nLe volume nécessaire au stockage est supérieur au volume propre des déchets, pour des raisons logistiques mais aussi du fait de la production de chaleur par certains de ces déchets, ce qui nécessite de les espacer dans le stockage.\n\nL’inventaire de référence comprend tous les déchets déjà produits, ceux qui vont l’être par les installations nucléaires existantes, ainsi que les déchets que produiront les réacteurs autorisés mais qui ne fonctionnent pas encore. En fonction de décisions politiques et de la situation économique, la quantité de déchets à stocker pourrait être amenée à varier : ouverture de nouvelles centrales, reclassement de certains déchets, etc.\n\nAdaptabilité\n\nA partir des différents scénarios d’évolution de la filière électronucléaire et son impact sur la quantité de déchets à stocker, l’ANDRA établit un inventaire de réserve [2]. Afin d’obtenir l’autorisation de construire CIGEO, l’ANDRA doit montrer la faisabilité et la sûreté du projet dans le cadre de l’inventaire de référence, mais aussi démontrer qu’il pourra être adapté au cas de l’inventaire de réserve. À terme, si une décision était prise de stocker dans CIGEO des déchets issus de l’inventaire de réserve, une demande d’autorisation spécifique pour les déchets supplémentaires serait déposée par l’ANDRA [2].\n\nQuelques incertitudes\n\nL’IRSN souligne qu’il existe des incertitudes concernant le conditionnement de certains déchets, y compris dans le scénario de référence, et que l’ANDRA devra donc démontrer que le projet pourra s’adapter à ces incertitudes.\n\nL’IRSN relève que les déchets des huit réacteurs EPR2 en option dans la politique énergétique proposée ainsi que les déchets des petits réacteurs SMR en projet ne sont pas pris en compte dans cet inventaire de réserve, mais a souligné mi-2024 que les experts n’ont “pas identifié à ce stade de l’examen…d’élément de connaissances relatives à la géologie qui remette en cause l’adaptabilité de CIGEO\" [3].\n\nPour résumer, la proposition actuelle du projet CIGEO s’inscrit dans une zone d’implantation des ouvrages souterrains (ZIOS) d’environ 29 km², elle-même inscrite dans une zone dite de transposition (ZT) de 250 km² à l’intérieur de laquelle la faisabilité d’un stockage a été démontrée [4]. Du fait de la surface de la zone ZT et de l’adaptabilité du projet CIGEO, une hausse de la quantité de déchets à stocker ne devrait pas être un obstacle au bon déroulement de ce projet.",
+    "sources": [
+      "[1] Plaquette 2024 CIGEO, ANDRA, https://www.andra.fr/sites/default/files/2024-01/Andra_Plaquette_Cigeo_MAJ_JANV%202024_V3.pdf",
+      "[2] Inventaire de référence et inventaire de réserve, ANDRA,https://www.andra.fr/cigeo/les-dechets-destines-cigeo-des-dechets-qui-resteront-tres-dangereux-tres-longtemps",
+      "[3] Rapport demande d’autorisation de création du projet CIGEO, IRSN,https://www.irsn.fr/sites/default/files/2024-06/Rapport-IRSN-2024-00212-Texte-post-GP.pdf",
+      "[4] Dossier d’autorisation de création de l’installation nucléaire de base Cigéo, ANDRA,https://www.andra.fr/sites/default/files/2023-04/Pi%C3%A8ce%2002-Nature%20de%20l%20installation.pdf (p.16 & p.39)"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/le-projet-cigeo-nest-pas-correctement-dimensionne/",
+    "modifiedAt": "2025-07-17T18:13:07"
+  },
+  {
+    "id": 317,
+    "slug": "on-na-commence-a-soccuper-des-dechets-nucleaires-que-recemment",
+    "title": "On n’a commencé à s’occuper des déchets nucléaires que récemment",
+    "verdict": "Faux",
+    "categories": [
+      "Déchets"
+    ],
+    "summaryShort": "La gestion des déchets nucléaires a constitué une préoccupation croissante au fur et à mesure du développement de la filière nucléaire française. Dès 1957, le CEA développait les premiers verres permettant le confinement des radionucléides à haute activité. En 1979, l’État ordonnait la création de l’Agence nationale pour la gestion des déchets radioactifs (ANDRA)",
+    "detailText": "Des recherches dès la fin des années cinquante\n\nLa question des déchets nucléaires a été présente dès le début du programme nucléaire français, comme en témoigne la mise au point par le CEA, en 1957, des premiers verres permettant le confinement des radionucléides (incorporation des déchets dans un verre borosilicate). Après son passage à l’échelle semi-industrielle en 1969, ce procédé est progressivement devenu la référence mondiale en matière de gestion des déchets de haute activité [1].\n\nVerre développé par le CEA dans le cadre de la gestion des déchets - Source: CEA\n\nApparition d’un cadre réglementaire dès la fin des années 70\n\nLa recherche de solutions concernant les déchets nucléaires ne s’est pas uniquement concentrée sur l’aspect technique du sujet. La France a également été pionnière en matière de politique publique de gestion des déchets nucléaires. L'Agence nationale pour la gestion des déchets radioactifs (Andra) a ainsi été créée en 1979, d’abord en tant qu’organisme interne au CEA, avant que le Parlement ne décide, en 1991, d’en faire une agence publique indépendante [2]. Depuis sa création, l'Andra travaille à la mise en place de solutions pour la gestion et le stockage des différents types de déchets nucléaires. Pour les déchets HA, la solution de référence depuis le début a été le stockage profond en couche géologique.\n\nhttps://www.youtube.com/watch?v=PM8LXPdsYss\n\nVidéo histoire de l'Andra\n\nDéveloppement du projet CIGEO\n\nElle assure aujourd’hui la surveillance et le contrôle de plusieurs sites de stockage et pilote le développement du projet CIGEO [3]. Ce projet, actuellement à l’étude, vise à créer un centre de stockage géologique profond dans la région de Bure (Meuse/Meurthe-et-Moselle), à environ 500 mètres sous terre, au sein d’une couche d’argilite sélectionnée pour ses propriétés particulières. L'Andra a déposé, en 2023, une demande d’autorisation de création de l’installation CIGEO. Si le projet est approuvé, l’exploitation industrielle du site devrait débuter en 2035 [4]. La France s’est également dotée, en 2006, d’une loi sur la gestion durable des matières et déchets radioactifs qui encadre la gestion des déchets nucléaires et fixe des objectifs en matière de recherche et de développement, renforçant ainsi considérablement le cadre législatif des missions de l’Andra [5].\n\nEn résumé, la gestion des déchets nucléaires a été une préoccupation constante depuis le début du programme nucléaire français. La France s’est donc progressivement dotée d’un cadre législatif encadrant le stockage de ces déchets, tout en poursuivant en parallèle des études scientifiques sur le sujet.",
+    "sources": [
+      "[1] Le conditionnement : un point fort pour la gestion des déchets nucléaires , CEA,https://www.cea.fr/Pages/domaines-recherche/energies/energie-nucleaire/conditionnement-dechets-nucleaires.aspx?Type=Chapitre&numero=7",
+      "[2] Histoire de l’ANDRA, ANDRA,https://www.andra.fr/nous-connaitre/histoire",
+      "[3] Mission de l’ANDRA, ANDRA,https://www.andra.fr/nos-expertises/prendre-en-charge-les-dechets-radioactifs-francais",
+      "[4] Les grandes étapes de CIGEO, Ministère de la transition écologique,https://www.cigeo.gouv.fr/cigeo-les-grandes-etapes-139",
+      "[5] Cadre législatif, ANDRA,https://www.andra.fr/nous-connaitre/cadre-legislatif"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/on-na-commence-a-soccuper-des-dechets-nucleaires-que-recemment/",
+    "modifiedAt": "2025-06-26T12:38:27"
+  },
+  {
+    "id": 320,
+    "slug": "il-ny-a-pas-assez-duranium-pour-alimenter-les-futurs-reacteurs-nucleaires",
+    "title": "Il n’y a pas assez d’uranium pour alimenter les futurs réacteurs nucléaires",
+    "verdict": "Faux",
+    "categories": [
+      "Uranium"
+    ],
+    "summaryShort": "En l’état des connaissances actuelles, les ressources en uranium accessibles à des prix raisonnables constituent plus de 130 ans de consommation au rythme actuel. La découverte de nouveaux gisements et l’avènement de réacteurs de IVème génération pourraient largement repousser cette échéance.",
+    "detailText": "130 ans de ressources\n\nD’après les estimations de l'Agence internationale de l'énergie atomique (AIEA) et de l'Organisation de coopération et de développement économiques (OCDE), les ressources en uranium accessibles à un coût inférieur à 100 USD/lb U₃O₈ sont suffisantes pour alimenter les réacteurs nucléaires actuels pendant environ 130 ans au rythme de consommation actuel [1]. À titre de comparaison, les contrats de vente à long terme fixaient le prix de la livre d’uranium à 80 dollars en janvier 2025 [2].\n\nLes perspectives à très long terme\n\nRéacteur à neutrons rapides Superphénix en Isère\n\nToutefois, ces ressources pourraient être amenées à augmenter, que ce soit grâce à la découverte de nouveaux gisements ou à l’amélioration des techniques d’extraction. En plus, un des plus grands espoirs concernant les ressources en uranium ne se situe pas tant du côté de la production que de celui de la consommation. En effet, l’avènement de réacteurs à neutrons rapides à l’échelle industrielle pourrait permettre de réduire d’un facteur 60 la consommation d’uranium. Les ressources actuelles d’uranium pourraient alors permettre d’alimenter un grand parc de réacteurs à neutrons rapides durant des milliers d’années [3].\n\nFinalement, l’une des dernières façons dont la filière pourrait chercher à dépasser la limite due aux ressources en uranium serait l’utilisation du thorium. Cette filière présente néanmoins de nombreux défis : propriétés atomiques différentes de celles de l’uranium, extraction plus coûteuse et plus complexe, bien que le thorium soit plus abondant dans la croûte terrestre que l’uranium… [4]",
+    "sources": [
+      "[1] Uranium ressources production and demand, OECD & IEAE,https://www.oecd-nea.org/upload/docs/application/pdf/2023-04/7634_uranium_-_resources_production_and_demand_2022.pdf",
+      "[2] Uranium Price, Cameco,https://www.cameco.com/invest/markets/uranium-price",
+      "[3] Réacteur à neutron rapide et pénurie d’uranium, SFEN,https://www.sfen.org/vos-questions/y-a-t-il-un-risque-de-penurie-duranium-dans-le-monde/",
+      "[4] Thorium et nucléaire, IAEA,https://www.iaea.org/fr/newscenter/news/role-du-thorium-dans-le-nucleaire"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/il-ny-a-pas-assez-duranium-pour-alimenter-les-futurs-reacteurs-nucleaires/",
+    "modifiedAt": "2025-08-20T16:39:41"
+  },
+  {
+    "id": 323,
+    "slug": "il-ny-a-pas-de-seuil-en-dessous-duquel-les-radiations-ne-sont-pas-dommageables",
+    "title": "Il n’y a pas de seuil en dessous duquel les radiations ne sont pas dommageables.",
+    "verdict": "Incomplet",
+    "categories": [
+      "Santé"
+    ],
+    "summaryShort": "Les effets sanitaires associés à l’exposition aux faibles doses de radioactivité restent controversés. Les effets des faibles doses, s’ils existent, sont si faibles qu’ils n’ont pas encore été confirmés. En adoptant le modèle dose-effets appelé “linéaire sans seuil”, les organismes de radioprotection font donc un choix volontairement conservateur afin de protéger les populations.",
+    "detailText": "Un sujet de controverse\n\nLes risques sanitaires associés à l’exposition à de faibles doses de radioactivité sont un sujet de controverse car il n'existe pas de consensus scientifique concernant les effets sanitaires dus à l’exposition à des doses inférieures à 100 mSv [1].\n\nEn effet, les effets des faibles doses, s’ils existent, sont si faibles qu’essayer de les mettre en évidence nécessite des études épidémiologiques regroupant plusieurs centaines de milliers de personnes [2].\n\nDifférentes modélisations possibles des effets aux faibles doses - Source : Prosinfo n°22\n\nPlusieurs modélisations possibles\n\nFace à cette situation, les chercheurs sur le sujet ont cherché à modéliser les effets de l’exposition aux faibles doses (inférieures à 100 mSv). Deux approches sont principalement adoptées : le modèle linéaire sans seuil (LNT, Linear No-Threshold) et le modèle linéaire avec seuil. On notera qu’il existe néanmoins d’autres modèles qui dépassent le cadre de cette courte explication [3]. Le modèle LNT stipule que les effets des radiations ionisantes augmentent proportionnellement avec la dose, sans qu’un seuil d’innocuité ne puisse être établi. Les effets biologiques sont donc extrapolés à partir des effets à des doses supérieures pour lesquelles des effets sanitaires ont été détectés [3]. Le modèle linéaire avec seuil postule, lui, l’existence d’un seuil d’innocuité en dessous duquel les irradiations ne produisent pas d’effet et au dessus duquel les effets progressent linéairement [3]. Le sujet n’est toujours pas tranché dans le milieu de la radioprotection, l’IRSN ayant, par exemple, donné un avis favorable en 2023 quant à l’usage du modèle linéaire sans seuil dans le cadre de la radioprotection [4], tandis que certains membres de l’Académie de médecine remettent en question son usage pour les très faibles doses (doses inférieures à quelques mSv) [5]. En attendant des progrès scientifiques qui trancheraient la question, le modèle LNT demeure le modèle le plus utilisé [3].",
+    "sources": [
+      "[1] Mieux comprendre les faibles doses, IRSN,https://www.irsn.fr/savoir-comprendre/sante/mieux-comprendre-faibles-doses",
+      "[2] Présentation des résultats de l’étude INWORKS, Commission canadienne de sûreté nucléaire , https://www.cnsc-ccsn.gc.ca/fra/resources/health/inworks-study/",
+      "[3] Lettre d’information n°22 Protection sanitaire contre les rayonnements ionisants et les toxiques nucléaires, CEA,https://www.cea.fr/drf/prositon/Documents/Prosinfo22.pdf (p.6)",
+      "[4] Fondements scientifiques de l’utilisation du modèle linéaire sans seuil (LNT) aux faibles doses et débits de dose en radioprotection, IRSN,https://www.radioprotection.org/articles/radiopro/full_html/2023/04/radiopro230089/radiopro230089.html",
+      "[5] Irradiation médicale, déchets, désinformation : un avis de l’Académie nationale de médecine, Académie de médecine,https://www.academie-medecine.fr/irradiation-medicale-dechets-desinformation-un-avis-de-lacademie-nationale-de-medecine/"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/il-ny-a-pas-de-seuil-en-dessous-duquel-les-radiations-ne-sont-pas-dommageables/",
+    "modifiedAt": "2025-06-30T20:34:43"
+  },
+  {
+    "id": 324,
+    "slug": "les-sous-traitants-du-nucleaire-sont-les-plus-irradies",
+    "title": "Les sous-traitants du nucléaire sont les plus irradiés",
+    "verdict": "Biaisé",
+    "categories": [
+      "Santé"
+    ],
+    "summaryShort": "Les sous-traitants du nucléaire, comme des salariés de l’exploitant, peuvent être exposés à des radiations, mais les niveaux d'exposition sont strictement réglementés et contrôlés pour assurer leur sécurité, sans aucune distinction entre les travailleurs, quelles que soient leurs entreprises.",
+    "detailText": "Le personnel des sous-traitants du secteur nucléaire peuvent être exposés à des radiations lorsqu'ils travaillent dans des zones à risque, de la même manière que les autres travailleurs du nucléaire.\n\nUne réglementation commune à toutes les entreprises\n\nL'exposition aux radiations est strictement réglementée et contrôlée pour garantir la sécurité de tous les travailleurs, y compris les sous-traitants. En France, l'Autorité de sûreté nucléaire et de radioprotection (ASNR) fixe des limites d'exposition aux radiations pour les travailleurs du secteur, conformément aux recommandations de la Commission internationale de protection radiologique (CIPR) et aux directives de l’Union Européenne. Les limites d'exposition à des sources contrôlables hors médecine (y compris donc l’électronucléaire) sont de 20 millisieverts (mSv) par année glissante pour les travailleurs du nucléaire et de 1 mSv par an pour la population en général. Les entreprises de sous-traitance et EDF sont soumises aux mêmes contraintes réglementaires à ce sujet. [1]\n\nLes travailleurs, y compris les sous-traitants, portent des équipements de protection individuelle et des dosimètres pour mesurer leur exposition aux radiations. De plus, l'ASNR effectue régulièrement des inspections et des contrôles pour s'assurer que les exploitants et les sous-traitants respectent les normes de sûreté et les limites d'exposition aux radiations.\n\nUne irradiation plus forte du fait de la différence de métier\n\nToutefois, il est vrai que plus des deux tiers de la dose collective des professionnels de la filière nucléaire est supportée par les sous-traitants. Cela n’est pas dû à des différences de statut, mais résulte de la différence de métiers. En effet, certaines tâches, notamment celles confiées aux sous-traitants, nécessitent d’intervenir dans des zones plus irradiantes que d’autres. [2][3]\n\nEn résumé, bien que les sous-traitants du secteur nucléaire puissent être exposés à des radiations, les niveaux d'exposition sont strictement réglementés et contrôlés pour assurer leur sécurité. Les sous-traitants bénéficient par ailleurs du même cadre réglementaire quant à l’exposition aux rayonnements ionisants que les salariés d’EDF.",
+    "sources": [
+      "[1] Surveillance exposition des travailleurs, IRSN,https://www.irsn.fr/savoir-comprendre/sante/modalites-surveillance-lexposition-travailleurs",
+      "[2] Réponse de l’ASN, l’IRSN et d’EDF au sujet de l’irradiation des sous-traitants, Concertation HCTISN,https://concertation.suretenucleaire.fr/project/questions-reponses-1/collect/depot-et-reponses-aux-questions/proposals/du-fait-de-leur-mission-les-sous-traitants-sont-ils-amenes-a-intervenir-en-zone-chaude-plus-frequemment-que-des-employes-edf",
+      "[3] Exposition professionnelle aux rayonnements ionisants 2023, IRSN,https://www.irsn.fr/sites/default/files/2024-09/IRSN_Rapport-Exposition-travailleurs-2023.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/les-sous-traitants-du-nucleaire-sont-les-plus-irradies/",
+    "modifiedAt": "2025-07-17T18:10:56"
+  },
+  {
+    "id": 325,
+    "slug": "il-y-a-eu-une-hausse-des-cancers-de-la-thyroide-en-france-a-cause-de-tchernobyl",
+    "title": "Il y a eu une hausse des cancers de la thyroïde en France à cause de Tchernobyl",
+    "verdict": "Trompeur",
+    "categories": [
+      "Santé"
+    ],
+    "summaryShort": "Rien n’indique que la hausse du nombre de cancers de la thyroïde diagnostiqués en France après l’accident de Tchernobyl puisse être reliée à l’accident. Les études montrent plutôt que cette augmentation est due à l'amélioration du dépistage.",
+    "detailText": "Si l'incidence des cancers de la thyroïde a augmenté en France au cours des dernières décennies, aucune étude sérieuse n’a établi de lien direct entre cette hausse et les retombées radioactives de l'accident de Tchernobyl. Les doses de radioactivité auxquelles la population française a été exposée lors de l'accident de Tchernobyl ont été bien moindres que dans d'autres pays, notamment ceux situés à proximité immédiate de la centrale accidentée, où l’incidence de cancers de la thyroïde a considérablement augmenté. [1]\n\nDes études s’opposant à l’hypothèse d’un effet Tchernobyl\n\nEn 2000, une étude conjointe de l’IRSN (aujourd’hui ASNR) et de l’Institut national de veille sanitaire (aujourd’hui Santé publique France) a estimé le nombre théorique de cancers de la thyroïde induits par l’accident de Tchernobyl chez les enfants vivant dans l’Est de la France. Cette étude a conclu que ce nombre se situait dans la marge d’incertitude de l’incidence en l’absence de toute exposition accidentelle à l’iode 131 et que les retombées de l’accident n’auraient donc probablement pas d’impact détectable sur l’incidence de ce type de cancer. [2]\n\nL’hypothèse d’une absence d’«effet Tchernobyl» est également renforcée par d’autres constats : l’accroissement de l’incidence en France et partout dans le monde a été constaté dès 1975, et son rythme n’a pas varié après l’accident de Tchernobyl en 1986. De plus, les cancers de la thyroïde surnuméraires diagnostiqués à la suite de l’accident dans les pays les plus touchés par les retombées présentent des caractéristiques qui n’ont jamais été observées en France. [3]\n\nPlusieurs facteurs explicatifs\n\nL’augmentation des cancers de la thyroïde en France peut être expliquée par plusieurs facteurs. Tout d'abord, l'amélioration des techniques de dépistage et de diagnostic a conduit à la détection d'un plus grand nombre de cas, y compris de cancers de petite taille et de faible gravité qui n’auraient jamais mis en danger la vie du porteur. [3] D'autres facteurs de risque, tels que l'âge, le sexe et les antécédents familiaux, peuvent aussi influencer l'incidence des cancers de la thyroïde. [4]\n\nBien que l'accident de Tchernobyl ait eu des conséquences sanitaires importantes, notamment un nombre élevé de cancers de la thyroïde parmi les populations les plus proches de la centrale, on ne peut pas démontrer un lien direct entre la hausse des cancers de la thyroïde en France et les retombées radioactives de l'accident.",
+    "sources": [
+      "[1] Conséquences sur la santé des populations de l’accident de Tchernobyl, ASNR",
+      "https://recherche-expertise.asnr.fr/savoir-comprendre/crise/consequences-sur-sante-populations-laccident-tchernobyl",
+      "[2] Les cancers de la thyroïde après un accident nucléaire, ASNR",
+      "https://recherche-expertise.asnr.fr/savoir-comprendre/sante/cancers-thyroide-apres-accident-nucleaire#.Yt6_InZByU",
+      "[3] Position du groupe de recherche sur la thyroïde, Société française d’endocrinologie,https://www.sfendocrino.org/thyroide-et-tchernobyl/",
+      "[4] Facteurs de risques du cancer de la thyroïde, Société canadienne du cancer,https://cancer.ca/fr/cancer-information/cancer-types/thyroid/risks"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/il-y-a-eu-une-hausse-des-cancers-de-la-thyroide-en-france-a-cause-de-tchernobyl/",
+    "modifiedAt": "2026-04-13T17:36:19"
+  },
+  {
+    "id": 326,
+    "slug": "il-existe-un-risque-accru-de-leucemie-pour-les-populations-vivant-a-proximite-des-centrales-nucleaires",
+    "title": "Il existe un risque accru de leucémie pour les populations vivant à proximité des centrales nucléaires",
+    "verdict": "Trompeur",
+    "categories": [
+      "Santé"
+    ],
+    "summaryShort": "Cette affirmation est généralement le fruit d’une lecture partiale de l’étude GEOCAP. L’étude a bien détecté un excès de leucémies entre 2002 et 2007 chez les enfants vivant à moins de 5 km de centrales nucléaires, mais elle souligne toutefois que l’étude dans son ensemble tend à infirmer l’idée d’un lien avec les rejets des centrales nucléaires.",
+    "detailText": "Lorsque l’on évoque l’énergie nucléaire, il ne faut parfois attendre que quelques minutes avant que l’on nous dise que « Les centrales nucléaires provoquent des leucémies chez les enfants ». Essayons donc de faire la part des choses à ce sujet.\n\nLes niveaux de doses\n\nAvant tout autre développement, il est important d’avoir en tête quelques ordres de grandeur. Les doses de radioactivité auxquelles sont exposées les personnes vivant à proximité des centrales nucléaires sont extrêmement faibles, généralement comprises entre 0,001 et 0,01 mSv/an. À titre de comparaison, on considère qu’un Français subit en moyenne une dose de 1,5 mSv/an du fait des actes d’imagerie médicale. On se situe donc en bas du spectre de ce que l’on appelle les très faibles doses, et aucun effet n’a été démontré par des études épidémiologiques pour ces niveaux de doses.\n\nL’étude GEOCAP\n\nEn France, que ce soit dans le débat public ou lors de discussions plus informelles, l’étude GEOCAP, publiée en 2012 dans l’International Journal of Cancer, est généralement citée pour appuyer l’idée d’un lien entre leucémies chez l’enfant et centrales nucléaires [1]. Cette étude souligne effectivement l’existence d’un surplus non expliqué de leucémies chez les enfants vivant à moins de 5 km de centrales nucléaires entre 2002 et 2007 (14 cas de leucémies observés au lieu de 7 théoriquement attendus) [1].\n\nNéanmoins, les auteurs indiquent également que ce surplus n’est plus significatif si l’on considère des périodes plus longues ou lorsque l’on essaie de corréler les cas de leucémies non plus à la distance de la centrale, mais aux expositions aux rejets gazeux de la centrale [1]. Ces éléments renforcent ainsi l’hypothèse selon laquelle ce n’est n’est pas l’exposition aux rejets gazeux qui explique ce surplus de cas de leucémies.\n\nRevue critique de l’IRSN sur le sujet\n\nEn 2008, l’IRSN a publié une revue critique au sujet des agrégats de leucémies observés autour de certaines installations nucléaires. L’IRSN souligne qu’aucune relation causale n’a pu être démontrée mais que « l’hypothèse infectieuse liée au brassage de population autour des sites nucléaires semble la plus étayée » [2].\n\nPour conclure, des cas de concentrations statistiques de leucémies ont en effet été détectés à proximité de certaines installations nucléaires, en particulier à Sellafield et Dounreay en Grande-Bretagne, ainsi qu’à Krümmel en Allemagne [3]. Toutefois, aucune cause claire n’a pu être mise en évidence, mais l’hypothèse infectieuse semble la plus solide.",
+    "sources": [
+      "[1] Childhood leukemia around French nuclear powerplants, GEOCAP,https://onlinelibrary.wiley.com/doi/epdf/10.1002/ijc.27425",
+      "[2] Les études épidémiologiques des leucémies autour des installations nucléaires chez l’enfant et le jeune adulte : Revue critique, IRSN,https://www.irsn.fr/sites/default/files/documents/expertise/rapports_expertise/IRSN_revue_critique_leucemie_2008.pdf",
+      "[3] Synthèse sur controverse technique : Suivi radiologique des riverains, CNDP,https://www.debatpublic.fr/sites/default/files/2024-12/Controverse%205%20-%20Suivi%20radiologique%20des%20riverains.pdf"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/il-existe-un-risque-accru-de-leucemie-pour-les-populations-vivant-a-proximite-des-centrales-nucleaires/",
+    "modifiedAt": "2025-07-17T18:09:31"
+  },
+  {
+    "id": 328,
+    "slug": "pour-justifier-le-nucleaire-on-a-pousse-linstallation-de-chauffages-electriques",
+    "title": "Pour justifier le nucléaire, on a poussé l’installation de chauffages électriques",
+    "verdict": "Trompeur",
+    "categories": [
+      "Démocratie et Société"
+    ],
+    "summaryShort": "Le chauffage électrique a été encouragé en France, mais dans le but de réduire les importations de produits pétroliers au travers de l’électrification du chauffage.",
+    "detailText": "Une réponse au choc pétrolier\n\nCette affirmation représente de manière trompeuse l’histoire du chauffage électrique en France. L’année suivant le choc pétrolier de 1973, Pierre Messmer annonce le lancement d’un grand programme visant à réduire les importations françaises de produits pétroliers. Ce programme comprend un volet nucléaire, qui conduira à la construction du parc nucléaire tel que nous le connaissons aujourd’hui. Cependant, il était en réalité beaucoup plus large et incluait des mesures de sobriété, une promotion de l’isolation des bâtiments et le développement des transports en commun [1].\n\nLe déploiement du chauffage électrique encadré par une nouvelle réglementation\n\nPar exemple, c’est en 1974 qu’a été mise en place la première réglementation thermique (RT), qui établissait des règles encadrant la consommation énergétique des bâtiments neufs. Il est d’ailleurs intéressant de noter que les seuils de déperditions thermiques étaient plus exigeants pour les bâtiments équipés d’un chauffage électrique que pour ceux utilisant d’autres modes de chauffage [2].\n\nL'objectif de réduction de notre dépendance aux produits pétroliers de chauffage a été atteint, puisque le développement conjoint du chauffage électrique et de l'électricité nucléaire a permis de réduire drastiquement la consommation de fioul domestique, encore largement utilisé à l’époque [3].\n\nPour conclure, les pouvoirs publics et EDF ont effectivement encouragé les entreprises et les particuliers à recourir au chauffage électrique. Cette mesure s’inscrivait avant tout dans un plan bien plus large visant à limiter les importations de produits pétroliers, dont le coût avait considérablement augmenté après les deux chocs pétroliers.",
+    "sources": [
+      "[1] Annonce du plan Messmer, INA,https://www.ina.fr/ina-eclaire-actu/1974-pierre-messmer-lance-le-premier-grand-plan-nucleaire-civil-francais",
+      "[2] La mobilisation des réglementations thermiques au service de la transition énergétique, Annales des Mines,https://www.annales.org/re/2018/re90/2018-04-14.pdf",
+      "[3] Consommation de produits pétroliers depuis 1965, INSEE,https://www.insee.fr/fr/statistiques/fichier/2119673/sect-ind-ener-petrole-conso.xlsx"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/pour-justifier-le-nucleaire-on-a-pousse-linstallation-de-chauffages-electriques/",
+    "modifiedAt": "2025-07-17T18:07:51"
+  },
+  {
+    "id": 329,
+    "slug": "les-centrales-nucleaires-rejettent-des-gaz-et-des-liquides-radioactifs",
+    "title": "Les centrales nucléaires rejettent des gaz et des liquides radioactifs",
+    "verdict": "Incomplet",
+    "categories": [
+      "Environnement"
+    ],
+    "summaryShort": "En fonctionnement normal, les réacteurs rejettent effectivement de très faible quantité d’éléments radioactifs, principalement sous forme liquide mais aussi dans une moindre mesure sous forme gazeuse. Le simple fait qu’ils soient radioactifs ne les rend pas nécessairement dangereux pour le public. L’ASN précise justement que “la santé publique n’est nulle part en France mis en jeu par les rejets autorisés.”",
+    "detailText": "Des rejets radioactifs réels mais très faibles\n\nEn fonctionnement normal, les centrales nucléaires rejettent effectivement de très faibles quantités d’éléments radioactifs, principalement sous forme liquide mais aussi, dans une moindre mesure, sous forme gazeuse. Il s’agit principalement de tritium, de carbone-14 et de gaz rares. Lorsque l’influence radiologique du fonctionnement normal de la centrale nucléaire est décelable par rapport au bruit de fond radiologique, elle se limite à un rayon de quelques kilomètres autour de la centrale [2].\n\nLe cas du tritium\n\nLe sujet du tritium est régulièrement brandi comme une preuve de la dangerosité de l’industrie électronucléaire. Cet isotope radioactif de l’hydrogène est l’un des principaux effluents rejetés en fonctionnement normal par une centrale nucléaire. L’OMS fixe la limite de potabilité concernant la concentration de tritium dans l’eau à 10 000 becquerels par litre. La réglementation française impose l’ouverture d’investigations dès que le seuil de 100 Bq/L est atteint [4]. En France, aucune mesure de radioactivité n’a décelé une contamination supérieure à 100 Bq/L dans l’eau distribuée entre 2016 et 2023 (dernière année complète de données sur data.gouv.fr) [3].\n\nRadioactif ≠ Dangereux\n\nLe grand public pense souvent que le terme « radioactif » est synonyme de « dangereux », mais ce n’est pas nécessairement le cas. En l’occurrence, en France, l’ASN est catégorique sur ce fait : « la santé publique n’est nulle part en France mise en jeu par les rejets autorisés. » [1]. Par exemple, une personne résidant à proximité d’une centrale nucléaire et consommant régulièrement du poisson et de l’eau en provenance de l’aval de la centrale ne serait exposée qu’à une dose de l’ordre de 1 µSv/an, plusieurs milliers de fois inférieure que l’exposition due à la radioactivité naturelle [2].",
+    "sources": [
+      "[1] Rapport sur les rejets des installations nucléaires en France, ASN,https://www.asn.fr/content/download/59413/file/dossier_137_bis.pdf p.30",
+      "[2] Eléments marquants du Bilan Radiologique 2021-2023, IRSN,https://www.irsn.fr/sites/default/files/2024-12/IRSN_Elements-marquants-du-Bilan-Radiologique-2021-2023_04-12-2024.pdf",
+      "[3] Données par commune des contrôles sanitaires de l’eau distribuée, Ministère de la Santé,https://www.data.gouv.fr/fr/datasets/resultats-du-controle-sanitaire-de-leau-distribuee-commune-par-commune/",
+      "[4] Limites réglementaires tritium, IRSN,https://www.irsn.fr/savoir-comprendre/environnement/quelle-est-reglementation-relative-au-tritium"
+    ],
+    "url": "https://faceaunucleaire.fr/idee-recue/les-centrales-nucleaires-rejettent-des-gaz-et-des-liquides-radioactifs/",
+    "modifiedAt": "2025-07-17T18:07:05"
+  }
+]
